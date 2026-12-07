@@ -41,7 +41,7 @@ section{padding:36px 0}
 .note{font-size:.88rem;color:var(--muted)}
 footer{padding:36px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px}
 footer a{color:var(--muted)}
-.prose{max-width:720px}
+.prose{max-width:900px}
 @media(max-width:640px){nav a{margin:0 14px 0 0}}
 
 .grid.three{grid-template-columns:repeat(3,1fr)}

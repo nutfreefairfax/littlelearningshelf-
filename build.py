@@ -1,6 +1,7 @@
 """Builds the static site into ./docs from listings.json and static/.
 Edit SETTINGS below, then run: python3 build.py"""
-import json, html, shutil, pathlib
+import json, html, shutil, pathlib, time
+VER = time.strftime("%Y%m%d%H%M")
 from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
 
 SETTINGS = {
@@ -26,13 +27,13 @@ def link(url):
 def page(slug, title, desc, body, filt=False):
     nav = "".join(f'<a{" class=\"active\"" if s == slug else ""} href="{s}.html">{n}</a>' for s, n in NAV)
     robots = '<meta name="robots" content="noindex">\n' if SETTINGS["noindex"] else ""
-    js = '<script src="filter.js" defer></script>' if filt else ""
+    js = f'<script src="filter.js?v={VER}" defer></script>' if filt else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {robots}<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<link rel="stylesheet" href="styles.css">{js}</head>
+<link rel="stylesheet" href="styles.css?v={VER}">{js}</head>
 <body>
 <header class="site"><div class="wrap"><a class="logo" href="index.html">Little Learning <span>Shelf</span></a>
 <nav>{nav}</nav></div></header>
@@ -91,22 +92,22 @@ HOME = """<section class="hero"><div class="wrap">
 <p>Toddler friendly activity pages made by the mom behind this site. Letters, tracing, colors and seasonal fun.</p>
 <a class="btn" href="printables.html">See the printables</a></div></div></section>"""
 
-ABOUT = """<section><div class="wrap prose">
+ABOUT = """<section><div class="wrap"><div class="prose">
 <h1>Hi, I'm the mom behind the shelf</h1>
 <p>I'm a stay at home mom homeschooling my toddler. When I started, I spent hours reading huge lists of "best" toys and curriculum, and most of them were written for school age kids or by people who never used the things.</p>
 <p>So I made the list I wanted: a small shelf of things that work for ages 2 to 5 at home, sorted by age, with honest notes on what to know before you buy.</p>
 <p>I also make toddler printables at <b>curiouslittlered</b>. You will see them paired with the picks on this site.</p>
 <h2>How I choose</h2>
 <ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It has to last. No fads and no daily deals.</li><li>If something has a catch, I say so.</li></ul>
-</div></section>"""
+</div></div></section>"""
 
-DISCLOSURE = """<section><div class="wrap prose">
+DISCLOSURE = """<section><div class="wrap"><div class="prose">
 <h1>Affiliate disclosure</h1>
 <p>Some links on Little Learning Shelf are affiliate links. That means if you click a link and buy something, we may earn a small commission. It never costs you anything extra.</p>
 <p>As an Amazon Associate, we earn from qualifying purchases.</p>
 <p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf, and we list some free resources that pay us nothing.</p>
 <p>curiouslittlered is our own printable shop. When you buy from it, you are supporting this site directly.</p>
-</div></section>"""
+</div></div></section>"""
 
 def main():
     if OUT.exists(): shutil.rmtree(OUT)
