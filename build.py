@@ -65,26 +65,29 @@ def item(i):
         btn = '<span class="btn off">Coming soon</span>'
     f = i.get("facts")
     if f:
-        rows = "".join(f'<dt>{lab}</dt><dd>{e(f[k])}</dd>' for k, lab in FACT_LABELS if f.get(k))
-        return (f'<div class="item detail" id="{slugify(i["name"])}" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
-                f'<p class="why">{e(i["why"])}</p><dl class="facts">{rows}</dl><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
+        rows = "".join(f'<div class="fact{" wide" if k in WIDE else ""}"><dt>{lab}</dt><dd>{e(f[k])}</dd></div>' for k, lab in FACT_LABELS if f.get(k))
+        return (f'<div class="item detail" id="{slugify(i["name"])}" data-ages="{i["ages"]}"><div class="dhead"><div><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3></div>{btn}</div>'
+                f'<p class="why">{e(i["why"])}</p><dl class="facts">{rows}</dl><p class="know"><b>Good to know:</b> {e(i["know"])}</p></div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
             f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
 
-FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), ("length", "Length"), ("daily", "Daily time"),
-               ("format", "Format"), ("included", "What you get"), ("extra", "What you buy or find extra"),
-               ("prep", "Parent prep"), ("price", "Price"), ("best", "Best for")]
+FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), ("length", "Length"), ("price", "Price"),
+               ("daily", "Daily time"), ("prep", "Parent prep"), ("format", "Format"), ("included", "What you get"),
+               ("extra", "What you buy or find extra"), ("best", "Best for")]
+
+WIDE = {"format", "included", "extra", "best"}
 
 def slugify(n):
     return "".join(ch if ch.isalnum() else "-" for ch in n.lower()).strip("-").replace("--", "-")
 
 def compare_table(items):
-    rows = "".join(f'<tr><th scope="row"><a href="#{slugify(i["name"])}">{e(i["name"])}</a></th><td>{e(i["tag"].replace("Ages ", ""))}</td>'
-                   f'<td>{e(i["facts"]["style"])}</td><td>{e(i["facts"]["faith"])}</td><td>{e(i["facts"]["length"])}</td>'
-                   f'<td>{e(i["facts"]["format"])}</td><td>{e(i["facts"]["price"])}</td></tr>' for i in items if i.get("facts"))
+    rows = "".join(f'<tr><th scope="row"><a href="#{slugify(i["name"])}">{e(i["name"])}</a></th>'
+                   f'<td data-label="Ages">{e(i["tag"].replace("Ages ", ""))}</td><td data-label="Style">{e(i["facts"]["style_short"])}</td>'
+                   f'<td data-label="Faith">{e(i["facts"]["faith_short"])}</td><td data-label="Price">{e(i["facts"]["price_short"])}</td></tr>'
+                   for i in items if i.get("facts"))
     return ('<h2 class="compare-h">Compare at a glance</h2><div class="compare"><table><thead><tr><th>Program</th><th>Ages</th><th>Style</th>'
-            '<th>Religious or secular</th><th>Length</th><th>Format</th><th>Price</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
-            '<p class="note">Tap a name to jump to its full details below.</p>')
+            '<th>Faith</th><th>Price</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+            '<p class="note">Tap a name to see its full details below.</p>')
 
 def category(slug, c):
     body = f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"])}</p>'

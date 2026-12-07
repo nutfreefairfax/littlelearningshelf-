@@ -65,16 +65,35 @@ article.prose h2{margin-top:1.4em}
 article.prose li{margin-bottom:.4em}
 .feature ul{margin:.3em 0 0;padding-left:1.2em}
 .compare-h{margin-top:1.2em}
-.compare{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
-.compare table{border-collapse:collapse;width:100%;min-width:820px;font-size:.88rem}
-.compare th,.compare td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
-.compare thead th{background:var(--sage-soft);color:#3f4f35;font-weight:700;white-space:nowrap}
+.compare{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.compare table{border-collapse:collapse;width:100%;font-size:.95rem}
+.compare th,.compare td{text-align:left;vertical-align:middle;padding:12px 16px;border-bottom:1px solid var(--line)}
+.compare thead th{background:var(--sage-soft);color:#3f4f35;font-weight:700}
+.compare td[data-label="Ages"],.compare td[data-label="Price"]{white-space:nowrap}
 .compare tbody tr:nth-child(even){background:var(--cream)}
 .compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
 .compare tbody th a{color:var(--red-dark);font-weight:700;text-decoration:none}
-.grid.detail{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
-.item.detail .why{flex:0}
-.facts{margin:6px 0 0;font-size:.88rem;flex:1}
-.facts dt{font-weight:700;color:#56684a;margin-top:8px}
-.facts dd{margin:2px 0 0;color:var(--ink)}
-.item.detail{scroll-margin-top:90px}
+@media(max-width:700px){
+.compare thead{display:none}
+.compare table,.compare tbody,.compare tr,.compare th,.compare td{display:block;width:100%}
+.compare tr{padding:14px 16px;border-bottom:1px solid var(--line)}
+.compare tbody tr:last-child{border-bottom:0}
+.compare th,.compare td{padding:2px 0;border:0}
+.compare tbody th{margin-bottom:4px;font-size:1.02rem}
+.compare td{display:flex;gap:10px;white-space:normal!important}
+.compare td::before{content:attr(data-label);font-weight:700;color:#56684a;min-width:64px}
+}
+.grid.detail{grid-template-columns:1fr;gap:24px}
+.item.detail{padding:28px;scroll-margin-top:90px}
+.dhead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.dhead h3{margin:0;font-size:1.35rem}
+.item.detail .why{flex:0;margin:12px 0 4px;font-size:1rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin:14px 0 0;font-size:.93rem}
+.fact{border-top:1px solid var(--line);padding-top:10px}
+.fact.wide{grid-column:1/-1}
+.facts dt{font-weight:700;color:#56684a;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}
+.facts dd{margin:3px 0 0;color:var(--ink)}
+.item.detail .know{margin:18px 0 0}
+@media(max-width:640px){.facts{grid-template-columns:1fr}.item.detail{padding:20px}}
+.compare td[data-label="Faith"]{white-space:nowrap}
+@media(max-width:640px){header.site nav{display:flex;flex-wrap:wrap;gap:6px 16px}header.site nav a{margin:0}}

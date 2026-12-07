@@ -24,7 +24,10 @@
           "extra": "Basic supplies like crayons and scissors. This is a language arts course (letters, sounds, early numbers), so add your own nature, art and play if you want a fuller day.",
           "prep": "Low. Open the book and go.",
           "price": "$48.97 for the printed set",
-          "best": "Families who want short, clear lessons with a Christian focus and a set path into their Kindergarten level."
+          "best": "Families who want short, clear lessons with a Christian focus and a set path into their Kindergarten level.",
+          "style_short": "Open and go lessons",
+          "faith_short": "Christian",
+          "price_short": "$49"
         }
       },
       {
@@ -45,7 +48,10 @@
           "extra": "Picture books from the book list (most are at the library), a few basic art supplies and household items",
           "prep": "Low. About 30 minutes a week.",
           "price": "$22",
-          "best": "Families who want a gentle, arts and nature year for a young child who is not ready for letters yet."
+          "best": "Families who want a gentle, arts and nature year for a young child who is not ready for letters yet.",
+          "style_short": "Nature and arts",
+          "faith_short": "Secular",
+          "price_short": "$22"
         }
       },
       {
@@ -66,7 +72,10 @@
           "extra": "Picture books from the book list (most are at the library), basic art supplies and household items",
           "prep": "Low. About 30 minutes a week.",
           "price": "$45",
-          "best": "A 4 or 5 year old who is curious about letters, in a family that wants hands on learning instead of workbooks."
+          "best": "A 4 or 5 year old who is curious about letters, in a family that wants hands on learning instead of workbooks.",
+          "style_short": "Nature and arts, adds letters",
+          "faith_short": "Secular",
+          "price_short": "$45"
         }
       },
       {
@@ -87,7 +96,10 @@
           "extra": "Picture books from the book list, craft and baking supplies. Recipes are in a separate cookbook.",
           "prep": "Low. Open and go.",
           "price": "$49 for the digital bundle",
-          "best": "Families who love reading aloud and want a calm, cozy rhythm with no screens and no worksheets."
+          "best": "Families who love reading aloud and want a calm, cozy rhythm with no screens and no worksheets.",
+          "style_short": "Books and letter of the week",
+          "faith_short": "None listed",
+          "price_short": "$49"
         }
       },
       {
@@ -108,7 +120,10 @@
           "extra": "Picture books from the lists and simple supplies most homes have, like paint, paper, sticky notes and playing cards",
           "prep": "Low. Supplies are listed two weeks at a time.",
           "price": "$39.90 (Year 2 is $39.90 more)",
-          "best": "Families who want a playful, structured plan written by a former teacher, at a low price."
+          "best": "Families who want a playful, structured plan written by a former teacher, at a low price.",
+          "style_short": "Play based",
+          "faith_short": "Secular",
+          "price_short": "$39.90"
         }
       },
       {
@@ -129,7 +144,10 @@
           "extra": "Very little. Almost everything comes in the box.",
           "prep": "Low. The scheduler tells you what to do each day.",
           "price": "$340.60 Basic, $598.42 Complete, $927.28 Elite",
-          "best": "Families who want everything in one box and are ready to spend more for it."
+          "best": "Families who want everything in one box and are ready to spend more for it.",
+          "style_short": "Hands on boxed kit",
+          "faith_short": "Your choice",
+          "price_short": "$341 to $927"
         }
       },
       {
@@ -150,7 +168,10 @@
           "extra": "Very little. Almost everything comes in the box, and you can swap items.",
           "prep": "Low. The scheduler tells you what to do each day.",
           "price": "$459 Basic, $845 Complete, $1,215 Elite",
-          "best": "A 4 year old getting ready to read next year, in a family that wants an all in one kit."
+          "best": "A 4 year old getting ready to read next year, in a family that wants an all in one kit.",
+          "style_short": "Hands on boxed kit",
+          "faith_short": "Your choice",
+          "price_short": "$459 to $1,215"
         }
       },
       {
@@ -171,7 +192,10 @@
           "extra": "Craft and art supplies from the teacher's guide materials lists",
           "prep": "Medium. Read the teacher's guide and gather materials ahead.",
           "price": "$120 for the complete set",
-          "best": "Christian families who want a clear, school style plan for a 3 year old."
+          "best": "Christian families who want a clear, school style plan for a 3 year old.",
+          "style_short": "Traditional workbooks",
+          "faith_short": "Christian",
+          "price_short": "$120"
         }
       },
       {
@@ -192,7 +216,10 @@
           "extra": "The K4 Child Kit (the child's own books) is a must and costs about $103 more",
           "prep": "Medium. Plans are detailed, but there is more to teach each day.",
           "price": "Parent kits about $183 to $312, plus the $103 Child Kit",
-          "best": "Families who want a school at home feel and early reading with strong phonics."
+          "best": "Families who want a school at home feel and early reading with strong phonics.",
+          "style_short": "Traditional, phonics first",
+          "faith_short": "Christian",
+          "price_short": "$286 to $415 with Child Kit"
         }
       }
     ]
