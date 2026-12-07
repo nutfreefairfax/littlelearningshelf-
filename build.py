@@ -7,7 +7,7 @@ from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
 SETTINGS = {
     "site_name": "Little Learning Shelf",
     "shop_url": "",          # curiouslittlered shop link, e.g. https://www.etsy.com/shop/...
-    "amazon_tag": "",        # Amazon Associates tag, e.g. yourtag-20
+    "amazon_tag": "janicecui-20",        # Amazon Associates tag, e.g. yourtag-20
     "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
     "noindex": False,        # True hides the site from Google
     "contact_email": "",     # shelf email; Contact page appears when this is set
@@ -33,6 +33,7 @@ def page(slug, title, desc, body, filt=False, navkey=None):
     canon = f'<link rel="canonical" href="https://{SETTINGS["domain"]}/{"" if slug == "index" else slug + ".html"}">' if SETTINGS["domain"] else ""
     contact = ' &middot; <a href="contact.html">Contact</a>' if SETTINGS["contact_email"] else ""
     robots = '<meta name="robots" content="noindex">\n' if SETTINGS["noindex"] else ""
+    amz = " As an Amazon Associate I earn from qualifying purchases." if SETTINGS["amazon_tag"] else ""
     js = f'<script src="filter.js?v={VER}" defer></script>' if filt else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -46,7 +47,7 @@ def page(slug, title, desc, body, filt=False, navkey=None):
 <input type="checkbox" id="navtoggle" class="navtoggle" aria-hidden="true"><label for="navtoggle" class="burger"><span class="bars"></span> Menu</label>
 <nav>{nav}</nav></div></header>
 <main>{body}</main>
-<footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. <a href="disclosure.html">Read our disclosure</a>.</div></footer>
+<footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.{amz} <a href="disclosure.html">Read our disclosure</a>.</div></footer>
 </body></html>
 """
 
@@ -174,7 +175,7 @@ DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <h2>How picks are researched</h2>
 <p>Picks are researched using each brand's own product details and age guidance, plus what parents share in public reviews. We do not claim to have personally tested every item. Prices, ages and plans can change, so always check the brand's site before you buy.</p>
 {SHOP}</div></div></section>"""
-DISCLOSURE = DISCLOSURE_T.replace("{AMAZON}", "<p>As an Amazon Associate, we earn from qualifying purchases.</p>\n" if SETTINGS["amazon_tag"] else "")
+DISCLOSURE = DISCLOSURE_T.replace("{AMAZON}", "<p>As an Amazon Associate I earn from qualifying purchases.</p>\n" if SETTINGS["amazon_tag"] else "")
 
 HOME = HOME.replace("{GUIDES}", '<section><div class="wrap"><h2>Helpful guides</h2><div class="grid">' + "".join(f'<a class="cat" href="{g["slug"]}.html"><h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>' for g in GUIDES) + '</div><p><a href="guides.html">See all guides</a></p></div></section>')
 HOME = HOME.replace("{SHOP}", """<section><div class="wrap"><div class="feature"><h2>Printables from curiouslittlered</h2>
