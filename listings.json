@@ -7,21 +7,30 @@
     "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
     "items": [
       {
-        "name": "The Good and the Beautiful Preschool",
+        "name": "The Good and the Beautiful Preschool Course Set",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Colorful, open and go lessons with songs, stories and simple hands on activities.",
         "know": "Faith based content is woven through the lessons. You buy it once, no subscription.",
-        "url": "https://www.goodandbeautiful.com/",
+        "url": "https://www.goodandbeautiful.com/products/preschool-language-arts-course-set",
         "aff": false
       },
       {
-        "name": "Blossom and Root Early Years",
-        "tag": "Ages 3 to 5",
-        "ages": "3 45",
+        "name": "Blossom and Root Early Years Vol. 1",
+        "tag": "Ages 2 to 4",
+        "ages": "2 3",
         "why": "Secular, nature based and creative. Lots of picture books, art and outdoor time.",
         "know": "Digital download you buy once. Best for families who like a gentle, slow pace.",
-        "url": "https://www.blossomandroot.com/",
+        "url": "https://www.blossomandroot.com/early-years-vol-1",
+        "aff": false
+      },
+      {
+        "name": "Blossom and Root Early Years Vol. 2",
+        "tag": "Ages 4 to 5",
+        "ages": "45",
+        "why": "The pre K follow up to Vol. 1. Gently adds letters and letter sounds with nature, art and picture books.",
+        "know": "Digital download you buy once. Secular.",
+        "url": "https://www.blossomandroot.com/early-years-vol-2",
         "aff": false
       },
       {
@@ -30,7 +39,7 @@
         "ages": "3 45",
         "why": "A 26 week plan built around one letter a week, with picture books, crafts, cooking and nature time.",
         "know": "You buy it once. Some add on cards are faith based, but the main plan works for any family.",
-        "url": "https://thepeacefulpress.com/collections/preschool-curriculum",
+        "url": "https://thepeacefulpress.com/products/the-peaceful-preschool-bundle",
         "aff": false
       },
       {
@@ -39,16 +48,16 @@
         "ages": "3 45",
         "why": "Play based lessons that use simple things you already have at home, like tape, paper and cups.",
         "know": "Digital program you buy once. You print the plans and gather supplies each week.",
-        "url": "https://busytoddler.com/",
+        "url": "https://shop.busytoddler.com/product/playing-preschool-complete-program/",
         "aff": false
       },
       {
-        "name": "Simply Charlotte Mason",
+        "name": "Simply Charlotte Mason Preschool Plan",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Book based, short lessons, lots of read alouds and time outside. A calm approach for little ones.",
-        "know": "More of a book list and teaching style than a daily script. Books are a one time buy.",
-        "url": "https://simplycharlottemason.com/",
+        "know": "The plan is free. You only buy the books on the list, once.",
+        "url": "https://simplycharlottemason.com/planning/curriculum-guide/overview-chart/preschool-homeschool-curriculum/",
         "aff": false
       },
       {
@@ -57,7 +66,7 @@
         "ages": "45",
         "why": "A classic step by step reading program in one book. About 20 minutes a day, with the script written out for the parent.",
         "know": "Best when your child already knows some letter sounds and wants to read.",
-        "url": "https://www.amazon.com/s?k=teach+your+child+to+read+in+100+easy+lessons",
+        "url": "https://www.amazon.com/dp/0671631985",
         "aff": false
       },
       {
@@ -66,7 +75,7 @@
         "ages": "45",
         "why": "A full year of short pages for letters, numbers, shapes and early reading, with stickers and a progress chart.",
         "know": "Do a page or two a day. It goes fast if you rush it.",
-        "url": "https://www.amazon.com/s?k=brain+quest+workbook+pre-k",
+        "url": "https://www.amazon.com/dp/1523517336",
         "aff": false
       },
       {
@@ -75,7 +84,7 @@
         "ages": "3 45",
         "why": "Over 300 pages covering letters, numbers, colors, shapes and fine motor practice. Lots of practice for a low price.",
         "know": "Black and white pages, so kids can color them in.",
-        "url": "https://www.amazon.com/s?k=scholastic+pre-k+jumbo+workbook",
+        "url": "https://www.amazon.com/dp/1338292153",
         "aff": false
       },
       {
@@ -84,7 +93,7 @@
         "ages": "3 45",
         "why": "Colorful pages for ABCs, counting, matching and tracing. Easy for kids to do with little help.",
         "know": "Pick a few pages a day instead of going in order.",
-        "url": "https://www.amazon.com/s?k=school+zone+big+preschool+workbook",
+        "url": "https://www.amazon.com/dp/1681473992",
         "aff": false
       },
       {
@@ -93,7 +102,7 @@
         "ages": "2 3",
         "why": "Gentle tracing paths that build pencil control step by step, before letters and numbers.",
         "know": "Kumon has a whole series. Cutting and pasting books are a nice next step.",
-        "url": "https://www.amazon.com/s?k=kumon+my+first+book+of+tracing",
+        "url": "https://www.amazon.com/dp/1953845002",
         "aff": false
       },
       {
@@ -102,7 +111,7 @@
         "ages": "45",
         "why": "Phonics workbooks that teach letter sounds with pictures and simple writing. Book A is the starting point.",
         "know": "Books A, B and C go in order. Very little parent prep.",
-        "url": "https://www.amazon.com/s?k=explode+the+code+get+ready+for+the+code+book+a",
+        "url": "https://www.amazon.com/dp/0838878199",
         "aff": false
       }
     ]
@@ -133,21 +142,21 @@
         "aff": false
       },
       {
-        "name": "LEGO DUPLO",
+        "name": "LEGO DUPLO Brick Box",
         "tag": "Ages 18 months and up",
         "ages": "2 3",
         "why": "Big bricks for small hands. Building, colors, counting and lots of pretend play.",
         "know": "A basic brick box goes further than themed sets.",
-        "url": "https://www.amazon.com/s?k=lego+duplo+brick+box",
+        "url": "https://www.amazon.com/dp/B07WJJF8PB",
         "aff": false
       },
       {
-        "name": "Magna-Tiles",
+        "name": "Magna-Tiles Classic 32 piece set",
         "tag": "Ages 3 and up",
         "ages": "3 45",
         "why": "Magnetic tiles for building shapes, towers and houses. Great for early geometry.",
         "know": "Pricey, but they last for years and grow with your child.",
-        "url": "https://www.amazon.com/s?k=magna-tiles",
+        "url": "https://www.amazon.com/dp/B000CBSNKQ",
         "aff": false
       },
       {
@@ -156,88 +165,88 @@
         "ages": "3 45",
         "why": "Little bears in three sizes and colors for sorting, counting and patterns.",
         "know": "Small pieces. Use with an adult nearby.",
-        "url": "https://www.amazon.com/s?k=three+bear+family+counters",
+        "url": "https://www.amazon.com/dp/B000F8XF86",
         "aff": false
       },
       {
-        "name": "Lacing beads",
+        "name": "Melissa & Doug Primary Lacing Beads",
         "tag": "Ages 3 and up",
         "ages": "3 45",
         "why": "Big wooden beads and laces. Builds the hand strength kids need for writing later.",
         "know": "Start with chunky beads, then go smaller.",
-        "url": "https://www.amazon.com/s?k=wooden+lacing+beads+toddler",
+        "url": "https://www.amazon.com/dp/B00272N8L2",
         "aff": false
       },
       {
-        "name": "Play-Doh starter set",
+        "name": "Play-Doh Starter Set",
         "tag": "Ages 2 and up",
         "ages": "2 3 45",
         "why": "Squish, roll and cut. Simple, cheap, and good for fine motor skills and calm time.",
         "know": "Keep lids on so it does not dry out.",
-        "url": "https://www.amazon.com/s?k=play-doh+starter+set",
+        "url": "https://www.amazon.com/dp/B00TPMDNSU",
         "aff": false
       },
       {
-        "name": "Wooden shape sorter",
+        "name": "Melissa & Doug Shape Sorting Cube",
         "tag": "Ages 2 and up",
         "ages": "2 3",
         "why": "Shapes, colors and problem solving in one classic toy.",
-        "know": "Choose one with only 4 to 6 shapes for younger toddlers.",
-        "url": "https://www.amazon.com/s?k=wooden+shape+sorter+toddler",
+        "know": "It has 12 shapes. For younger toddlers, hand over one shape at a time.",
+        "url": "https://www.amazon.com/dp/B00005RF5G",
         "aff": false
       },
       {
-        "name": "Chunky wooden puzzles",
+        "name": "Melissa & Doug Farm Animals Chunky Puzzle",
         "tag": "Ages 2 and up",
         "ages": "2 3",
         "why": "Big knob pieces that little hands can grab. Good for shapes, animals and early problem solving.",
-        "know": "Start with 3 to 5 pieces, then move to jigsaws around age 3.",
-        "url": "https://www.amazon.com/s?k=chunky+wooden+knob+puzzle+toddler",
+        "know": "Pieces stand up on their own, so they double as pretend play animals.",
+        "url": "https://www.amazon.com/dp/B000E9DPCW",
         "aff": false
       },
       {
-        "name": "Pattern blocks",
+        "name": "Pattern Blocks and Boards",
         "tag": "Ages 3 and up",
         "ages": "3 45",
         "why": "Colorful wooden shapes for making pictures and copying patterns. Early geometry without worksheets.",
-        "know": "Pattern cards make it easier to get started.",
-        "url": "https://www.amazon.com/s?k=wooden+pattern+blocks+with+cards",
+        "know": "Comes with picture boards to copy, which makes it easy to get started.",
+        "url": "https://www.amazon.com/dp/B00006JZCG",
         "aff": false
       },
       {
-        "name": "Magnetic letters",
+        "name": "Jumbo Magnetic Uppercase Letters",
         "tag": "Ages 3 and up",
         "ages": "3 45",
         "why": "Fridge letters for spelling names, matching sounds and playing letter hunt.",
-        "know": "Look for a set with both upper and lower case.",
-        "url": "https://www.amazon.com/s?k=magnetic+letters+uppercase+lowercase+kids",
+        "know": "Start with capitals. A matching lowercase set is sold separately.",
+        "url": "https://www.amazon.com/dp/B00004WKR7",
         "aff": false
       },
       {
-        "name": "Play kitchen and play food",
+        "name": "Melissa & Doug Wooden Play Food Set",
         "tag": "Ages 2 and up",
         "ages": "2 3 45",
         "why": "Pretend cooking builds language, counting and turn taking. One of the most played with toys at this age.",
-        "know": "A small tabletop kitchen works fine if space is tight.",
-        "url": "https://www.amazon.com/s?k=toddler+play+kitchen+wooden",
+        "know": "Works with any toy kitchen, or a cardboard box stove you make together.",
+        "url": "https://www.amazon.com/dp/B0000BX8MA",
         "aff": false
       },
       {
-        "name": "Snap cubes",
+        "name": "MathLink Cubes",
         "tag": "Ages 3 and up",
         "ages": "3 45",
         "why": "Linking cubes for counting, comparing longer and shorter, and making patterns.",
         "know": "Many sets come with activity cards.",
-        "url": "https://www.amazon.com/s?k=snap+cubes+linking+math+cubes+kids",
+        "url": "https://www.amazon.com/dp/B000URL296",
         "aff": false
       },
       {
-        "name": "Wooden balance board",
+        "name": "Wooden wobble board",
         "tag": "Ages 2 and up",
         "ages": "2 3 45",
         "why": "A curved board kids rock, climb, slide and turn into a bridge. Great for wiggly days indoors.",
         "know": "Use on a rug or soft floor and stay close for little ones.",
-        "url": "https://www.amazon.com/s?k=wooden+balance+board+toddler",
+        "url": "https://www.amazon.com/dp/B08KGR21SB",
         "aff": false
       }
     ]
@@ -255,7 +264,7 @@
         "ages": "2 3",
         "why": "By Bill Martin Jr. and John Archambault. The alphabet climbs a coconut tree. Catchy and fun to say out loud.",
         "know": "The board book version holds up to little hands.",
-        "url": "https://www.amazon.com/s?k=chicka+chicka+boom+boom",
+        "url": "https://www.amazon.com/dp/1442450703",
         "aff": false
       },
       {
@@ -264,7 +273,7 @@
         "ages": "2 3",
         "why": "By Bill Martin Jr., art by Eric Carle. Colors and animals with a repeating line kids learn fast.",
         "know": "Great first book for reading along.",
-        "url": "https://www.amazon.com/s?k=brown+bear+brown+bear+what+do+you+see",
+        "url": "https://www.amazon.com/dp/0805047905",
         "aff": false
       },
       {
@@ -273,7 +282,7 @@
         "ages": "2 3 45",
         "why": "By Eric Carle. Counting, days of the week, and how a caterpillar becomes a butterfly.",
         "know": "Pairs well with a spring science week.",
-        "url": "https://www.amazon.com/s?k=the+very+hungry+caterpillar",
+        "url": "https://www.amazon.com/dp/0399226907",
         "aff": false
       },
       {
@@ -282,7 +291,7 @@
         "ages": "3 45",
         "why": "By Donald Crews. Simple counting from 1 to 10 with everyday objects.",
         "know": "Try making your own dot pictures after reading.",
-        "url": "https://www.amazon.com/s?k=ten+black+dots+donald+crews",
+        "url": "https://www.amazon.com/dp/0688135749",
         "aff": false
       },
       {
@@ -291,7 +300,7 @@
         "ages": "3 45",
         "why": "By Anna Llenas. Helps kids name feelings by matching each one to a color.",
         "know": "Helpful for big toddler emotions.",
-        "url": "https://www.amazon.com/s?k=the+color+monster+anna+llenas",
+        "url": "https://www.amazon.com/dp/0316450014",
         "aff": false
       },
       {
@@ -300,7 +309,7 @@
         "ages": "3 45",
         "why": "By Hervé Tullet. An interactive book where kids press, shake and tilt the pages.",
         "know": "Feels like a game. Kids ask for it again and again.",
-        "url": "https://www.amazon.com/s?k=press+here+herve+tullet",
+        "url": "https://www.amazon.com/dp/1452178593",
         "aff": false
       },
       {
@@ -309,7 +318,7 @@
         "ages": "2 3",
         "why": "Silly rhymes for every letter, with the big and small letter shown together.",
         "know": "Short pages, so it works even for wiggly listeners.",
-        "url": "https://www.amazon.com/s?k=dr+seuss+abc+book",
+        "url": "https://www.amazon.com/dp/0679882812",
         "aff": false
       },
       {
@@ -318,7 +327,7 @@
         "ages": "3 45",
         "why": "By Keith Baker. Tiny peas show jobs and hobbies for each letter of the alphabet.",
         "know": "Lots of small details to point at and talk about.",
-        "url": "https://www.amazon.com/s?k=lmno+peas+keith+baker",
+        "url": "https://www.amazon.com/dp/1416991417",
         "aff": false
       },
       {
@@ -327,7 +336,7 @@
         "ages": "2 3 45",
         "why": "By Ellen Stoll Walsh. Three white mice step in paint and learn how colors mix.",
         "know": "Easy to follow with a real color mixing activity.",
-        "url": "https://www.amazon.com/s?k=mouse+paint+ellen+stoll+walsh",
+        "url": "https://www.amazon.com/dp/0152001182",
         "aff": false
       },
       {
@@ -336,7 +345,7 @@
         "ages": "2 3",
         "why": "By Eric Litwin, art by James Dean. A cat steps in things and his shoes change color. Has a fun song.",
         "know": "Kids learn the repeating line fast and read along.",
-        "url": "https://www.amazon.com/s?k=pete+the+cat+i+love+my+white+shoes",
+        "url": "https://www.amazon.com/dp/0061906220",
         "aff": false
       },
       {
@@ -345,7 +354,7 @@
         "ages": "2 3",
         "why": "By Mem Fox, art by Helen Oxenbury. Gentle rhymes and counting with babies from around the world.",
         "know": "Board book version is sturdy for toddlers.",
-        "url": "https://www.amazon.com/s?k=ten+little+fingers+and+ten+little+toes",
+        "url": "https://www.amazon.com/dp/0547366205",
         "aff": false
       },
       {
@@ -354,7 +363,7 @@
         "ages": "3 45",
         "why": "By Janan Cain. Bright pictures and simple words for feelings like silly, scared and proud.",
         "know": "Good for talking about feelings after a hard moment.",
-        "url": "https://www.amazon.com/s?k=the+way+i+feel+janan+cain",
+        "url": "https://www.amazon.com/dp/1884734715",
         "aff": false
       }
     ]
@@ -399,7 +408,7 @@
         "ages": "3 45",
         "why": "Cute monsters act out words while kids drag letters into place. Builds letter sounds and vocabulary.",
         "know": "One time purchase, no ads.",
-        "url": "https://www.originatorkids.com/",
+        "url": "https://apps.apple.com/us/app/endless-alphabet/id591626572",
         "aff": false
       },
       {
@@ -472,15 +481,6 @@
         "why": "Hundreds of free toddler and preschool printables: tracing, alphabet games, puzzles and scissor practice.",
         "know": "Free to download for home use.",
         "url": "https://www.totschooling.net/",
-        "aff": false
-      },
-      {
-        "name": "The Measured Mom",
-        "tag": "Free and paid · Ages 3 to 6",
-        "ages": "3 45",
-        "why": "Letter, sound and early reading printables made by a former teacher. Lots of free samples.",
-        "know": "Leans more to ages 4 and up.",
-        "url": "https://www.themeasuredmom.com/",
         "aff": false
       },
       {
