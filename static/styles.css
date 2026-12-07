@@ -64,3 +64,17 @@ footer a{color:var(--muted)}
 article.prose h2{margin-top:1.4em}
 article.prose li{margin-bottom:.4em}
 .feature ul{margin:.3em 0 0;padding-left:1.2em}
+.compare-h{margin-top:1.2em}
+.compare{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.compare table{border-collapse:collapse;width:100%;min-width:820px;font-size:.88rem}
+.compare th,.compare td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line)}
+.compare thead th{background:var(--sage-soft);color:#3f4f35;font-weight:700;white-space:nowrap}
+.compare tbody tr:nth-child(even){background:var(--cream)}
+.compare tbody tr:last-child th,.compare tbody tr:last-child td{border-bottom:0}
+.compare tbody th a{color:var(--red-dark);font-weight:700;text-decoration:none}
+.grid.detail{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.item.detail .why{flex:0}
+.facts{margin:6px 0 0;font-size:.88rem;flex:1}
+.facts dt{font-weight:700;color:#56684a;margin-top:8px}
+.facts dd{margin:2px 0 0;color:var(--ink)}
+.item.detail{scroll-margin-top:90px}

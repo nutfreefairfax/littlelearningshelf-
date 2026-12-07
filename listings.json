@@ -3,7 +3,7 @@
     "title": "Preschool homeschool curriculum for ages 2 to 5 | Little Learning Shelf",
     "description": "Complete preschool homeschool curriculum for ages 2 to 5 that you buy once, sorted by age, with honest notes.",
     "h1": "Full preschool curriculum for learning at home",
-    "intro": "Only complete programs here: a full year of lessons in one purchase, with no subscription. Looking for single workbooks instead? See the workbooks shelf.",
+    "intro": "Only complete programs here: a full year of lessons in one purchase, with no subscription. Use the table to compare at a glance, then read each card for the details. Facts come from each publisher's own page (checked December 2026). Prices change, so check before you buy. Looking for single workbooks instead? See the workbooks shelf.",
     "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
     "items": [
       {
@@ -13,7 +13,19 @@
         "why": "A full preschool year: 90 short, open and go lessons with songs, stories and hands on activities for letters, sounds and numbers.",
         "know": "Faith based content is woven through the lessons. You buy it once, no subscription.",
         "url": "https://www.goodandbeautiful.com/products/preschool-language-arts-course-set",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Open and go lessons with games, songs and stories",
+          "faith": "Christian",
+          "length": "90 lessons",
+          "daily": "Not listed by the publisher. Lessons are short.",
+          "format": "Printed books (PDF version also sold)",
+          "included": "Course Book with 90 lessons, 9 Folder Activities with punch out games, Practice Sheets, letter sound songs and videos",
+          "extra": "Basic supplies like crayons and scissors. This is a language arts course (letters, sounds, early numbers), so add your own nature, art and play if you want a fuller day.",
+          "prep": "Low. Open the book and go.",
+          "price": "$48.97 for the printed set",
+          "best": "Families who want short, clear lessons with a Christian focus and a set path into their Kindergarten level."
+        }
       },
       {
         "name": "Blossom and Root Early Years Vol. 1",
@@ -22,7 +34,19 @@
         "why": "Secular, nature based and creative. Lots of picture books, art and outdoor time.",
         "know": "Digital download you buy once. Best for families who like a gentle, slow pace.",
         "url": "https://www.blossomandroot.com/early-years-vol-1",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Nature based and Charlotte Mason inspired. Hands on, with art, music and picture books",
+          "faith": "Secular",
+          "length": "36 weeks",
+          "daily": "About 30 to 60 minutes, 4 to 5 days a week (lessons are around 10 minutes each)",
+          "format": "PDF you print (160 page parent guide, plus an optional planner)",
+          "included": "Weekly plans for nature study, picture study, composer study, art projects, book activities, early math and science, and kitchen activities",
+          "extra": "Picture books from the book list (most are at the library), a few basic art supplies and household items",
+          "prep": "Low. About 30 minutes a week.",
+          "price": "$22",
+          "best": "Families who want a gentle, arts and nature year for a young child who is not ready for letters yet."
+        }
       },
       {
         "name": "Blossom and Root Early Years Vol. 2",
@@ -31,7 +55,19 @@
         "why": "The pre K follow up to Vol. 1. Gently adds letters and letter sounds with nature, art and picture books.",
         "know": "Digital download you buy once. Secular.",
         "url": "https://www.blossomandroot.com/early-years-vol-2",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Nature based and Charlotte Mason inspired, now with letters, letter sounds and early math",
+          "faith": "Secular",
+          "length": "36 weeks",
+          "daily": "About 30 to 60 minutes, 4 to 5 days a week",
+          "format": "PDF you print (217 page parent guide, plus an optional planner)",
+          "included": "Weekly plans for letters and letter sounds, early math, STEM activities, nature study, picture and music study, art, book activities and kitchen activities",
+          "extra": "Picture books from the book list (most are at the library), basic art supplies and household items",
+          "prep": "Low. About 30 minutes a week.",
+          "price": "$45",
+          "best": "A 4 or 5 year old who is curious about letters, in a family that wants hands on learning instead of workbooks."
+        }
       },
       {
         "name": "The Peaceful Preschool",
@@ -40,7 +76,19 @@
         "why": "A full 26 week program built around one letter a week, with picture books, crafts, cooking and nature time.",
         "know": "You buy it once. Some add on cards are faith based, but the main plan works for any family.",
         "url": "https://thepeacefulpress.com/products/the-peaceful-preschool-bundle",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Literature based letter of the week, with crafts, baking and nature walks",
+          "faith": "No faith content listed for this bundle",
+          "length": "26 weeks (one letter a week)",
+          "daily": "Not listed by the publisher",
+          "format": "PDF you print, or a printed copy that ships to you",
+          "included": "234 page Parent Guide with day by day plans, and a 109 page Printable Pack (letters in print and cursive, numbers 1 to 10, craft patterns)",
+          "extra": "Picture books from the book list, craft and baking supplies. Recipes are in a separate cookbook.",
+          "prep": "Low. Open and go.",
+          "price": "$49 for the digital bundle",
+          "best": "Families who love reading aloud and want a calm, cozy rhythm with no screens and no worksheets."
+        }
       },
       {
         "name": "Playing Preschool by Busy Toddler",
@@ -49,7 +97,19 @@
         "why": "A full year of play based lessons: 38 weeks of daily plans for letters, math, science, art and motor skills, using simple things you already have.",
         "know": "Digital program you buy once (a 300+ page PDF). Year 2 is sold separately.",
         "url": "https://shop.busytoddler.com/product/playing-preschool-complete-program/",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Play based. Learning through hands on activities, not worksheets",
+          "faith": "Secular",
+          "length": "38 weeks (19 units)",
+          "daily": "About 45 to 60 minutes a day",
+          "format": "PDF you print (314 pages)",
+          "included": "Daily lesson plans, a Start Up Guide, a book list and supply list for every unit, 350+ activities, and a poem or song for each unit",
+          "extra": "Picture books from the lists and simple supplies most homes have, like paint, paper, sticky notes and playing cards",
+          "prep": "Low. Supplies are listed two weeks at a time.",
+          "price": "$39.90 (Year 2 is $39.90 more)",
+          "best": "Families who want a playful, structured plan written by a former teacher, at a low price."
+        }
       },
       {
         "name": "Timberdoodle Preschool Curriculum Kit",
@@ -58,7 +118,19 @@
         "why": "A complete year in one box: hands on games, puzzles, books, art supplies and early skill activities, with a weekly planner.",
         "know": "A bigger one time cost (from about $340), but everything is included. Comes in a Classic or a Nonreligious edition.",
         "url": "https://timberdoodle.com/products/preschool-curriculum-kit",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Hands on boxed kit: games, puzzles, books, workbooks and art supplies",
+          "faith": "You choose: Classic (faith based) or Nonreligious",
+          "length": "A full school year, planned day by day",
+          "daily": "Most parents say under 2 hours a day",
+          "format": "Boxed kit shipped to your home",
+          "included": "A handbook and an online scheduler, plus 10, 20 or 34 courses depending on the tier you pick",
+          "extra": "Very little. Almost everything comes in the box.",
+          "prep": "Low. The scheduler tells you what to do each day.",
+          "price": "$340.60 Basic, $598.42 Complete, $927.28 Elite",
+          "best": "Families who want everything in one box and are ready to spend more for it."
+        }
       },
       {
         "name": "Timberdoodle Pre-K Curriculum Kit",
@@ -67,7 +139,19 @@
         "why": "A full pre K year in one box, with reading readiness, early math, STEM building toys, art and sticker books.",
         "know": "You can customize what goes in the kit. Classic or Nonreligious editions.",
         "url": "https://timberdoodle.com/products/pre-k-curriculum-kit",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Hands on boxed kit with phonics, early math, logic games, science, art and STEM toys",
+          "faith": "You choose: Classic (faith based) or Nonreligious",
+          "length": "A full school year, planned day by day",
+          "daily": "Not listed for this kit (their preschool parents report under 2 hours a day)",
+          "format": "Boxed kit shipped to your home",
+          "included": "A handbook and an online scheduler, plus 10, 25 or 42 courses depending on the tier. Handwriting starts at this level.",
+          "extra": "Very little. Almost everything comes in the box, and you can swap items.",
+          "prep": "Low. The scheduler tells you what to do each day.",
+          "price": "$459 Basic, $845 Complete, $1,215 Elite",
+          "best": "A 4 year old getting ready to read next year, in a family that wants an all in one kit."
+        }
       },
       {
         "name": "Horizons Preschool for Threes",
@@ -76,7 +160,19 @@
         "why": "40 weeks of lessons in one complete set: student workbook, workbook companion, teacher's guide and a Bible story reader.",
         "know": "Christian content throughout. You buy the set once.",
         "url": "https://aop.com/products/horizons-preschool-for-3s-complete-grade-set-prs000",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Traditional and teacher led. Workbooks with lots of review (spiral learning)",
+          "faith": "Christian (Bible based)",
+          "length": "40 weeks",
+          "daily": "Not listed by the publisher",
+          "format": "Printed books",
+          "included": "Student workbook, workbook companion, teacher's guide with step by step lessons, and a Bible story reader",
+          "extra": "Craft and art supplies from the teacher's guide materials lists",
+          "prep": "Medium. Read the teacher's guide and gather materials ahead.",
+          "price": "$120 for the complete set",
+          "best": "Christian families who want a clear, school style plan for a 3 year old."
+        }
       },
       {
         "name": "Abeka K4 Parent Kit",
@@ -85,7 +181,19 @@
         "why": "170 days of planned lessons for phonics, reading, writing and numbers, with teaching aids. A very structured, traditional approach.",
         "know": "Christian content. The child's books are sold separately, so check the full list before you buy.",
         "url": "https://www.abeka.com/abekaonline/bookdescription.aspx?sbn=327654",
-        "aff": false
+        "aff": false,
+        "facts": {
+          "style": "Traditional and very structured. Phonics first, with lots of review",
+          "faith": "Christian (biblical worldview)",
+          "length": "170 lesson days",
+          "daily": "Under an hour for the core subjects",
+          "format": "Printed books (digital version also sold)",
+          "included": "Parent Kit: 170 days of lesson plans and teaching aids. Comes in Essential or Complete, print or cursive.",
+          "extra": "The K4 Child Kit (the child's own books) is a must and costs about $103 more",
+          "prep": "Medium. Plans are detailed, but there is more to teach each day.",
+          "price": "Parent kits about $183 to $312, plus the $103 Child Kit",
+          "best": "Families who want a school at home feel and early reading with strong phonics."
+        }
       }
     ]
   },

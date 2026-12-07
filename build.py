@@ -63,8 +63,28 @@ def item(i):
         btn = f'<a class="btn" href="{e(link(i["url"]))}"{rel} target="_blank">See it</a>'
     else:
         btn = '<span class="btn off">Coming soon</span>'
+    f = i.get("facts")
+    if f:
+        rows = "".join(f'<dt>{lab}</dt><dd>{e(f[k])}</dd>' for k, lab in FACT_LABELS if f.get(k))
+        return (f'<div class="item detail" id="{slugify(i["name"])}" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
+                f'<p class="why">{e(i["why"])}</p><dl class="facts">{rows}</dl><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
             f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
+
+FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), ("length", "Length"), ("daily", "Daily time"),
+               ("format", "Format"), ("included", "What you get"), ("extra", "What you buy or find extra"),
+               ("prep", "Parent prep"), ("price", "Price"), ("best", "Best for")]
+
+def slugify(n):
+    return "".join(ch if ch.isalnum() else "-" for ch in n.lower()).strip("-").replace("--", "-")
+
+def compare_table(items):
+    rows = "".join(f'<tr><th scope="row"><a href="#{slugify(i["name"])}">{e(i["name"])}</a></th><td>{e(i["tag"].replace("Ages ", ""))}</td>'
+                   f'<td>{e(i["facts"]["style"])}</td><td>{e(i["facts"]["faith"])}</td><td>{e(i["facts"]["length"])}</td>'
+                   f'<td>{e(i["facts"]["format"])}</td><td>{e(i["facts"]["price"])}</td></tr>' for i in items if i.get("facts"))
+    return ('<h2 class="compare-h">Compare at a glance</h2><div class="compare"><table><thead><tr><th>Program</th><th>Ages</th><th>Style</th>'
+            '<th>Religious or secular</th><th>Length</th><th>Format</th><th>Price</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+            '<p class="note">Tap a name to jump to its full details below.</p>')
 
 def category(slug, c):
     body = f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"])}</p>'
@@ -72,7 +92,10 @@ def category(slug, c):
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
-    body += AGES + '<div class="grid">' + "".join(item(i) for i in c["items"]) + "</div>"
+    if any(i.get("facts") for i in c["items"]):
+        body += compare_table(c["items"]) + '<h2 class="compare-h">Full details</h2>' + AGES + '<div class="grid detail">' + "".join(item(i) for i in c["items"]) + "</div>"
+    else:
+        body += AGES + '<div class="grid">' + "".join(item(i) for i in c["items"]) + "</div>"
     if c.get("pair") and SETTINGS["shop_url"]:
         body += f'<div class="feature"><h3>Pair it with a printable</h3><p>{e(c["pair"])}</p><a class="btn" href="printables.html">See printables</a></div>'
     body += "</div></section>"
