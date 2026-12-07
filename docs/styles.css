@@ -117,3 +117,7 @@ article.prose li{margin-bottom:.4em}
 @media(max-width:900px){.grid.starts.three-up{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.grid.starts.three-up{grid-template-columns:1fr}}
 .about-head .eyebrow{margin-bottom:.4em}
+/* full width text, titles on one line when they fit (JC) */
+h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
+.prose,.about-col,.hero p.lead{max-width:none}
+.about-head{max-width:none}
