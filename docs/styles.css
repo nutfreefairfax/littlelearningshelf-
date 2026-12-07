@@ -1,7 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap');
 :root{--bg:#ffffff;--card:#ffffff;--cream:#f8f5ef;--ink:#3b3631;--muted:#6f675e;--red:#b9765a;--red-dark:#9a5e45;--sage:#9aab8a;--sage-soft:#e6ebdf;--wood:#d9c3a5;--blue:#9db3bf;--blue-soft:#e3eaee;--line:#e8dfd2;--radius:20px}
 *{box-sizing:border-box}
-body{margin:0;font-family:'Nunito',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
+body{margin:0;font-family:'Nunito',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:19px}
+html{font-size:18px}
 a{color:var(--red-dark)}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.2;margin:0 0 .5em}
 h1{font-size:clamp(2rem,4.5vw,3rem)}
