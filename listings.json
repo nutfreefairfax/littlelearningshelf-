@@ -1,9 +1,9 @@
 {
   "curriculum": {
     "title": "Preschool homeschool curriculum for ages 2 to 5 | Little Learning Shelf",
-    "description": "Gentle, play based preschool homeschool curriculum options for ages 2 to 5, sorted by age, with honest notes.",
+    "description": "Preschool homeschool curriculum and workbooks for ages 2 to 5 that you buy once, sorted by age, with honest notes.",
     "h1": "Preschool curriculum for learning at home",
-    "intro": "You do not need a big boxed program for a 3 year old. These are gentle options that give you a simple plan for the week without turning home into a classroom.",
+    "intro": "You do not need a big program for a 3 year old. These are real preschool plans and workbooks you buy once, with no subscription, sorted by age.",
     "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
     "items": [
       {
@@ -11,7 +11,7 @@
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Colorful, open and go lessons with songs, stories and simple hands on activities.",
-        "know": "Faith based content is woven through the lessons.",
+        "know": "Faith based content is woven through the lessons. You buy it once, no subscription.",
         "url": "https://www.goodandbeautiful.com/",
         "aff": false
       },
@@ -20,44 +20,8 @@
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Secular, nature based and creative. Lots of picture books, art and outdoor time.",
-        "know": "Best for families who like a gentle, slow pace.",
+        "know": "Digital download you buy once. Best for families who like a gentle, slow pace.",
         "url": "https://www.blossomandroot.com/",
-        "aff": false
-      },
-      {
-        "name": "Simply Charlotte Mason",
-        "tag": "Ages 3 to 5",
-        "ages": "3 45",
-        "why": "Book based, short lessons, lots of read alouds and time outside. A calm approach for little ones.",
-        "know": "More of a philosophy and book list than a daily script.",
-        "url": "https://simplycharlottemason.com/",
-        "aff": false
-      },
-      {
-        "name": "KiwiCo Koala Crate",
-        "tag": "Ages 3 to 6",
-        "ages": "3 45",
-        "why": "A monthly box with two or three hands on projects and a matching story, built around one theme. Nice when you have no time to plan.",
-        "know": "It is a subscription with a few plan sizes. You can skip or cancel on their site.",
-        "url": "https://www.kiwico.com/koala",
-        "aff": false
-      },
-      {
-        "name": "KiwiCo Panda Crate",
-        "tag": "Up to 36 months",
-        "ages": "2",
-        "why": "Play kits made for babies and young toddlers, matched to what they are learning at each stage. A gentle start before Koala Crate.",
-        "know": "Made for under 3. Once your child turns 3, Koala Crate is the next step.",
-        "url": "https://www.kiwico.com/panda",
-        "aff": false
-      },
-      {
-        "name": "Time4Learning PreK",
-        "tag": "Ages 4 to 5",
-        "ages": "45",
-        "why": "Online, self paced lessons with videos and games when your child is ready for a bit more structure.",
-        "know": "Screen based. Best in small doses at this age.",
-        "url": "https://www.time4learning.com/",
         "aff": false
       },
       {
@@ -65,7 +29,7 @@
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "A 26 week plan built around one letter a week, with picture books, crafts, cooking and nature time.",
-        "know": "Some add on cards are faith based. The main plan works for any family.",
+        "know": "You buy it once. Some add on cards are faith based, but the main plan works for any family.",
         "url": "https://thepeacefulpress.com/collections/preschool-curriculum",
         "aff": false
       },
@@ -74,17 +38,71 @@
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Play based lessons that use simple things you already have at home, like tape, paper and cups.",
-        "know": "Digital program. You print the plans and gather supplies each week.",
+        "know": "Digital program you buy once. You print the plans and gather supplies each week.",
         "url": "https://busytoddler.com/",
         "aff": false
       },
       {
-        "name": "Lovevery Play Kits",
-        "tag": "Up to age 4",
+        "name": "Simply Charlotte Mason",
+        "tag": "Ages 3 to 5",
+        "ages": "3 45",
+        "why": "Book based, short lessons, lots of read alouds and time outside. A calm approach for little ones.",
+        "know": "More of a book list and teaching style than a daily script. Books are a one time buy.",
+        "url": "https://simplycharlottemason.com/",
+        "aff": false
+      },
+      {
+        "name": "Teach Your Child to Read in 100 Easy Lessons",
+        "tag": "Book · Ages 4 and up",
+        "ages": "45",
+        "why": "A classic step by step reading program in one book. About 20 minutes a day, with the script written out for the parent.",
+        "know": "Best when your child already knows some letter sounds and wants to read.",
+        "url": "https://www.amazon.com/s?k=teach+your+child+to+read+in+100+easy+lessons",
+        "aff": false
+      },
+      {
+        "name": "Brain Quest Workbook: Pre-K",
+        "tag": "Workbook · Ages 4 to 5",
+        "ages": "45",
+        "why": "A full year of short pages for letters, numbers, shapes and early reading, with stickers and a progress chart.",
+        "know": "Do a page or two a day. It goes fast if you rush it.",
+        "url": "https://www.amazon.com/s?k=brain+quest+workbook+pre-k",
+        "aff": false
+      },
+      {
+        "name": "Scholastic Pre-K Jumbo Workbook",
+        "tag": "Workbook · Ages 3 to 5",
+        "ages": "3 45",
+        "why": "Over 300 pages covering letters, numbers, colors, shapes and fine motor practice. Lots of practice for a low price.",
+        "know": "Black and white pages, so kids can color them in.",
+        "url": "https://www.amazon.com/s?k=scholastic+pre-k+jumbo+workbook",
+        "aff": false
+      },
+      {
+        "name": "School Zone Big Preschool Workbook",
+        "tag": "Workbook · Ages 3 to 5",
+        "ages": "3 45",
+        "why": "Colorful pages for ABCs, counting, matching and tracing. Easy for kids to do with little help.",
+        "know": "Pick a few pages a day instead of going in order.",
+        "url": "https://www.amazon.com/s?k=school+zone+big+preschool+workbook",
+        "aff": false
+      },
+      {
+        "name": "Kumon My First Book of Tracing",
+        "tag": "Workbook · Ages 2 and up",
         "ages": "2 3",
-        "why": "Wooden and organic cotton play kits sent every few months, matched to your child's stage, with a play guide for parents.",
-        "know": "On the pricier side. Each kit ships every two or three months.",
-        "url": "https://lovevery.com/",
+        "why": "Gentle tracing paths that build pencil control step by step, before letters and numbers.",
+        "know": "Kumon has a whole series. Cutting and pasting books are a nice next step.",
+        "url": "https://www.amazon.com/s?k=kumon+my+first+book+of+tracing",
+        "aff": false
+      },
+      {
+        "name": "Explode the Code: Get Ready for the Code",
+        "tag": "Workbook · Ages 4 to 5",
+        "ages": "45",
+        "why": "Phonics workbooks that teach letter sounds with pictures and simple writing. Book A is the starting point.",
+        "know": "Books A, B and C go in order. Very little parent prep.",
+        "url": "https://www.amazon.com/s?k=explode+the+code+get+ready+for+the+code+book+a",
         "aff": false
       }
     ]
@@ -96,6 +114,24 @@
     "intro": "The best learning toys are simple and open ended. Your child decides what to build, sort or pretend, and the learning happens on its own.",
     "pair": "Use counting bears with a sorting mat from curiouslittlered.",
     "items": [
+      {
+        "name": "KiwiCo kits for ages 3 to 6",
+        "tag": "Ages 3 to 6",
+        "ages": "3 45",
+        "why": "Single hands on kits for preschoolers, like art, science and pretend play projects. Everything comes in the box.",
+        "know": "These are one time purchases from the KiwiCo store. No subscription needed.",
+        "url": "https://www.kiwico.com/us/store/cp/3-6-years-old",
+        "aff": false
+      },
+      {
+        "name": "KiwiCo kits for ages 0 to 3",
+        "tag": "Up to age 3",
+        "ages": "2",
+        "why": "Play kits for babies and young toddlers, matched to what they are learning at each stage.",
+        "know": "Single kits from the KiwiCo store. No subscription needed.",
+        "url": "https://www.kiwico.com/us/store/cp/0-3-years-old",
+        "aff": false
+      },
       {
         "name": "LEGO DUPLO",
         "tag": "Ages 18 months and up",
@@ -421,12 +457,12 @@
     "pair": "",
     "items": [
       {
-        "name": "Homeschool Preschool and HP Activity Club",
-        "tag": "Free and $9 a month · Ages 2 to 5",
+        "name": "Homeschool Preschool printables",
+        "tag": "Free · Ages 2 to 5",
         "ages": "2 3 45",
-        "why": "Made by a former preschool teacher. Lots of free themed printables on the site, plus the HP Activity Club: a new pack each month with one short, print and go activity for every day.",
-        "know": "The club is $9 a month or $90 a year and you can cancel anytime. Members also get the older monthly packs.",
-        "url": "https://homeschoolpreschool.net/hp-activity-club/",
+        "why": "Made by a former preschool teacher. Hundreds of free themed printables for letters, counting, cutting and seasons.",
+        "know": "Free to print. No account needed.",
+        "url": "https://homeschoolpreschool.net/free-preschool-printables/",
         "aff": true
       },
       {
