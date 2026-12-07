@@ -81,3 +81,4 @@ article.prose li{margin-bottom:.4em}
 .grid.aligned .item .btn{align-self:end;justify-self:start}
 .grid.aligned .item .tag{justify-self:start}
 .grid.aligned .item .know{align-self:stretch}
+.aff-note{font-size:.85rem;color:var(--muted);margin:-.4em 0 1.2em}.aff-note a{color:var(--muted)}

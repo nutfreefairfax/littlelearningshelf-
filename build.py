@@ -45,7 +45,7 @@ def page(slug, title, desc, body, filt=False, navkey=None):
 <header class="site"><div class="wrap"><a class="logo" href="index.html">Little Learning <span>Shelf</span></a>
 <nav>{nav}</nav></div></header>
 <main>{body}</main>
-<footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.</div></footer>
+<footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. <a href="disclosure.html">Read our disclosure</a>.</div></footer>
 </body></html>
 """
 
@@ -91,7 +91,8 @@ def compare_table(items):
             '<p class="note">Tap a name to see its full details below.</p>')
 
 def category(slug, c):
-    body = f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"])}</p>'
+    body = (f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"])}</p>'
+            '<p class="aff-note">Some links on this shelf are affiliate links. We may earn a small commission at no extra cost to you. <a href="disclosure.html">Learn more</a></p>')
     if slug == "printables" and SETTINGS["shop_url"]:
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
@@ -105,7 +106,7 @@ def category(slug, c):
 
 HOME = """<section class="hero"><div class="wrap">
 <h1>Learning at home with a little one? <span>Start here.</span></h1>
-<p class="lead">All the best choices for ages 2&nbsp;to&nbsp;5 in one place: curriculum, toys, books, workbooks and printables. No more hopping from site to site. Researched picks, sorted by age, with honest notes.</p>
+<p class="lead">Thoughtfully researched learning resources for ages 2&nbsp;to&nbsp;5, all in one place: curriculum, toys, books, workbooks and printables. No more hopping from site to site. Sorted by age, with honest notes.</p>
 <p><a class="btn" href="toys.html">Browse the shelves</a> &nbsp; <a class="btn ghost" href="about.html">Why this shelf exists</a></p>
 </div></section>
 <section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
@@ -126,16 +127,28 @@ HOME = """<section class="hero"><div class="wrap">
 
 ABOUT = """<section><div class="wrap"><div class="prose">
 <h1>Why this shelf exists</h1>
-<p>Little Learning Shelf is run by a stay at home mom homeschooling a toddler. Most "best of" lists for toys and curriculum are written for school age kids, so it takes hours to find what fits a 2 to 5 year old.</p>
-<p>This site does that research for you. Every pick is researched using the brand's own information and age guidance, plus what parents say in public reviews, then sorted by age with honest notes on what to know before you buy. We don't claim to have personally tested every item.</p>
+<p>Little Learning Shelf was created by a mom who knows how much time it takes to find the right learning resources for little ones.</p>
+<p>When you're teaching at home, finding activities, toys, books, and curriculum that are actually appropriate for your child's age can take hours. Many recommendations are geared toward school age children, making it harder to find resources that fit the preschool years.</p>
+<p>I created this shelf to make that search easier.</p>
+<p>Here, you'll find thoughtfully researched learning resources for children ages 2 to 5, organized by age and category. Each pick is researched using the manufacturer's information, age recommendations, and publicly available parent reviews, with practical notes to help you understand what to expect before buying.</p>
+<p>Not every item has been personally tested, and we won't pretend otherwise. Our goal is to give parents useful information so they can make more informed choices for their little learners.</p>
 {SHOP}<h2>How picks are chosen</h2>
-<ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It should be easy to find in the US and still sold today.</li><li>It has to last. No fads and no daily deals.</li><li>If something has a known catch, the listing says so.</li></ul>
-<h2>Start here</h2><p>New to learning at home? Read <a href="how-to-start-preschool-at-home.html">how to start preschool at home</a>, or jump to activities for <a href="learning-activities-for-2-year-olds.html">2 year olds</a>, <a href="learning-activities-for-3-year-olds.html">3 year olds</a> and <a href="learning-activities-for-4-and-5-year-olds.html">4 and 5 year olds</a>.</p>
+<p>Not everything marketed as educational makes it onto this shelf.</p>
+<ul>
+<li><b>Age appropriate:</b> Recommendations should have a meaningful age range, not vague labels like "ages 2 to 12."</li>
+<li><b>Available:</b> Products should be reasonably easy to find in the US and currently available.</li>
+<li><b>Practical and lasting:</b> We prioritize resources with lasting learning value over passing trends and daily deals.</li>
+<li><b>Honest about the details:</b> If a product has limitations, age considerations, or something parents should know before buying, we'll include it.</li>
+</ul>
+<h2>Start here</h2>
+<p>New to learning at home? Start with our guide to <a href="how-to-start-preschool-at-home.html">How to Start Preschool at Home</a>.</p>
+<p>Looking for something for your child's age? Explore our learning resources for <a href="learning-activities-for-2-year-olds.html">2 year olds</a>, <a href="learning-activities-for-3-year-olds.html">3 year olds</a>, and <a href="learning-activities-for-4-and-5-year-olds.html">4 and 5 year olds</a>.</p>
+<p>Some links on this site are affiliate links. Read our <a href="disclosure.html">affiliate disclosure</a> to see how that works.</p>
 {CONTACT}</div></div></section>"""
 
 DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <h1>Affiliate disclosure</h1>
-<p>Some links on Little Learning Shelf are affiliate links. That means if you click a link and buy something, we may earn a small commission. It never costs you anything extra.</p>
+<p>Some links on Little Learning Shelf are affiliate links, and some are not. When you click an affiliate link and buy something, we may earn a small commission. It never costs you anything extra. Other links earn us nothing at all, and we include them simply because they are good picks.</p>
 {AMAZON}<p>Affiliate partners may include programs like KiwiCo (through the CJ Affiliate network) and Homeschool Preschool. Affiliate links are marked in the page code as sponsored, and we update this page when partners change.</p>
 <h2>How this affects what we list</h2>
 <p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf. Many picks on this site, including free printable sites, pay us nothing at all.</p>
