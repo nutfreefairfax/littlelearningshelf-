@@ -7,15 +7,6 @@
     "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
     "items": [
       {
-        "name": "Homeschool Preschool",
-        "tag": "Ages 2 to 6",
-        "ages": "2 3 45",
-        "why": "Printable, theme based preschool plans and activity packs. Easy to pick up one theme at a time.",
-        "know": "All printable, so plan on ink and some laminating.",
-        "url": "https://homeschoolpreschool.net/",
-        "aff": true
-      },
-      {
         "name": "The Good and the Beautiful Preschool",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
@@ -430,12 +421,12 @@
     "pair": "",
     "items": [
       {
-        "name": "Homeschool Preschool printables",
-        "tag": "Ages 2 to 6",
+        "name": "Homeschool Preschool and HP Activity Club",
+        "tag": "Free and $9 a month · Ages 2 to 5",
         "ages": "2 3 45",
-        "why": "Theme packs for letters, numbers, shapes and seasons.",
-        "know": "Many packs are sold in money saving bundles.",
-        "url": "https://homeschoolpreschool.net/",
+        "why": "Made by a former preschool teacher. Lots of free themed printables on the site, plus the HP Activity Club: a new pack each month with one short, print and go activity for every day.",
+        "know": "The club is $9 a month or $90 a year and you can cancel anytime. Members also get the older monthly packs.",
+        "url": "https://homeschoolpreschool.net/hp-activity-club/",
         "aff": true
       },
       {
