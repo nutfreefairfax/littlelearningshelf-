@@ -147,3 +147,19 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
   footer a{padding:4px 0}
   img{max-width:100%;height:auto}
 }
+
+/* Learning Toys sections */
+.item .tags{display:flex;flex-wrap:wrap;gap:6px;align-self:start;justify-self:start}
+.item .tags .tag{margin-bottom:10px}
+.tag.budget{background:#f1e6d8;color:#7a5a3a}
+.choose{background:var(--sage-soft);border-radius:var(--radius);padding:20px 24px;margin:0 0 24px}
+.choose h2{font-size:1.25rem;margin-bottom:.4em}
+.choose p{margin:0;color:#4a5a3f}
+.choose a{color:#3f5035;font-weight:700}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.jump a{font-size:.9rem;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);text-decoration:none}
+.jump a:hover{background:var(--sage-soft)}
+.shelf-sec{margin-top:34px;scroll-margin-top:80px}
+.shelf-sec h2{margin-bottom:.2em}
+.shelf-sec .sec-blurb{color:var(--muted);margin:0 0 16px}
+.jump .jump-label{font-size:.9rem;color:var(--muted);align-self:center;margin-right:2px}

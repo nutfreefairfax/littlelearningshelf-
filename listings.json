@@ -227,40 +227,10 @@
   "toys": {
     "title": "Learning toys for toddlers and preschoolers at home | Little Learning Shelf",
     "description": "Open ended learning toys for ages 2 to 5 that build fine motor, early math and pretend play skills, sorted by age.",
-    "h1": "Learning toys that get played with",
-    "intro": "The best learning toys are simple and open ended. Your child decides what to build, sort or pretend, and the learning happens on its own. Each card shows the skills, what's in the box, what it's made of and the list price. List prices come from each brand's own site (checked December 2026). Store prices change often, so check before you buy.",
+    "h1": "Learning Toys",
+    "intro": "Simple, open ended toys and learning materials for ages 2 to 5, grouped by the skills they build. Each card shows the skills, what's in the box, what it's made of and the list price. Prices come from each brand's own site (checked December 2026) and change often, so check before you buy.",
     "pair": "Use counting bears with a sorting mat from curiouslittlered.",
     "items": [
-      {
-        "name": "KiwiCo kits for ages 3 to 6",
-        "tag": "Ages 3 to 6",
-        "ages": "3 45",
-        "why": "Single hands on kits for preschoolers, like art, science and pretend play projects. Everything comes in the box.",
-        "know": "These are one time purchases from the KiwiCo store. No subscription needed.",
-        "url": "https://www.kiwico.com/us/store/cp/3-6-years-old",
-        "aff": false,
-        "facts": {
-          "skills": "Art, science and pretend play",
-          "box": "One project kit with all supplies",
-          "material": "Varies by kit",
-          "price_short": "Varies by kit"
-        }
-      },
-      {
-        "name": "KiwiCo kits for ages 0 to 3",
-        "tag": "Up to age 3",
-        "ages": "2",
-        "why": "Play kits for babies and young toddlers, matched to what they are learning at each stage.",
-        "know": "Single kits from the KiwiCo store. No subscription needed.",
-        "url": "https://www.kiwico.com/us/store/cp/0-3-years-old",
-        "aff": false,
-        "facts": {
-          "skills": "Senses, movement and early play",
-          "box": "One play kit for your child's stage",
-          "material": "Varies by kit",
-          "price_short": "Varies by kit"
-        }
-      },
       {
         "name": "LEGO DUPLO Brick Box",
         "tag": "Ages 18 months and up",
@@ -274,7 +244,8 @@
           "box": "65 bricks and pieces, 2 figures, storage box",
           "material": "Plastic",
           "price_short": "See store for price"
-        }
+        },
+        "section": "build"
       },
       {
         "name": "Magna-Tiles Classic 32 piece set",
@@ -289,7 +260,8 @@
           "box": "32 magnetic tiles (squares and triangles)",
           "material": "BPA free plastic",
           "price_short": "$49.99 list"
-        }
+        },
+        "section": "build"
       },
       {
         "name": "Three Bear Family Counters",
@@ -304,37 +276,8 @@
           "box": "96 bears in 3 sizes and 6 colors, tub, activity guide",
           "material": "Plastic",
           "price_short": "$27.99 list"
-        }
-      },
-      {
-        "name": "Melissa & Doug Primary Lacing Beads",
-        "tag": "Ages 3 and up",
-        "ages": "3 45",
-        "why": "Big wooden beads and laces. Builds the hand strength kids need for writing later.",
-        "know": "Start with chunky beads, then go smaller.",
-        "url": "https://www.amazon.com/dp/B00272N8L2",
-        "aff": false,
-        "facts": {
-          "skills": "Fine motor, colors, patterns",
-          "box": "30 beads and 2 laces",
-          "material": "Wood",
-          "price_short": "$19.99 list"
-        }
-      },
-      {
-        "name": "Play-Doh Starter Set",
-        "tag": "Ages 3 and up",
-        "ages": "3 45",
-        "why": "Squish, roll and cut. Simple, cheap, and good for fine motor skills and calm time.",
-        "know": "Keep lids on so it does not dry out.",
-        "url": "https://www.amazon.com/dp/B00TPMDNSU",
-        "aff": false,
-        "facts": {
-          "skills": "Fine motor, creativity, calm play",
-          "box": "4 cans of dough and 9 tools",
-          "material": "Dough and plastic tools",
-          "price_short": "See store for price"
-        }
+        },
+        "section": "math"
       },
       {
         "name": "Melissa & Doug Shape Sorting Cube",
@@ -349,7 +292,8 @@
           "box": "Wooden cube and 12 shapes",
           "material": "Wood",
           "price_short": "$20.99 list"
-        }
+        },
+        "section": "math"
       },
       {
         "name": "Melissa & Doug Farm Animals Chunky Puzzle",
@@ -364,7 +308,9 @@
           "box": "8 chunky pieces (7 animals and a barn)",
           "material": "Wood",
           "price_short": "$12.99 list"
-        }
+        },
+        "section": "math",
+        "budget": true
       },
       {
         "name": "Pattern Blocks and Boards",
@@ -379,6 +325,73 @@
           "box": "About 100 blocks in 6 shapes, 10 picture boards, storage case",
           "material": "Wooden case",
           "price_short": "See store for price"
+        },
+        "section": "math"
+      },
+      {
+        "name": "Melissa & Doug Primary Lacing Beads",
+        "tag": "Ages 3 and up",
+        "ages": "3 45",
+        "why": "Big wooden beads and laces. Builds the hand strength kids need for writing later.",
+        "know": "Start with chunky beads, then go smaller.",
+        "url": "https://www.amazon.com/dp/B00272N8L2",
+        "aff": false,
+        "facts": {
+          "skills": "Fine motor, colors, patterns",
+          "box": "30 beads and 2 laces",
+          "material": "Wood",
+          "price_short": "$19.99 list"
+        },
+        "section": "fine",
+        "budget": true
+      },
+      {
+        "name": "Play-Doh Starter Set",
+        "tag": "Ages 3 and up",
+        "ages": "3 45",
+        "why": "Squish, roll and cut. Simple, cheap, and good for fine motor skills and calm time.",
+        "know": "Keep lids on so it does not dry out.",
+        "url": "https://www.amazon.com/dp/B00TPMDNSU",
+        "aff": false,
+        "facts": {
+          "skills": "Fine motor, creativity, calm play",
+          "box": "4 cans of dough and 9 tools",
+          "material": "Dough and plastic tools",
+          "price_short": "Usually under $10"
+        },
+        "section": "fine",
+        "budget": true
+      },
+      {
+        "name": "Melissa & Doug Wooden Play Food Set",
+        "tag": "Ages 2 and up",
+        "ages": "2 3 45",
+        "why": "Pretend cooking builds language, counting and turn taking. One of the most played with toys at this age.",
+        "know": "Works with any toy kitchen, or a cardboard box stove you make together.",
+        "url": "https://www.amazon.com/dp/B0000BX8MA",
+        "aff": false,
+        "facts": {
+          "skills": "Pretend play, talking, sorting food groups",
+          "box": "21 food pieces and 4 crates",
+          "material": "Wood",
+          "price_short": "$30.99 list"
+        },
+        "section": "pretend"
+      },
+      {
+        "name": "Melissa & Doug Get Well Doctor's Kit",
+        "tag": "Ages 3 and up",
+        "ages": "3 45",
+        "section": "pretend",
+        "why": "Playing doctor builds new words, helps with feelings about checkups, and gets kids taking turns.",
+        "know": "No batteries or sounds. Stock can run low on the brand site, so check other stores too.",
+        "url": "https://www.melissaanddoug.com/products/get-well-doctors-kit-play-set",
+        "aff": false,
+        "facts": {
+          "skills": "Pretend play, talking, caring for others",
+          "box": "25 pieces, like a stethoscope, thermometer and bandages, plus a carry case",
+          "material": "Plastic and fabric",
+          "price_short": "$29.99 list"
         }
       },
       {
@@ -394,54 +407,129 @@
           "box": "40 letters, 2 inches tall, extra vowels",
           "material": "Plastic",
           "price_short": "$17.99 list"
-        }
+        },
+        "section": "letters",
+        "budget": true
       },
       {
-        "name": "Melissa & Doug Wooden Play Food Set",
-        "tag": "Ages 2 and up",
-        "ages": "2 3 45",
-        "why": "Pretend cooking builds language, counting and turn taking. One of the most played with toys at this age.",
-        "know": "Works with any toy kitchen, or a cardboard box stove you make together.",
-        "url": "https://www.amazon.com/dp/B0000BX8MA",
+        "name": "Learning Resources Alphabet Acorns",
+        "tag": "Ages 3 and up",
+        "ages": "3 45",
+        "section": "letters",
+        "why": "Each acorn has a capital letter outside and the lowercase letter inside, plus a tiny object that starts with that sound.",
+        "know": "Small parts. Not for children under 3. Start with the letters in your child's name.",
+        "url": "https://www.learningresources.com/item-alphabet-acorns-activity-set",
         "aff": false,
         "facts": {
-          "skills": "Pretend play, talking, sorting food groups",
-          "box": "21 food pieces and 4 crates",
-          "material": "Wood",
-          "price_short": "$30.99 list"
+          "skills": "Letters, sounds, matching, fine motor",
+          "box": "26 acorns that open, 26 mini objects, storage",
+          "material": "Plastic",
+          "price_short": "$35.99 list"
         }
       },
       {
-        "name": "MathLink Cubes",
-        "tag": "Ages 5 and up",
-        "ages": "45",
-        "why": "Linking cubes for counting, comparing longer and shorter, and making patterns.",
-        "know": "The brand rates this set for ages 5 and up. Free activity ideas are on the Learning Resources site.",
-        "url": "https://www.amazon.com/dp/B000URL296",
-        "aff": false,
-        "facts": {
-          "skills": "Counting, comparing, patterns",
-          "box": "100 linking cubes in 10 colors",
-          "material": "BPA free plastic",
-          "price_short": "$14.99 list"
-        }
-      },
-      {
-        "name": "Wooden wobble board",
-        "tag": "Ages 2 and up",
+        "name": "Kinderfeets Kinderboard",
+        "tag": "Ages 18 months and up",
         "ages": "2 3 45",
-        "why": "A curved board kids rock, climb, slide and turn into a bridge. Great for wiggly days indoors.",
-        "know": "Use on a rug or soft floor and stay close for little ones.",
-        "url": "https://www.amazon.com/dp/B08KGR21SB",
+        "section": "move",
+        "why": "A curved wooden board kids rock, balance, climb and slide on. It turns into a bridge, a boat or a cozy seat.",
+        "know": "Pricey, but it holds adults too, so it lasts for years. Use on a rug and stay close for little ones.",
+        "url": "https://kinderfeets.com/products/kinderboard",
         "aff": false,
         "facts": {
           "skills": "Balance, big movement, pretend play",
-          "box": "One curved board",
-          "material": "Wood",
-          "price_short": "See store for price"
+          "box": "One curved board, 32 inches long",
+          "material": "Beech wood",
+          "price_short": "About $110 to $120"
         }
+      },
+      {
+        "name": "Gonge River Stones",
+        "tag": "Ages 2 and up",
+        "ages": "2 3 45",
+        "section": "move",
+        "why": "Six stepping stones with non slip edges. Kids line them up to hop, balance and cross the pretend river.",
+        "know": "Works indoors or outside. Move them farther apart as your child gets steadier.",
+        "url": "https://kaplanco.com/product/61444/gonge-river-stones-set-of-6",
+        "aff": false,
+        "facts": {
+          "skills": "Balance, coordination, big movement",
+          "box": "6 stones in 2 sizes",
+          "material": "Plastic with rubber edges",
+          "price_short": "$92.95 list"
+        }
+      },
+      {
+        "name": "KiwiCo kits for ages 3 to 6",
+        "tag": "Ages 3 to 5",
+        "ages": "3 45",
+        "why": "Single hands on kits for preschoolers, like art, science and pretend play projects. Everything comes in the box.",
+        "know": "Single kits from the KiwiCo store, no subscription needed. KiwiCo rates these for ages 3 to 6, so they fit ages 3 to 5 here.",
+        "url": "https://www.kiwico.com/us/store/cp/3-6-years-old",
+        "aff": false,
+        "facts": {
+          "skills": "Art, science and pretend play",
+          "box": "One project kit with all supplies",
+          "material": "Varies by kit",
+          "price_short": "Varies by kit"
+        },
+        "section": "kits"
+      },
+      {
+        "name": "KiwiCo kits for ages 0 to 3",
+        "tag": "Ages 2 to 3",
+        "ages": "2",
+        "why": "Play kits for babies and young toddlers, matched to what they are learning at each stage.",
+        "know": "Single kits from the KiwiCo store, no subscription needed. On this shelf it fits age 2. Pick the kit for your child's age.",
+        "url": "https://www.kiwico.com/us/store/cp/0-3-years-old",
+        "aff": false,
+        "facts": {
+          "skills": "Senses, movement and early play",
+          "box": "One play kit for your child's stage",
+          "material": "Varies by kit",
+          "price_short": "Varies by kit"
+        },
+        "section": "kits"
       }
-    ]
+    ],
+    "sections": [
+      {
+        "id": "build",
+        "name": "Building",
+        "blurb": "Blocks and tiles for stacking, building and early shapes."
+      },
+      {
+        "id": "math",
+        "name": "Math and Sorting",
+        "blurb": "Counting, sorting, shapes and patterns, all through play."
+      },
+      {
+        "id": "fine",
+        "name": "Fine Motor and Sensory",
+        "blurb": "Squishing, threading and rolling. This builds the hand strength kids need for writing later."
+      },
+      {
+        "id": "pretend",
+        "name": "Pretend Play",
+        "blurb": "Acting out real life builds words, ideas and turn taking."
+      },
+      {
+        "id": "letters",
+        "name": "Letters and Language",
+        "blurb": "Hands on ways to meet letters and sounds before reading."
+      },
+      {
+        "id": "move",
+        "name": "Movement",
+        "blurb": "For wiggly days indoors. Balance and big body play."
+      },
+      {
+        "id": "kits",
+        "name": "Activity Kits",
+        "blurb": "Ready made project kits with everything in the box. Bought one at a time, no subscription."
+      }
+    ],
+    "choose": "There are thousands of toys called educational. We don't try to list them all. We look at the brand's age guidance and safety info, real learning value through play, toys kids can use in many ways again and again, fair value for the price, and what parents say in public reviews. Not every toy has been personally tested. <a href=\"about.html\">See how we pick</a>."
   },
   "books": {
     "title": "Best read aloud books for preschool at home | Little Learning Shelf",

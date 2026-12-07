@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
 DATA = json.loads((ROOT / "listings.json").read_text())
 GUIDES = json.loads((ROOT / "guides.json").read_text())
-NAV = [("curriculum", "Curriculum"), ("toys", "Toys"), ("books", "Books"), ("workbooks", "Workbooks"), ("printables", "Printables"), ("guides", "Guides"), ("about", "About")]
+NAV = [("curriculum", "Curriculum"), ("toys", "Learning Toys"), ("books", "Books"), ("workbooks", "Workbooks"), ("printables", "Printables"), ("guides", "Guides"), ("about", "About")]
 e = html.escape
 
 def link(url):
@@ -67,7 +67,8 @@ def item(i):
     f = i.get("facts")
     if f:
         rows = "".join(f'<li><b>{lab}:</b> {e(f[k])}</li>' for k, lab in (SUMMARY if "style_short" in f else TOY_SUMMARY) if f.get(k))
-        return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
+        budget = '<span class="tag budget">Budget friendly</span>' if i.get("budget") else ""
+        return (f'<div class="item" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
                 f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
             f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
@@ -99,7 +100,17 @@ def category(slug, c):
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
     aligned = " aligned" if all(i.get("facts") for i in c["items"]) else ""
-    body += AGES + f'<div class="grid{aligned}">' + "".join(item(i) for i in c["items"]) + "</div>"
+    if c.get("choose"):
+        body += f'<div class="choose"><h2>How we choose learning toys</h2><p>{c["choose"]}</p></div>'
+    if c.get("sections"):
+        jump = "".join(f'<a href="#{x["id"]}">{e(x["name"])}</a>' for x in c["sections"])
+        body += AGES + f'<div class="jump"><span class="jump-label">Jump to:</span>{jump}</div>'
+        for x in c["sections"]:
+            its = [i for i in c["items"] if i.get("section") == x["id"]]
+            body += (f'<div class="shelf-sec" id="{x["id"]}"><h2>{e(x["name"])}</h2><p class="sec-blurb">{e(x["blurb"])}</p>'
+                     f'<div class="grid{aligned}">' + "".join(item(i) for i in its) + '</div></div>')
+    else:
+        body += AGES + f'<div class="grid{aligned}">' + "".join(item(i) for i in c["items"]) + "</div>"
     if c.get("pair") and SETTINGS["shop_url"]:
         body += f'<div class="feature"><h3>Pair it with a printable</h3><p>{e(c["pair"])}</p><a class="btn" href="printables.html">See printables</a></div>'
     body += "</div></section>"
@@ -112,7 +123,7 @@ HOME = """<section class="hero"><div class="wrap">
 </div></section>
 <section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
 <a class="cat" href="curriculum.html"><div class="icon">&#128218;</div><h3>Curriculum</h3><p>Gentle, play based programs you can follow at home.</p></a>
-<a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning toys</h3><p>Simple toys built to last and grow with your child.</p></a>
+<a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning Toys</h3><p>Simple toys built to last and grow with your child.</p></a>
 <a class="cat" href="books.html"><div class="icon">&#128214;</div><h3>Books</h3><p>Read alouds for letters, numbers, colors and feelings.</p></a>
 <a class="cat" href="workbooks.html"><div class="icon">&#9999;&#65039;</div><h3>Workbooks</h3><p>A page or two a day for letters, numbers and tracing.</p></a>
 <a class="cat" href="printables.html"><div class="icon">&#9986;&#65039;</div><h3>Printables</h3><p>Print, laminate, learn. Great for busy mornings.</p></a>
