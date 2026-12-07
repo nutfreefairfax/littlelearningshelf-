@@ -121,6 +121,7 @@ def main():
     for slug, h in pages.items(): (OUT / f"{slug}.html").write_text(h)
     robots = "User-agent: *\nDisallow: /\n" if SETTINGS["noindex"] else "User-agent: *\nAllow: /\n"
     (OUT / "robots.txt").write_text(robots)
+    (OUT / ".nojekyll").write_text("")
     print("built", len(pages), "pages")
 
 if __name__ == "__main__":
