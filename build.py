@@ -71,7 +71,7 @@ def category(slug, c):
 
 HOME = """<section class="hero"><div class="wrap">
 <h1>Learning at home with a little one? <span>Start here.</span></h1>
-<p class="lead">A small, honest shelf of the curriculum, toys, books, apps and printables that actually work for ages 2 to 5. Picked by a homeschooling mom, sorted by age, no fluff.</p>
+<p class="lead">A small, honest shelf of the curriculum, toys, books, apps and printables that actually work for ages 2&nbsp;to&nbsp;5. Picked by a homeschooling mom, sorted by age, no fluff.</p>
 <p><a class="btn" href="toys.html">Browse the shelves</a> &nbsp; <a class="btn ghost" href="about.html">Why this shelf exists</a></p>
 </div></section>
 <section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
