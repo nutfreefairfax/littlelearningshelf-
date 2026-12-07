@@ -43,6 +43,7 @@ def page(slug, title, desc, body, filt=False, navkey=None):
 {canon}<link rel="stylesheet" href="styles.css?v={VER}">{js}</head>
 <body>
 <header class="site"><div class="wrap"><a class="logo" href="index.html">Little Learning <span>Shelf</span></a>
+<input type="checkbox" id="navtoggle" class="navtoggle" aria-hidden="true"><label for="navtoggle" class="burger"><span class="bars"></span> Menu</label>
 <nav>{nav}</nav></div></header>
 <main>{body}</main>
 <footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. <a href="disclosure.html">Read our disclosure</a>.</div></footer>
