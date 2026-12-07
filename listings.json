@@ -1,16 +1,16 @@
 {
   "curriculum": {
     "title": "Preschool homeschool curriculum for ages 2 to 5 | Little Learning Shelf",
-    "description": "Preschool homeschool curriculum and workbooks for ages 2 to 5 that you buy once, sorted by age, with honest notes.",
-    "h1": "Preschool curriculum for learning at home",
-    "intro": "You do not need a big program for a 3 year old. These are real preschool plans and workbooks you buy once, with no subscription, sorted by age.",
+    "description": "Complete preschool homeschool curriculum for ages 2 to 5 that you buy once, sorted by age, with honest notes.",
+    "h1": "Full preschool curriculum for learning at home",
+    "intro": "Only complete programs here: a full year of lessons in one purchase, with no subscription. Looking for single workbooks instead? See the workbooks shelf.",
     "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
     "items": [
       {
         "name": "The Good and the Beautiful Preschool Course Set",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
-        "why": "Colorful, open and go lessons with songs, stories and simple hands on activities.",
+        "why": "A full preschool year: 90 short, open and go lessons with songs, stories and hands on activities for letters, sounds and numbers.",
         "know": "Faith based content is woven through the lessons. You buy it once, no subscription.",
         "url": "https://www.goodandbeautiful.com/products/preschool-language-arts-course-set",
         "aff": false
@@ -37,81 +37,54 @@
         "name": "The Peaceful Preschool",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
-        "why": "A 26 week plan built around one letter a week, with picture books, crafts, cooking and nature time.",
+        "why": "A full 26 week program built around one letter a week, with picture books, crafts, cooking and nature time.",
         "know": "You buy it once. Some add on cards are faith based, but the main plan works for any family.",
         "url": "https://thepeacefulpress.com/products/the-peaceful-preschool-bundle",
         "aff": false
       },
       {
         "name": "Playing Preschool by Busy Toddler",
-        "tag": "Ages 3 to 5",
+        "tag": "Ages 2.5 to 5",
         "ages": "3 45",
-        "why": "Play based lessons that use simple things you already have at home, like tape, paper and cups.",
-        "know": "Digital program you buy once. You print the plans and gather supplies each week.",
+        "why": "A full year of play based lessons: 38 weeks of daily plans for letters, math, science, art and motor skills, using simple things you already have.",
+        "know": "Digital program you buy once (a 300+ page PDF). Year 2 is sold separately.",
         "url": "https://shop.busytoddler.com/product/playing-preschool-complete-program/",
         "aff": false
       },
       {
-        "name": "Simply Charlotte Mason Preschool Plan",
+        "name": "Timberdoodle Preschool Curriculum Kit",
+        "tag": "Ages 2 to 4",
+        "ages": "2 3",
+        "why": "A complete year in one box: hands on games, puzzles, books, art supplies and early skill activities, with a weekly planner.",
+        "know": "A bigger one time cost (from about $340), but everything is included. Comes in a Classic or a Nonreligious edition.",
+        "url": "https://timberdoodle.com/products/preschool-curriculum-kit",
+        "aff": false
+      },
+      {
+        "name": "Timberdoodle Pre-K Curriculum Kit",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
-        "why": "Book based, short lessons, lots of read alouds and time outside. A calm approach for little ones.",
-        "know": "The plan is free. You only buy the books on the list, once.",
-        "url": "https://simplycharlottemason.com/planning/curriculum-guide/overview-chart/preschool-homeschool-curriculum/",
+        "why": "A full pre K year in one box, with reading readiness, early math, STEM building toys, art and sticker books.",
+        "know": "You can customize what goes in the kit. Classic or Nonreligious editions.",
+        "url": "https://timberdoodle.com/products/pre-k-curriculum-kit",
         "aff": false
       },
       {
-        "name": "Teach Your Child to Read in 100 Easy Lessons",
-        "tag": "Book · Ages 4 and up",
+        "name": "Horizons Preschool for Threes",
+        "tag": "Ages 3 to 4",
+        "ages": "3",
+        "why": "40 weeks of lessons in one complete set: student workbook, workbook companion, teacher's guide and a Bible story reader.",
+        "know": "Christian content throughout. You buy the set once.",
+        "url": "https://aop.com/products/horizons-preschool-for-3s-complete-grade-set-prs000",
+        "aff": false
+      },
+      {
+        "name": "Abeka K4 Parent Kit",
+        "tag": "Ages 4 to 5",
         "ages": "45",
-        "why": "A classic step by step reading program in one book. About 20 minutes a day, with the script written out for the parent.",
-        "know": "Best when your child already knows some letter sounds and wants to read.",
-        "url": "https://www.amazon.com/dp/0671631985",
-        "aff": false
-      },
-      {
-        "name": "Brain Quest Workbook: Pre-K",
-        "tag": "Workbook · Ages 4 to 5",
-        "ages": "45",
-        "why": "A full year of short pages for letters, numbers, shapes and early reading, with stickers and a progress chart.",
-        "know": "Do a page or two a day. It goes fast if you rush it.",
-        "url": "https://www.amazon.com/dp/1523517336",
-        "aff": false
-      },
-      {
-        "name": "Scholastic Pre-K Jumbo Workbook",
-        "tag": "Workbook · Ages 3 to 5",
-        "ages": "3 45",
-        "why": "Over 300 pages covering letters, numbers, colors, shapes and fine motor practice. Lots of practice for a low price.",
-        "know": "Black and white pages, so kids can color them in.",
-        "url": "https://www.amazon.com/dp/1338292153",
-        "aff": false
-      },
-      {
-        "name": "School Zone Big Preschool Workbook",
-        "tag": "Workbook · Ages 3 to 5",
-        "ages": "3 45",
-        "why": "Colorful pages for ABCs, counting, matching and tracing. Easy for kids to do with little help.",
-        "know": "Pick a few pages a day instead of going in order.",
-        "url": "https://www.amazon.com/dp/1681473992",
-        "aff": false
-      },
-      {
-        "name": "Kumon My First Book of Tracing",
-        "tag": "Workbook · Ages 2 and up",
-        "ages": "2 3",
-        "why": "Gentle tracing paths that build pencil control step by step, before letters and numbers.",
-        "know": "Kumon has a whole series. Cutting and pasting books are a nice next step.",
-        "url": "https://www.amazon.com/dp/1953845002",
-        "aff": false
-      },
-      {
-        "name": "Explode the Code: Get Ready for the Code",
-        "tag": "Workbook · Ages 4 to 5",
-        "ages": "45",
-        "why": "Phonics workbooks that teach letter sounds with pictures and simple writing. Book A is the starting point.",
-        "know": "Books A, B and C go in order. Very little parent prep.",
-        "url": "https://www.amazon.com/dp/0838878199",
+        "why": "170 days of planned lessons for phonics, reading, writing and numbers, with teaching aids. A very structured, traditional approach.",
+        "know": "Christian content. The child's books are sold separately, so check the full list before you buy.",
+        "url": "https://www.abeka.com/abekaonline/bookdescription.aspx?sbn=327654",
         "aff": false
       }
     ]
@@ -368,92 +341,65 @@
       }
     ]
   },
-  "apps": {
-    "title": "Learning apps worth the screen time for preschoolers | Little Learning Shelf",
-    "description": "A short list of learning apps for ages 2 to 5 that are actually worth the screen time.",
-    "h1": "Apps worth the screen time",
-    "intro": "Little kids learn best with real things in their hands. When you do use screens, these apps are calm and actually teach something.",
+  "workbooks": {
+    "title": "Preschool workbooks for learning at home | Little Learning Shelf",
+    "description": "Simple preschool workbooks and learn to read books for ages 2 to 5, sorted by age, with honest notes.",
+    "h1": "Workbooks for little learners",
+    "intro": "Not ready for a full curriculum? A good workbook gives you a simple page or two a day. These are popular, low cost and easy to start.",
     "pair": "",
     "items": [
       {
-        "name": "Khan Academy Kids",
-        "tag": "Free · Ages 2 to 8",
-        "ages": "2 3 45",
-        "why": "Reading, math and social skills with stories and games. Completely free.",
-        "know": "No ads and no subscriptions.",
-        "url": "https://www.khanacademy.org/kids",
+        "name": "Teach Your Child to Read in 100 Easy Lessons",
+        "tag": "Book · Ages 4 and up",
+        "ages": "45",
+        "why": "A classic step by step reading program in one book. About 20 minutes a day, with the script written out for the parent.",
+        "know": "Best when your child already knows some letter sounds and wants to read.",
+        "url": "https://www.amazon.com/dp/0671631985",
         "aff": false
       },
       {
-        "name": "HOMER",
-        "tag": "Ages 2 to 8",
-        "ages": "2 3 45",
-        "why": "A reading program that builds from letters and sounds to early reading.",
-        "know": "Subscription with a free trial. Set a reminder before it ends.",
-        "url": "https://learnwithhomer.com/",
+        "name": "Brain Quest Workbook: Pre-K",
+        "tag": "Workbook · Ages 4 to 5",
+        "ages": "45",
+        "why": "A full year of short pages for letters, numbers, shapes and early reading, with stickers and a progress chart.",
+        "know": "Do a page or two a day. It goes fast if you rush it.",
+        "url": "https://www.amazon.com/dp/1523517336",
         "aff": false
       },
       {
-        "name": "PBS KIDS Games",
-        "tag": "Free · Ages 2 to 8",
-        "ages": "2 3 45",
-        "why": "Games with favorite PBS characters covering math, science and creativity.",
-        "know": "Free and safe for little ones.",
-        "url": "https://pbskids.org/apps",
-        "aff": false
-      },
-      {
-        "name": "Endless Alphabet",
-        "tag": "Ages 3 and up",
+        "name": "Scholastic Pre-K Jumbo Workbook",
+        "tag": "Workbook · Ages 3 to 5",
         "ages": "3 45",
-        "why": "Cute monsters act out words while kids drag letters into place. Builds letter sounds and vocabulary.",
-        "know": "One time purchase, no ads.",
-        "url": "https://apps.apple.com/us/app/endless-alphabet/id591626572",
+        "why": "Over 300 pages covering letters, numbers, colors, shapes and fine motor practice. Lots of practice for a low price.",
+        "know": "Black and white pages, so kids can color them in.",
+        "url": "https://www.amazon.com/dp/1338292153",
         "aff": false
       },
       {
-        "name": "Sago Mini World",
-        "tag": "Ages 2 to 5",
+        "name": "School Zone Big Preschool Workbook",
+        "tag": "Workbook · Ages 3 to 5",
+        "ages": "3 45",
+        "why": "Colorful pages for ABCs, counting, matching and tracing. Easy for kids to do with little help.",
+        "know": "Pick a few pages a day instead of going in order.",
+        "url": "https://www.amazon.com/dp/1681473992",
+        "aff": false
+      },
+      {
+        "name": "Kumon My First Book of Tracing",
+        "tag": "Workbook · Ages 2 and up",
         "ages": "2 3",
-        "why": "Open ended pretend play in little worlds. No scores, no pressure.",
-        "know": "Subscription based.",
-        "url": "https://sagomini.com/",
+        "why": "Gentle tracing paths that build pencil control step by step, before letters and numbers.",
+        "know": "Kumon has a whole series. Cutting and pasting books are a nice next step.",
+        "url": "https://www.amazon.com/dp/1953845002",
         "aff": false
       },
       {
-        "name": "Duolingo ABC",
-        "tag": "Free · Ages 3 to 6",
-        "ages": "3 45",
-        "why": "Short phonics lessons that teach letters, sounds and first words, step by step.",
-        "know": "Free with no ads.",
-        "url": "https://www.duolingo.com/abc",
-        "aff": false
-      },
-      {
-        "name": "Starfall",
-        "tag": "Ages 2 to 8",
-        "ages": "2 3 45",
-        "why": "Simple, calm activities for ABCs, early reading and numbers. Has been around for years.",
-        "know": "Some content is free. A membership unlocks the rest.",
-        "url": "https://www.starfall.com/",
-        "aff": false
-      },
-      {
-        "name": "Lingokids",
-        "tag": "Ages 2 to 8",
-        "ages": "2 3 45",
-        "why": "Games and songs for early English, math and everyday skills.",
-        "know": "Subscription for full access. Turn off auto renew if you only want the trial.",
-        "url": "https://lingokids.com/",
-        "aff": false
-      },
-      {
-        "name": "ABCmouse",
-        "tag": "Ages 2 to 8",
-        "ages": "2 3 45",
-        "why": "A full step by step online learning path with reading, math, science and art.",
-        "know": "Subscription. A lot of content, so set a time limit.",
-        "url": "https://www.abcmouse.com/",
+        "name": "Explode the Code: Get Ready for the Code",
+        "tag": "Workbook · Ages 4 to 5",
+        "ages": "45",
+        "why": "Phonics workbooks that teach letter sounds with pictures and simple writing. Book A is the starting point.",
+        "know": "Books A, B and C go in order. Very little parent prep.",
+        "url": "https://www.amazon.com/dp/0838878199",
         "aff": false
       }
     ]

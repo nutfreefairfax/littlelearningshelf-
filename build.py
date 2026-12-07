@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
 DATA = json.loads((ROOT / "listings.json").read_text())
 GUIDES = json.loads((ROOT / "guides.json").read_text())
-NAV = [("curriculum", "Curriculum"), ("toys", "Toys"), ("books", "Books"), ("apps", "Apps"), ("printables", "Printables"), ("guides", "Guides"), ("about", "About")]
+NAV = [("curriculum", "Curriculum"), ("toys", "Toys"), ("books", "Books"), ("workbooks", "Workbooks"), ("printables", "Printables"), ("guides", "Guides"), ("about", "About")]
 e = html.escape
 
 def link(url):
@@ -80,14 +80,14 @@ def category(slug, c):
 
 HOME = """<section class="hero"><div class="wrap">
 <h1>Learning at home with a little one? <span>Start here.</span></h1>
-<p class="lead">All the best choices for ages 2&nbsp;to&nbsp;5 in one place: curriculum, toys, books, apps and printables. No more hopping from site to site. Researched picks, sorted by age, with honest notes.</p>
+<p class="lead">All the best choices for ages 2&nbsp;to&nbsp;5 in one place: curriculum, toys, books, workbooks and printables. No more hopping from site to site. Researched picks, sorted by age, with honest notes.</p>
 <p><a class="btn" href="toys.html">Browse the shelves</a> &nbsp; <a class="btn ghost" href="about.html">Why this shelf exists</a></p>
 </div></section>
 <section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
 <a class="cat" href="curriculum.html"><div class="icon">&#128218;</div><h3>Curriculum</h3><p>Gentle, play based programs you can follow at home.</p></a>
 <a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning toys</h3><p>Simple toys built to last and grow with your child.</p></a>
 <a class="cat" href="books.html"><div class="icon">&#128214;</div><h3>Books</h3><p>Read alouds for letters, numbers, colors and feelings.</p></a>
-<a class="cat" href="apps.html"><div class="icon">&#128241;</div><h3>Apps</h3><p>The few screen time apps worth it.</p></a>
+<a class="cat" href="workbooks.html"><div class="icon">&#9999;&#65039;</div><h3>Workbooks</h3><p>A page or two a day for letters, numbers and tracing.</p></a>
 <a class="cat" href="printables.html"><div class="icon">&#9986;&#65039;</div><h3>Printables</h3><p>Print, laminate, learn. Great for busy mornings.</p></a>
 <a class="cat soft" href="about.html"><div class="icon">&#127793;</div><h3>New here?</h3><p>How we pick and why this shelf exists.</p></a>
 </div></div></section>
@@ -113,7 +113,7 @@ DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <p>Some links on Little Learning Shelf are affiliate links. That means if you click a link and buy something, we may earn a small commission. It never costs you anything extra.</p>
 {AMAZON}<p>Affiliate partners may include programs like KiwiCo (through the CJ Affiliate network) and Homeschool Preschool. Affiliate links are marked in the page code as sponsored, and we update this page when partners change.</p>
 <h2>How this affects what we list</h2>
-<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf. Many picks on this site, including free apps and free printable sites, pay us nothing at all.</p>
+<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf. Many picks on this site, including free printable sites, pay us nothing at all.</p>
 <h2>How picks are researched</h2>
 <p>Picks are researched using each brand's own product details and age guidance, plus what parents share in public reviews. We do not claim to have personally tested every item. Prices, ages and plans can change, so always check the brand's site before you buy.</p>
 {SHOP}</div></div></section>"""
