@@ -125,26 +125,33 @@ HOME = """<section class="hero"><div class="wrap">
 {GUIDES}
 {SHOP}"""
 
-ABOUT = """<section><div class="wrap"><div class="prose">
+ABOUT = """<section class="about-intro"><div class="wrap"><div class="about-col">
+<p class="eyebrow">About Little Learning Shelf</p>
 <h1>Why this shelf exists</h1>
-<p>Little Learning Shelf was created by a mom who knows how much time it takes to find the right learning resources for little ones.</p>
+<p class="about-lead">Little Learning Shelf was created by a mom who knows how much time it takes to find the right learning resources for little ones.</p>
 <p>When you're teaching at home, finding activities, toys, books, and curriculum that are actually appropriate for your child's age can take hours. Many recommendations are geared toward school age children, making it harder to find resources that fit the preschool years.</p>
 <p>I created this shelf to make that search easier.</p>
 <p>Here, you'll find thoughtfully researched learning resources for children ages 2 to 5, organized by age and category. Each pick is researched using the manufacturer's information, age recommendations, and publicly available parent reviews, with practical notes to help you understand what to expect before buying.</p>
-<p>Not every item has been personally tested, and we won't pretend otherwise. Our goal is to give parents useful information so they can make more informed choices for their little learners.</p>
-{SHOP}<h2>How picks are chosen</h2>
-<p>Not everything marketed as educational makes it onto this shelf.</p>
-<ul>
-<li><b>Age appropriate:</b> Recommendations should have a meaningful age range, not vague labels like "ages 2 to 12."</li>
-<li><b>Available:</b> Products should be reasonably easy to find in the US and currently available.</li>
-<li><b>Practical and lasting:</b> We prioritize resources with lasting learning value over passing trends and daily deals.</li>
-<li><b>Honest about the details:</b> If a product has limitations, age considerations, or something parents should know before buying, we'll include it.</li>
-</ul>
-<h2>Start here</h2>
-<p>New to learning at home? Start with our guide to <a href="how-to-start-preschool-at-home.html">How to Start Preschool at Home</a>.</p>
-<p>Looking for something for your child's age? Explore our learning resources for <a href="learning-activities-for-2-year-olds.html">2 year olds</a>, <a href="learning-activities-for-3-year-olds.html">3 year olds</a>, and <a href="learning-activities-for-4-and-5-year-olds.html">4 and 5 year olds</a>.</p>
-<p>Some links on this site are affiliate links. Read our <a href="disclosure.html">affiliate disclosure</a> to see how that works.</p>
-{CONTACT}</div></div></section>"""
+<div class="about-callout"><p>Not every item has been personally tested, and we won't pretend otherwise. Our goal is to give parents useful information so they can make more informed choices for their little learners.</p></div>
+{SHOP}</div></div></section>
+<section class="band"><div class="wrap">
+<div class="about-head"><h2>How picks are chosen</h2><p>Not everything marketed as educational makes it onto this shelf.</p></div>
+<div class="rules">
+<div><div class="icon">&#127793;</div><h3>Age appropriate</h3><p>Recommendations should have a meaningful age range, not vague labels like "ages 2 to 12."</p></div>
+<div><div class="icon">&#128722;</div><h3>Available</h3><p>Products should be reasonably easy to find in the US and currently available.</p></div>
+<div><div class="icon">&#127795;</div><h3>Practical and lasting</h3><p>We prioritize resources with lasting learning value over passing trends and daily deals.</p></div>
+<div><div class="icon">&#128221;</div><h3>Honest about the details</h3><p>If a product has limitations, age considerations, or something parents should know before buying, we'll include it.</p></div>
+</div></div></section>
+<section><div class="wrap">
+<div class="about-head"><h2>Start here</h2><p>New to learning at home? Start with our guide. Looking for something for your child's age? Explore the age guides.</p></div>
+<div class="grid starts">
+<a class="cat soft" href="how-to-start-preschool-at-home.html"><div class="icon">&#127968;</div><h3>How to Start Preschool at Home</h3><p>Our guide for new homeschool parents.</p></a>
+<a class="cat" href="learning-activities-for-2-year-olds.html"><div class="icon">2</div><h3>2 year olds</h3><p>Learning resources for age 2.</p></a>
+<a class="cat" href="learning-activities-for-3-year-olds.html"><div class="icon">3</div><h3>3 year olds</h3><p>Learning resources for age 3.</p></a>
+<a class="cat" href="learning-activities-for-4-and-5-year-olds.html"><div class="icon">4+</div><h3>4 and 5 year olds</h3><p>Learning resources for ages 4 and 5.</p></a>
+</div>
+<p class="about-foot">Some links on this site are affiliate links. Read our <a href="disclosure.html">affiliate disclosure</a> to see how that works.</p>
+{CONTACT}</div></section>"""
 
 DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <h1>Affiliate disclosure</h1>
