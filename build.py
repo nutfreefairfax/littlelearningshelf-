@@ -95,7 +95,8 @@ def category(slug, c):
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
-    body += AGES + '<div class="grid">' + "".join(item(i) for i in c["items"]) + "</div>"
+    aligned = " aligned" if all(i.get("facts") for i in c["items"]) else ""
+    body += AGES + f'<div class="grid{aligned}">' + "".join(item(i) for i in c["items"]) + "</div>"
     if c.get("pair") and SETTINGS["shop_url"]:
         body += f'<div class="feature"><h3>Pair it with a printable</h3><p>{e(c["pair"])}</p><a class="btn" href="printables.html">See printables</a></div>'
     body += "</div></section>"

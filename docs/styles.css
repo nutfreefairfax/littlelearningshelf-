@@ -69,3 +69,15 @@ article.prose li{margin-bottom:.4em}
 .sum b{color:#56684a}
 .item .tag{white-space:nowrap}
 @media(max-width:640px){header.site nav{display:flex;flex-wrap:wrap;gap:6px 16px}header.site nav a{margin:0}}
+.grid.aligned{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));row-gap:0;column-gap:20px}
+.grid.aligned .item{display:grid;grid-row:span 9;grid-template-rows:subgrid;row-gap:0;margin-bottom:20px}
+.grid.aligned .item .tag{align-self:start}
+.grid.aligned .item h3{align-self:start}
+.grid.aligned .item .why{margin:0 0 12px}
+.grid.aligned .sum{display:grid;grid-row:span 4;grid-template-rows:subgrid;margin:0}
+.grid.aligned .sum li{display:flex;align-items:flex-start;gap:4px;flex-wrap:wrap}
+.grid.aligned .sum li:last-child{border-bottom:1px solid var(--line)}
+.grid.aligned .item .know{margin:14px 0;align-self:start}
+.grid.aligned .item .btn{align-self:end;justify-self:start}
+.grid.aligned .item .tag{justify-self:start}
+.grid.aligned .item .know{align-self:stretch}
