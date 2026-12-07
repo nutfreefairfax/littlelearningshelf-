@@ -8,6 +8,7 @@ SETTINGS = {
     "site_name": "Little Learning Shelf",
     "shop_url": "",          # curiouslittlered shop link, e.g. https://www.etsy.com/shop/...
     "amazon_tag": "",        # Amazon Associates tag, e.g. yourtag-20
+    "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
     "noindex": True,         # keep True until launch, then set False
     "year": "2026",
 }
@@ -124,6 +125,7 @@ def main():
     robots = "User-agent: *\nDisallow: /\n" if SETTINGS["noindex"] else "User-agent: *\nAllow: /\n"
     (OUT / "robots.txt").write_text(robots)
     (OUT / ".nojekyll").write_text("")
+    if SETTINGS["domain"]: (OUT / "CNAME").write_text(SETTINGS["domain"] + "\n")
     print("built", len(pages), "pages")
 
 if __name__ == "__main__":
