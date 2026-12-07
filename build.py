@@ -73,12 +73,12 @@ def category(slug, c):
 
 HOME = """<section class="hero"><div class="wrap">
 <h1>Learning at home with a little one? <span>Start here.</span></h1>
-<p class="lead">A small, honest shelf of the curriculum, toys, books, apps and printables that actually work for ages 2&nbsp;to&nbsp;5. Picked by a homeschooling mom, sorted by age, no fluff.</p>
+<p class="lead">A small, honest shelf of the curriculum, toys, books, apps and printables that fit ages 2&nbsp;to&nbsp;5. Researched picks, sorted by age, no fluff.</p>
 <p><a class="btn" href="toys.html">Browse the shelves</a> &nbsp; <a class="btn ghost" href="about.html">Why this shelf exists</a></p>
 </div></section>
 <section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
 <a class="cat" href="curriculum.html"><div class="icon">&#128218;</div><h3>Curriculum</h3><p>Gentle, play based programs you can follow at home.</p></a>
-<a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning toys</h3><p>Toys that teach and still get played with months later.</p></a>
+<a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning toys</h3><p>Simple toys built to last and grow with your child.</p></a>
 <a class="cat" href="books.html"><div class="icon">&#128214;</div><h3>Books</h3><p>Read alouds for letters, numbers, colors and feelings.</p></a>
 <a class="cat" href="apps.html"><div class="icon">&#128241;</div><h3>Apps</h3><p>The few screen time apps worth it.</p></a>
 <a class="cat" href="printables.html"><div class="icon">&#9986;&#65039;</div><h3>Printables</h3><p>Print, laminate, learn. Great for busy mornings.</p></a>
@@ -87,28 +87,28 @@ HOME = """<section class="hero"><div class="wrap">
 <section class="band"><div class="wrap"><h2>How things get on the shelf</h2><div class="how">
 <div><span class="num">1</span><h3>Age first</h3><p>Every pick is tagged by age, so you only see what fits your child right now.</p></div>
 <div><span class="num">2</span><h3>Lasts for years</h3><p>No daily deals or trendy gadgets. Only things that stay useful and in print.</p></div>
-<div><span class="num">3</span><h3>Honest notes</h3><p>Each pick says what to know before you buy.</p></div>
+<div><span class="num">3</span><h3>Honest notes</h3><p>Each pick says what to know before you buy, based on the brand's details and real parent reviews.</p></div>
 </div></div></section>
 <section><div class="wrap"><div class="feature"><h2>Printables from curiouslittlered</h2>
 <p>Toddler friendly activity pages made by the mom behind this site. Letters, tracing, colors and seasonal fun.</p>
 <a class="btn" href="printables.html">See the printables</a></div></div></section>"""
 
 ABOUT = """<section><div class="wrap"><div class="prose">
-<h1>Hi, I'm the mom behind the shelf</h1>
-<p>I'm a stay at home mom homeschooling my toddler. When I started, I spent hours reading huge lists of "best" toys and curriculum, and most of them were written for school age kids or by people who never used the things.</p>
-<p>So I made the list I wanted: a small shelf of things that work for ages 2 to 5 at home, sorted by age, with honest notes on what to know before you buy.</p>
+<h1>Why this shelf exists</h1>
+<p>Little Learning Shelf is run by a stay at home mom homeschooling a toddler. Most "best of" lists for toys and curriculum are written for school age kids, so it takes hours to find what fits a 2 to 5 year old.</p>
+<p>This site does that research for you. Every pick is researched using the brand's own information and age guidance, plus what parents say in public reviews, then sorted by age with honest notes on what to know before you buy. We don't claim to have personally tested every item.</p>
 <p>I also make toddler printables at <b>curiouslittlered</b>. You will see them paired with the picks on this site.</p>
-<h2>How I choose</h2>
-<ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It has to last. No fads and no daily deals.</li><li>If something has a catch, I say so.</li></ul>
+<h2>How picks are chosen</h2>
+<ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It has to last. No fads and no daily deals.</li><li>If something has a known catch, the listing says so.</li></ul>
 </div></div></section>"""
 
-DISCLOSURE = """<section><div class="wrap"><div class="prose">
+DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <h1>Affiliate disclosure</h1>
 <p>Some links on Little Learning Shelf are affiliate links. That means if you click a link and buy something, we may earn a small commission. It never costs you anything extra.</p>
-<p>As an Amazon Associate, we earn from qualifying purchases.</p>
-<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf, and we list some free resources that pay us nothing.</p>
+{AMAZON}<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf, and we list some free resources that pay us nothing.</p>
 <p>curiouslittlered is our own printable shop. When you buy from it, you are supporting this site directly.</p>
 </div></div></section>"""
+DISCLOSURE = DISCLOSURE_T.replace("{AMAZON}", "<p>As an Amazon Associate, we earn from qualifying purchases.</p>\n" if SETTINGS["amazon_tag"] else "")
 
 def main():
     if OUT.exists(): shutil.rmtree(OUT)
