@@ -1,0 +1,73 @@
+{
+  "curriculum": {
+    "title": "Preschool homeschool curriculum for ages 2 to 5 | Little Learning Shelf",
+    "description": "Gentle, play based preschool homeschool curriculum options for ages 2 to 5, sorted by age, with honest notes.",
+    "h1": "Preschool curriculum for learning at home",
+    "intro": "You do not need a big boxed program for a 3 year old. These are gentle options that give you a simple plan for the week without turning home into a classroom.",
+    "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
+    "items": [
+      {"name": "Homeschool Preschool", "tag": "Ages 2 to 6", "ages": "2 3 45", "why": "Printable, theme based preschool plans and activity packs. Easy to pick up one theme at a time.", "know": "All printable, so plan on ink and some laminating.", "url": "https://homeschoolpreschool.net/", "aff": true},
+      {"name": "The Good and the Beautiful Preschool", "tag": "Ages 3 to 5", "ages": "3 45", "why": "Colorful, open and go lessons with songs, stories and simple hands on activities.", "know": "Faith based content is woven through the lessons.", "url": "https://www.goodandbeautiful.com/", "aff": true},
+      {"name": "Blossom and Root Early Years", "tag": "Ages 3 to 5", "ages": "3 45", "why": "Secular, nature based and creative. Lots of picture books, art and outdoor time.", "know": "Best for families who like a gentle, slow pace.", "url": "https://www.blossomandroot.com/", "aff": true},
+      {"name": "Simply Charlotte Mason", "tag": "Ages 3 to 5", "ages": "3 45", "why": "Book based, short lessons, lots of read alouds and time outside. A calm approach for little ones.", "know": "More of a philosophy and book list than a daily script.", "url": "https://simplycharlottemason.com/", "aff": true},
+      {"name": "KiwiCo Koala Crate", "tag": "Ages 2 to 4", "ages": "2 3", "why": "A monthly box with a ready made hands on project. Nice when you have no time to plan.", "know": "It is a subscription. You can cancel anytime on their site.", "url": "https://www.kiwico.com/", "aff": true},
+      {"name": "Time4Learning PreK", "tag": "Ages 4 to 5", "ages": "45", "why": "Online, self paced lessons with videos and games when your child is ready for a bit more structure.", "know": "Screen based. Best in small doses at this age.", "url": "https://www.time4learning.com/", "aff": true}
+    ]
+  },
+  "toys": {
+    "title": "Learning toys for toddlers and preschoolers at home | Little Learning Shelf",
+    "description": "Open ended learning toys for ages 2 to 5 that build fine motor, early math and pretend play skills, sorted by age.",
+    "h1": "Learning toys that get played with",
+    "intro": "The best learning toys are simple and open ended. Your child decides what to build, sort or pretend, and the learning happens on its own.",
+    "pair": "Use counting bears with a sorting mat from curiouslittlered.",
+    "items": [
+      {"name": "LEGO DUPLO", "tag": "Ages 18 months and up", "ages": "2 3", "why": "Big bricks for small hands. Building, colors, counting and lots of pretend play.", "know": "A basic brick box goes further than themed sets.", "url": "https://www.amazon.com/s?k=lego+duplo+brick+box", "aff": true},
+      {"name": "Magna-Tiles", "tag": "Ages 3 and up", "ages": "3 45", "why": "Magnetic tiles for building shapes, towers and houses. Great for early geometry.", "know": "Pricey, but they last for years and grow with your child.", "url": "https://www.amazon.com/s?k=magna-tiles", "aff": true},
+      {"name": "Three Bear Family Counters", "tag": "Ages 3 and up", "ages": "3 45", "why": "Little bears in three sizes and colors for sorting, counting and patterns.", "know": "Small pieces. Use with an adult nearby.", "url": "https://www.amazon.com/s?k=three+bear+family+counters", "aff": true},
+      {"name": "Lacing beads", "tag": "Ages 3 and up", "ages": "3 45", "why": "Big wooden beads and laces. Builds the hand strength kids need for writing later.", "know": "Start with chunky beads, then go smaller.", "url": "https://www.amazon.com/s?k=wooden+lacing+beads+toddler", "aff": true},
+      {"name": "Play-Doh starter set", "tag": "Ages 2 and up", "ages": "2 3 45", "why": "Squish, roll and cut. Simple, cheap, and good for fine motor skills and calm time.", "know": "Keep lids on so it does not dry out.", "url": "https://www.amazon.com/s?k=play-doh+starter+set", "aff": true},
+      {"name": "Wooden shape sorter", "tag": "Ages 2 and up", "ages": "2 3", "why": "Shapes, colors and problem solving in one classic toy.", "know": "Choose one with only 4 to 6 shapes for younger toddlers.", "url": "https://www.amazon.com/s?k=wooden+shape+sorter+toddler", "aff": true}
+    ]
+  },
+  "books": {
+    "title": "Best read aloud books for preschool at home | Little Learning Shelf",
+    "description": "Classic read aloud picture books for toddlers and preschoolers that teach letters, numbers, colors and feelings.",
+    "h1": "Read alouds for little learners",
+    "intro": "Reading together is the easiest homeschool lesson there is. These picture books teach without feeling like school.",
+    "pair": "Match each book with a letter or color activity page from curiouslittlered.",
+    "items": [
+      {"name": "Chicka Chicka Boom Boom", "tag": "Letters", "ages": "2 3", "why": "By Bill Martin Jr. and John Archambault. The alphabet climbs a coconut tree. Catchy and fun to say out loud.", "know": "The board book version holds up to little hands.", "url": "https://www.amazon.com/s?k=chicka+chicka+boom+boom", "aff": true},
+      {"name": "Brown Bear, Brown Bear, What Do You See?", "tag": "Colors", "ages": "2 3", "why": "By Bill Martin Jr., art by Eric Carle. Colors and animals with a repeating line kids learn fast.", "know": "Great first book for reading along.", "url": "https://www.amazon.com/s?k=brown+bear+brown+bear+what+do+you+see", "aff": true},
+      {"name": "The Very Hungry Caterpillar", "tag": "Numbers", "ages": "2 3 45", "why": "By Eric Carle. Counting, days of the week, and how a caterpillar becomes a butterfly.", "know": "Pairs well with a spring science week.", "url": "https://www.amazon.com/s?k=the+very+hungry+caterpillar", "aff": true},
+      {"name": "Ten Black Dots", "tag": "Numbers", "ages": "3 45", "why": "By Donald Crews. Simple counting from 1 to 10 with everyday objects.", "know": "Try making your own dot pictures after reading.", "url": "https://www.amazon.com/s?k=ten+black+dots+donald+crews", "aff": true},
+      {"name": "The Color Monster", "tag": "Feelings", "ages": "3 45", "why": "By Anna Llenas. Helps kids name feelings by matching each one to a color.", "know": "Helpful for big toddler emotions.", "url": "https://www.amazon.com/s?k=the+color+monster+anna+llenas", "aff": true},
+      {"name": "Press Here", "tag": "Colors", "ages": "3 45", "why": "By Hervé Tullet. An interactive book where kids press, shake and tilt the pages.", "know": "Feels like a game. Kids ask for it again and again.", "url": "https://www.amazon.com/s?k=press+here+herve+tullet", "aff": true}
+    ]
+  },
+  "apps": {
+    "title": "Learning apps worth the screen time for preschoolers | Little Learning Shelf",
+    "description": "A short list of learning apps for ages 2 to 5 that are actually worth the screen time.",
+    "h1": "Apps worth the screen time",
+    "intro": "Little kids learn best with real things in their hands. When you do use screens, these apps are calm and actually teach something.",
+    "pair": "",
+    "items": [
+      {"name": "Khan Academy Kids", "tag": "Free · Ages 2 to 8", "ages": "2 3 45", "why": "Reading, math and social skills with stories and games. Completely free.", "know": "No ads and no subscriptions.", "url": "https://www.khanacademy.org/kids", "aff": false},
+      {"name": "HOMER", "tag": "Ages 2 to 8", "ages": "2 3 45", "why": "A reading program that builds from letters and sounds to early reading.", "know": "Subscription with a free trial. Set a reminder before it ends.", "url": "https://learnwithhomer.com/", "aff": true},
+      {"name": "PBS KIDS Games", "tag": "Free · Ages 2 to 8", "ages": "2 3 45", "why": "Games with favorite PBS characters covering math, science and creativity.", "know": "Free and safe for little ones.", "url": "https://pbskids.org/apps", "aff": false},
+      {"name": "Endless Alphabet", "tag": "Ages 3 and up", "ages": "3 45", "why": "Cute monsters act out words while kids drag letters into place. Builds letter sounds and vocabulary.", "know": "One time purchase, no ads.", "url": "https://www.originatorkids.com/", "aff": false},
+      {"name": "Sago Mini World", "tag": "Ages 2 to 5", "ages": "2 3", "why": "Open ended pretend play in little worlds. No scores, no pressure.", "know": "Subscription based.", "url": "https://sagomini.com/", "aff": false}
+    ]
+  },
+  "printables": {
+    "title": "Toddler and preschool printables for learning at home | Little Learning Shelf",
+    "description": "Printable activity pages for toddlers and preschoolers: letters, tracing, colors, counting and seasonal fun.",
+    "h1": "Printables for busy mornings",
+    "intro": "Print, laminate, and you have a lesson ready in two minutes. Start with our own shop, then a few other favorites.",
+    "pair": "",
+    "items": [
+      {"name": "Homeschool Preschool printables", "tag": "Ages 2 to 6", "ages": "2 3 45", "why": "Theme packs for letters, numbers, shapes and seasons.", "know": "Many packs are sold in money saving bundles.", "url": "https://homeschoolpreschool.net/", "aff": true},
+      {"name": "Letter of the week packs", "tag": "Ages 3 and up", "ages": "3 45", "why": "One letter each week with tracing, coloring and a craft. A simple routine for a whole year.", "know": "curiouslittlered pack coming soon.", "url": "", "aff": false},
+      {"name": "Busy binder pages", "tag": "Ages 2 and up", "ages": "2 3", "why": "Velcro matching pages for colors, shapes and animals. Great for car rides and waiting rooms.", "know": "Laminate once, use for months.", "url": "", "aff": false}
+    ]
+  }
+}
