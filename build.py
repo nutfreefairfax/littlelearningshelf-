@@ -61,12 +61,12 @@ def item(i):
 
 def category(slug, c):
     body = f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"])}</p>'
-    if slug == "printables":
+    if slug == "printables" and SETTINGS["shop_url"]:
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
     body += AGES + '<div class="grid">' + "".join(item(i) for i in c["items"]) + "</div>"
-    if c.get("pair"):
+    if c.get("pair") and SETTINGS["shop_url"]:
         body += f'<div class="feature"><h3>Pair it with a printable</h3><p>{e(c["pair"])}</p><a class="btn" href="printables.html">See printables</a></div>'
     body += "</div></section>"
     return page(slug, c["title"], c["description"], body, filt=True)
@@ -89,16 +89,13 @@ HOME = """<section class="hero"><div class="wrap">
 <div><span class="num">2</span><h3>Lasts for years</h3><p>No daily deals or trendy gadgets. Only things that stay useful and in print.</p></div>
 <div><span class="num">3</span><h3>Honest notes</h3><p>Each pick says what to know before you buy, based on the brand's details and real parent reviews.</p></div>
 </div></div></section>
-<section><div class="wrap"><div class="feature"><h2>Printables from curiouslittlered</h2>
-<p>Toddler friendly activity pages made by the mom behind this site. Letters, tracing, colors and seasonal fun.</p>
-<a class="btn" href="printables.html">See the printables</a></div></div></section>"""
+{SHOP}"""
 
 ABOUT = """<section><div class="wrap"><div class="prose">
 <h1>Why this shelf exists</h1>
 <p>Little Learning Shelf is run by a stay at home mom homeschooling a toddler. Most "best of" lists for toys and curriculum are written for school age kids, so it takes hours to find what fits a 2 to 5 year old.</p>
 <p>This site does that research for you. Every pick is researched using the brand's own information and age guidance, plus what parents say in public reviews, then sorted by age with honest notes on what to know before you buy. We don't claim to have personally tested every item.</p>
-<p>I also make toddler printables at <b>curiouslittlered</b>. You will see them paired with the picks on this site.</p>
-<h2>How picks are chosen</h2>
+{SHOP}<h2>How picks are chosen</h2>
 <ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It has to last. No fads and no daily deals.</li><li>If something has a known catch, the listing says so.</li></ul>
 </div></div></section>"""
 
@@ -106,9 +103,14 @@ DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <h1>Affiliate disclosure</h1>
 <p>Some links on Little Learning Shelf are affiliate links. That means if you click a link and buy something, we may earn a small commission. It never costs you anything extra.</p>
 {AMAZON}<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf, and we list some free resources that pay us nothing.</p>
-<p>curiouslittlered is our own printable shop. When you buy from it, you are supporting this site directly.</p>
-</div></div></section>"""
+{SHOP}</div></div></section>"""
 DISCLOSURE = DISCLOSURE_T.replace("{AMAZON}", "<p>As an Amazon Associate, we earn from qualifying purchases.</p>\n" if SETTINGS["amazon_tag"] else "")
+
+HOME = HOME.replace("{SHOP}", """<section><div class="wrap"><div class="feature"><h2>Printables from curiouslittlered</h2>
+<p>Toddler friendly activity pages made by the mom behind this site. Letters, tracing, colors and seasonal fun.</p>
+<a class="btn" href="printables.html">See the printables</a></div></div></section>""" if SETTINGS["shop_url"] else "")
+ABOUT = ABOUT.replace("{SHOP}", "<p>I also make toddler printables at <b>curiouslittlered</b>. You will see them paired with the picks on this site.</p>\n" if SETTINGS["shop_url"] else "")
+DISCLOSURE = DISCLOSURE.replace("{SHOP}", "<p>curiouslittlered is our own printable shop. When you buy from it, you are supporting this site directly.</p>\n" if SETTINGS["shop_url"] else "")
 
 def main():
     if OUT.exists(): shutil.rmtree(OUT)
