@@ -9,14 +9,16 @@ SETTINGS = {
     "shop_url": "",          # curiouslittlered shop link, e.g. https://www.etsy.com/shop/...
     "amazon_tag": "",        # Amazon Associates tag, e.g. yourtag-20
     "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
-    "noindex": True,         # keep True until launch, then set False
+    "noindex": False,        # True hides the site from Google
+    "contact_email": "",     # shelf email; Contact page appears when this is set
     "year": "2026",
 }
 
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
 DATA = json.loads((ROOT / "listings.json").read_text())
-NAV = [("curriculum", "Curriculum"), ("toys", "Toys"), ("books", "Books"), ("apps", "Apps"), ("printables", "Printables"), ("about", "About")]
+GUIDES = json.loads((ROOT / "guides.json").read_text())
+NAV = [("curriculum", "Curriculum"), ("toys", "Toys"), ("books", "Books"), ("apps", "Apps"), ("printables", "Printables"), ("guides", "Guides"), ("about", "About")]
 e = html.escape
 
 def link(url):
@@ -25,8 +27,11 @@ def link(url):
         url = urlunparse(p._replace(query=urlencode(q)))
     return url
 
-def page(slug, title, desc, body, filt=False):
-    nav = "".join(f'<a{" class=\"active\"" if s == slug else ""} href="{s}.html">{n}</a>' for s, n in NAV)
+def page(slug, title, desc, body, filt=False, navkey=None):
+    navkey = navkey or slug
+    nav = "".join(f'<a{" class=\"active\"" if s == navkey else ""} href="{s}.html">{n}</a>' for s, n in NAV)
+    canon = f'<link rel="canonical" href="https://{SETTINGS["domain"]}/{"" if slug == "index" else slug + ".html"}">' if SETTINGS["domain"] else ""
+    contact = ' &middot; <a href="contact.html">Contact</a>' if SETTINGS["contact_email"] else ""
     robots = '<meta name="robots" content="noindex">\n' if SETTINGS["noindex"] else ""
     js = f'<script src="filter.js?v={VER}" defer></script>' if filt else ""
     return f"""<!doctype html>
@@ -34,12 +39,13 @@ def page(slug, title, desc, body, filt=False):
 {robots}<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<link rel="stylesheet" href="styles.css?v={VER}">{js}</head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%239aab8a%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Georgia%22%3EL%3C/text%3E%3C/svg%3E">
+{canon}<link rel="stylesheet" href="styles.css?v={VER}">{js}</head>
 <body>
 <header class="site"><div class="wrap"><a class="logo" href="index.html">Little Learning <span>Shelf</span></a>
 <nav>{nav}</nav></div></header>
 <main>{body}</main>
-<footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="about.html">About</a><br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.</div></footer>
+<footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.</div></footer>
 </body></html>
 """
 
@@ -52,7 +58,8 @@ AGES = '<div class="ages"><button class="on" data-age="all">All ages</button><bu
 
 def item(i):
     if i["url"]:
-        rel = ' rel="sponsored nofollow"' if i["aff"] else ""
+        aff = i["aff"] or (SETTINGS["amazon_tag"] and "amazon.com" in i["url"])
+        rel = ' rel="sponsored nofollow noopener"' if aff else ' rel="noopener"'
         btn = f'<a class="btn" href="{e(link(i["url"]))}"{rel} target="_blank">See it</a>'
     else:
         btn = '<span class="btn off">Coming soon</span>'
@@ -89,6 +96,7 @@ HOME = """<section class="hero"><div class="wrap">
 <div><span class="num">2</span><h3>Lasts for years</h3><p>No daily deals or trendy gadgets. Only things that stay useful and in print.</p></div>
 <div><span class="num">3</span><h3>Honest notes</h3><p>Each pick says what to know before you buy, based on the brand's details and real parent reviews.</p></div>
 </div></div></section>
+{GUIDES}
 {SHOP}"""
 
 ABOUT = """<section><div class="wrap"><div class="prose">
@@ -96,21 +104,65 @@ ABOUT = """<section><div class="wrap"><div class="prose">
 <p>Little Learning Shelf is run by a stay at home mom homeschooling a toddler. Most "best of" lists for toys and curriculum are written for school age kids, so it takes hours to find what fits a 2 to 5 year old.</p>
 <p>This site does that research for you. Every pick is researched using the brand's own information and age guidance, plus what parents say in public reviews, then sorted by age with honest notes on what to know before you buy. We don't claim to have personally tested every item.</p>
 {SHOP}<h2>How picks are chosen</h2>
-<ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It has to last. No fads and no daily deals.</li><li>If something has a known catch, the listing says so.</li></ul>
-</div></div></section>"""
+<ul><li>It has to fit a real age, not "ages 2 to 12".</li><li>It should be easy to find in the US and still sold today.</li><li>It has to last. No fads and no daily deals.</li><li>If something has a known catch, the listing says so.</li></ul>
+<h2>Start here</h2><p>New to learning at home? Read <a href="how-to-start-preschool-at-home.html">how to start preschool at home</a>, or jump to activities for <a href="learning-activities-for-2-year-olds.html">2 year olds</a>, <a href="learning-activities-for-3-year-olds.html">3 year olds</a> and <a href="learning-activities-for-4-and-5-year-olds.html">4 and 5 year olds</a>.</p>
+{CONTACT}</div></div></section>"""
 
 DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <h1>Affiliate disclosure</h1>
 <p>Some links on Little Learning Shelf are affiliate links. That means if you click a link and buy something, we may earn a small commission. It never costs you anything extra.</p>
-{AMAZON}<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf, and we list some free resources that pay us nothing.</p>
+{AMAZON}<p>Affiliate partners may include programs like KiwiCo (through the CJ Affiliate network) and Homeschool Preschool. Affiliate links are marked in the page code as sponsored, and we update this page when partners change.</p>
+<h2>How this affects what we list</h2>
+<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf. Many picks on this site, including free apps and free printable sites, pay us nothing at all.</p>
+<h2>How picks are researched</h2>
+<p>Picks are researched using each brand's own product details and age guidance, plus what parents share in public reviews. We do not claim to have personally tested every item. Prices, ages and plans can change, so always check the brand's site before you buy.</p>
 {SHOP}</div></div></section>"""
 DISCLOSURE = DISCLOSURE_T.replace("{AMAZON}", "<p>As an Amazon Associate, we earn from qualifying purchases.</p>\n" if SETTINGS["amazon_tag"] else "")
 
+HOME = HOME.replace("{GUIDES}", '<section><div class="wrap"><h2>Helpful guides</h2><div class="grid">' + "".join(f'<a class="cat" href="{g["slug"]}.html"><h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>' for g in GUIDES) + '</div><p><a href="guides.html">See all guides</a></p></div></section>')
 HOME = HOME.replace("{SHOP}", """<section><div class="wrap"><div class="feature"><h2>Printables from curiouslittlered</h2>
 <p>Toddler friendly activity pages made by the mom behind this site. Letters, tracing, colors and seasonal fun.</p>
 <a class="btn" href="printables.html">See the printables</a></div></div></section>""" if SETTINGS["shop_url"] else "")
+ABOUT = ABOUT.replace("{CONTACT}", '<p>Questions or a resource to suggest? <a href="contact.html">Get in touch</a>.</p>\n' if SETTINGS["contact_email"] else "")
 ABOUT = ABOUT.replace("{SHOP}", "<p>I also make toddler printables at <b>curiouslittlered</b>. You will see them paired with the picks on this site.</p>\n" if SETTINGS["shop_url"] else "")
 DISCLOSURE = DISCLOSURE.replace("{SHOP}", "<p>curiouslittlered is our own printable shop. When you buy from it, you are supporting this site directly.</p>\n" if SETTINGS["shop_url"] else "")
+
+PRIVACY = """<section><div class="wrap"><div class="prose">
+<h1>Privacy policy</h1>
+<p><i>Last updated December 7, 2026</i></p>
+<p>Little Learning Shelf is a simple website with lists and guides. We keep this short and plain.</p>
+<h2>What we collect</h2>
+<p>We do not ask you to sign up, and we do not collect your name, email or payment details on this site. There are no ads and no tracking tools of our own.</p>
+<h2>What our hosting and fonts may see</h2>
+<p>This site is hosted on GitHub Pages. Like most web hosts, GitHub may log basic technical details such as your IP address for security. Our fonts load from Google Fonts, which may also see your IP address. You can read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" target="_blank">GitHub privacy statement</a> and the <a href="https://policies.google.com/privacy" rel="noopener" target="_blank">Google privacy policy</a>.</p>
+<h2>Affiliate links and cookies</h2>
+<p>Some links are affiliate links. When you click one and visit a store, that store or affiliate network (for example CJ Affiliate) may set a cookie so the sale can be credited to us. Those cookies are set by them, not by this site, and are covered by their own privacy policies. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
+{CONTACT}<h2>Children</h2>
+<p>This site is written for parents and caregivers. We do not knowingly collect any information from children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we will update the date at the top of this page.</p>
+</div></div></section>"""
+PRIVACY = PRIVACY.replace("{CONTACT}", f'<h2>If you email us</h2>\n<p>If you write to us, we only use your email to reply. We never sell or share it.</p>\n' if SETTINGS["contact_email"] else "")
+
+def contact_page():
+    m = e(SETTINGS["contact_email"])
+    return f"""<section><div class="wrap"><div class="prose">
+<h1>Contact</h1>
+<p>Have a question, a resource you think belongs on the shelf, or a correction? We would love to hear from you.</p>
+<p class="big"><a class="btn" href="mailto:{m}">Email {m}</a></p>
+<p>We read every message and reply as soon as we can, usually within a few days.</p>
+<p>Brands: we are happy to look at products for ages 2 to 5. Listing is never paid, and we only add things that fit our <a href="about.html">picking rules</a>.</p>
+</div></div></section>"""
+
+def guides_index():
+    cards = "".join(f'<a class="cat" href="{g["slug"]}.html"><h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>' for g in GUIDES)
+    return f'<section><div class="wrap"><h1>Guides for learning at home</h1><p class="prose">Short, practical guides for parents of 2 to 5 year olds. Each one links to the picks that fit.</p><div class="grid">{cards}</div></div></section>'
+
+def guide_page(g):
+    others = "".join(f'<li><a href="{o["slug"]}.html">{e(o["h1"])}</a></li>' for o in GUIDES if o is not g)
+    return (f'<section><div class="wrap"><article class="prose"><p class="crumb"><a href="guides.html">Guides</a></p><h1>{e(g["h1"])}</h1>{g["body"]}'
+            f'<p class="note">This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p>'
+            f'<div class="feature"><h3>More guides</h3><ul>{others}</ul></div></article></div></section>')
 
 def main():
     if OUT.exists(): shutil.rmtree(OUT)
@@ -122,9 +174,19 @@ def main():
         "about": page("about", "About | Little Learning Shelf", "Why Little Learning Shelf exists and how picks are chosen.", ABOUT),
         "disclosure": page("disclosure", "Affiliate disclosure | Little Learning Shelf", "How affiliate links work on Little Learning Shelf.", DISCLOSURE),
     }
+    pages["privacy"] = page("privacy", "Privacy policy | Little Learning Shelf", "How Little Learning Shelf handles your privacy.", PRIVACY)
+    if SETTINGS["contact_email"]:
+        pages["contact"] = page("contact", "Contact | Little Learning Shelf", "Get in touch with Little Learning Shelf.", contact_page())
+    pages["guides"] = page("guides", "Guides for learning at home with ages 2 to 5 | Little Learning Shelf", "Short, practical guides for parents teaching toddlers and preschoolers at home.", guides_index())
+    for g in GUIDES: pages[g["slug"]] = page(g["slug"], g["title"], g["description"], guide_page(g), navkey="guides")
     for slug, c in DATA.items(): pages[slug] = category(slug, c)
     for slug, h in pages.items(): (OUT / f"{slug}.html").write_text(h)
     robots = "User-agent: *\nDisallow: /\n" if SETTINGS["noindex"] else "User-agent: *\nAllow: /\n"
+    if SETTINGS["domain"] and not SETTINGS["noindex"]:
+        base = f"https://{SETTINGS['domain']}/"
+        urls = "".join(f"<url><loc>{base}{'' if s == 'index' else s + '.html'}</loc></url>" for s in pages)
+        (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+        robots += f"Sitemap: {base}sitemap.xml\n"
     (OUT / "robots.txt").write_text(robots)
     (OUT / ".nojekyll").write_text("")
     if SETTINGS["domain"]: (OUT / "CNAME").write_text(SETTINGS["domain"] + "\n")
