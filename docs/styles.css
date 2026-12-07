@@ -75,7 +75,7 @@ article.prose li{margin-bottom:.4em}
 .grid.aligned .item h3{align-self:start}
 .grid.aligned .item .why{margin:0 0 12px}
 .grid.aligned .sum{display:grid;grid-row:span 4;grid-template-rows:subgrid;margin:0}
-.grid.aligned .sum li{display:flex;align-items:flex-start;gap:4px;flex-wrap:wrap}
+.grid.aligned .sum li{display:block}
 .grid.aligned .sum li:last-child{border-bottom:1px solid var(--line)}
 .grid.aligned .item .know{margin:14px 0;align-self:start}
 .grid.aligned .item .btn{align-self:end;justify-self:start}

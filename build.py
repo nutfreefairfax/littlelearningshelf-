@@ -65,7 +65,7 @@ def item(i):
         btn = '<span class="btn off">Coming soon</span>'
     f = i.get("facts")
     if f:
-        rows = "".join(f'<li><b>{lab}:</b> {e(f[k])}</li>' for k, lab in SUMMARY if f.get(k))
+        rows = "".join(f'<li><b>{lab}:</b> {e(f[k])}</li>' for k, lab in (SUMMARY if "style_short" in f else TOY_SUMMARY) if f.get(k))
         return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
                 f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
@@ -75,6 +75,7 @@ FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), (
                ("daily", "Daily time"), ("prep", "Parent prep"), ("format", "Format"), ("included", "What you get"),
                ("extra", "What you buy or find extra"), ("best", "Best for")]
 
+TOY_SUMMARY = [("skills", "Skills"), ("box", "In the box"), ("material", "Made of"), ("price_short", "Price")]
 SUMMARY = [("style_short", "Style"), ("faith_short", "Faith"), ("length", "Length"), ("price_short", "Price")]
 
 def slugify(n):
