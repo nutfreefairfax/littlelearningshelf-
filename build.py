@@ -65,9 +65,9 @@ def item(i):
         btn = '<span class="btn off">Coming soon</span>'
     f = i.get("facts")
     if f:
-        rows = "".join(f'<div class="fact{" wide" if k in WIDE else ""}"><dt>{lab}</dt><dd>{e(f[k])}</dd></div>' for k, lab in FACT_LABELS if f.get(k))
-        return (f'<div class="item detail" id="{slugify(i["name"])}" data-ages="{i["ages"]}"><div class="dhead"><div><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3></div>{btn}</div>'
-                f'<p class="why">{e(i["why"])}</p><dl class="facts">{rows}</dl><p class="know"><b>Good to know:</b> {e(i["know"])}</p></div>')
+        rows = "".join(f'<li><b>{lab}:</b> {e(f[k])}</li>' for k, lab in SUMMARY if f.get(k))
+        return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
+                f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
             f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
 
@@ -75,7 +75,7 @@ FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), (
                ("daily", "Daily time"), ("prep", "Parent prep"), ("format", "Format"), ("included", "What you get"),
                ("extra", "What you buy or find extra"), ("best", "Best for")]
 
-WIDE = {"format", "included", "extra", "best"}
+SUMMARY = [("style_short", "Style"), ("faith_short", "Faith"), ("length", "Length"), ("price_short", "Price")]
 
 def slugify(n):
     return "".join(ch if ch.isalnum() else "-" for ch in n.lower()).strip("-").replace("--", "-")
@@ -95,10 +95,7 @@ def category(slug, c):
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
-    if any(i.get("facts") for i in c["items"]):
-        body += compare_table(c["items"]) + '<h2 class="compare-h">Full details</h2>' + AGES + '<div class="grid detail">' + "".join(item(i) for i in c["items"]) + "</div>"
-    else:
-        body += AGES + '<div class="grid">' + "".join(item(i) for i in c["items"]) + "</div>"
+    body += AGES + '<div class="grid">' + "".join(item(i) for i in c["items"]) + "</div>"
     if c.get("pair") and SETTINGS["shop_url"]:
         body += f'<div class="feature"><h3>Pair it with a printable</h3><p>{e(c["pair"])}</p><a class="btn" href="printables.html">See printables</a></div>'
     body += "</div></section>"
