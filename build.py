@@ -1,4 +1,4 @@
-"""Builds the static site into ./site from listings.json and static/.
+"""Builds the static site into ./docs from listings.json and static/.
 Edit SETTINGS below, then run: python3 build.py"""
 import json, html, shutil, pathlib
 from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
@@ -12,7 +12,7 @@ SETTINGS = {
 }
 
 ROOT = pathlib.Path(__file__).parent
-OUT = ROOT / "site"
+OUT = ROOT / "docs"
 DATA = json.loads((ROOT / "listings.json").read_text())
 NAV = [("curriculum", "Curriculum"), ("toys", "Toys"), ("books", "Books"), ("apps", "Apps"), ("printables", "Printables"), ("about", "About")]
 e = html.escape
