@@ -104,3 +104,16 @@ article.prose li{margin-bottom:.4em}
 @media(max-width:900px){.grid.starts{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.grid.starts{grid-template-columns:1fr}}
 .about-foot{text-align:center;color:var(--muted);font-size:.9rem;margin-top:28px}
+.about-lead p{font-size:1.2rem;color:var(--ink);margin:0}
+.guide-intro .crumb{margin-bottom:1em}
+.guide-body .gbox{background:#fff;border-radius:var(--radius);padding:26px 28px;margin-bottom:20px}
+.guide-body .gbox h2{font-size:1.4rem}
+.guide-body .gbox p,.guide-body .gbox li{color:var(--muted)}
+.guide-body .gbox li b{color:var(--ink)}
+.guide-body .gbox li{margin-bottom:.4em}
+.guide-body .gbox>:last-child{margin-bottom:0}
+.guide-body .about-callout{margin-top:4px}
+.grid.starts.three-up{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.grid.starts.three-up{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid.starts.three-up{grid-template-columns:1fr}}
+.about-head .eyebrow{margin-bottom:.4em}

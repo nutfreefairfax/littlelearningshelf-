@@ -1,6 +1,6 @@
 """Builds the static site into ./docs from listings.json and static/.
 Edit SETTINGS below, then run: python3 build.py"""
-import json, html, shutil, pathlib, time
+import json, html, shutil, pathlib, time, re
 VER = time.strftime("%Y%m%d%H%M")
 from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
 
@@ -199,15 +199,38 @@ def contact_page():
 <p>Brands: we are happy to look at products for ages 2 to 5. Listing is never paid, and we only add things that fit our <a href="about.html">picking rules</a>.</p>
 </div></div></section>"""
 
+GUIDE_ICON = {"how-to-start-preschool-at-home": "&#127968;", "learning-activities-for-2-year-olds": "2",
+              "learning-activities-for-3-year-olds": "3", "learning-activities-for-4-and-5-year-olds": "4+"}
+GUIDE_ORDER = ["how-to-start-preschool-at-home", "learning-activities-for-2-year-olds",
+               "learning-activities-for-3-year-olds", "learning-activities-for-4-and-5-year-olds"]
+
+def guide_card(g):
+    soft = " soft" if g["slug"] == "how-to-start-preschool-at-home" else ""
+    return (f'<a class="cat{soft}" href="{g["slug"]}.html"><div class="icon">{GUIDE_ICON.get(g["slug"], "&#128214;")}</div>'
+            f'<h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>')
+
+def sorted_guides():
+    return sorted(GUIDES, key=lambda g: GUIDE_ORDER.index(g["slug"]) if g["slug"] in GUIDE_ORDER else 99)
+
 def guides_index():
-    cards = "".join(f'<a class="cat" href="{g["slug"]}.html"><h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>' for g in GUIDES)
-    return f'<section><div class="wrap"><h1>Guides for learning at home</h1><p class="prose">Short, practical guides for parents of 2 to 5 year olds. Each one links to the picks that fit.</p><div class="grid">{cards}</div></div></section>'
+    cards = "".join(guide_card(g) for g in sorted_guides())
+    return (f'<section class="about-intro"><div class="wrap"><div class="about-head"><p class="eyebrow">Guides</p>'
+            f'<h1>Guides for learning at home</h1><p>Short, practical guides for parents of 2 to 5 year olds. Each one links to the picks that fit.</p></div>'
+            f'<div class="grid starts">{cards}</div></div></section>')
 
 def guide_page(g):
-    others = "".join(f'<li><a href="{o["slug"]}.html">{e(o["h1"])}</a></li>' for o in GUIDES if o is not g)
-    return (f'<section><div class="wrap"><article class="prose"><p class="crumb"><a href="guides.html">Guides</a></p><h1>{e(g["h1"])}</h1>{g["body"]}'
-            f'<p class="note">This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p>'
-            f'<div class="feature"><h3>More guides</h3><ul>{others}</ul></div></article></div></section>')
+    parts = re.split(r'(?=<h2>)', g["body"])
+    intro, sections = parts[0], parts[1:]
+    boxes = "".join(f'<div class="gbox">{sec}</div>' for sec in sections)
+    others = "".join(guide_card(o) for o in sorted_guides() if o is not g)
+    return (f'<section class="about-intro"><div class="wrap"><div class="about-col guide-intro">'
+            f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>'
+            f'<div class="about-lead">{intro}</div></div></div></section>'
+            f'<section class="band"><div class="wrap"><div class="about-col guide-body">{boxes}'
+            f'<div class="about-callout"><p>This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p></div>'
+            f'</div></div></section>'
+            f'<section><div class="wrap"><div class="about-head"><h2>More guides</h2><p>Keep going with another guide.</p></div>'
+            f'<div class="grid starts three-up">{others}</div></div></section>')
 
 def main():
     if OUT.exists(): shutil.rmtree(OUT)
