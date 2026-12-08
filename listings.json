@@ -286,10 +286,10 @@
     "items": [
       {
         "name": "LEGO DUPLO Brick Box",
-        "tag": "Ages 18 months and up",
+        "tag": "Ages 2 to 3",
         "ages": "2 3",
         "why": "Big bricks for small hands. Building, colors, counting and lots of pretend play.",
-        "know": "A basic brick box goes further than themed sets.",
+        "know": "A basic brick box goes further than themed sets. LEGO rates DUPLO for 18 months and up.",
         "url": "https://www.amazon.com/dp/B07WJJF8PB",
         "aff": false,
         "facts": {
@@ -307,7 +307,7 @@
       },
       {
         "name": "Magna-Tiles Classic 32 piece set",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Magnetic tiles for building shapes, towers and houses. Great for early geometry.",
         "know": "Pricey, but they last for years and grow with your child.",
@@ -329,7 +329,7 @@
       },
       {
         "name": "Three Bear Family Counters",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Little bears in three sizes and colors for sorting, counting and patterns.",
         "know": "Small pieces. Use with an adult nearby.",
@@ -351,7 +351,7 @@
       },
       {
         "name": "Melissa & Doug Shape Sorting Cube",
-        "tag": "Ages 2 and up",
+        "tag": "Ages 2 to 3",
         "ages": "2 3",
         "why": "Shapes, colors and problem solving in one classic toy.",
         "know": "It has 12 shapes. For younger toddlers, hand over one shape at a time.",
@@ -373,7 +373,7 @@
       },
       {
         "name": "Melissa & Doug Farm Animals Chunky Puzzle",
-        "tag": "Ages 2 and up",
+        "tag": "Ages 2 to 3",
         "ages": "2 3",
         "why": "Big knob pieces that little hands can grab. Good for shapes, animals and early problem solving.",
         "know": "Pieces stand up on their own, so they double as pretend play animals.",
@@ -395,7 +395,7 @@
       },
       {
         "name": "Pattern Blocks and Boards",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Colorful wooden shapes for making pictures and copying patterns. Early geometry without worksheets.",
         "know": "The picture boards to copy make it easy to get started.",
@@ -411,7 +411,7 @@
       },
       {
         "name": "Melissa & Doug Primary Lacing Beads",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Big wooden beads and laces. Builds the hand strength kids need for writing later.",
         "know": "Start with chunky beads, then go smaller.",
@@ -428,7 +428,7 @@
       },
       {
         "name": "Play-Doh Starter Set",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Squish, roll and cut. Simple, cheap, and good for fine motor skills and calm time.",
         "know": "Keep lids on so it does not dry out.",
@@ -450,7 +450,7 @@
       },
       {
         "name": "Melissa & Doug Wooden Play Food Set",
-        "tag": "Ages 2 and up",
+        "tag": "Ages 2 to 5",
         "ages": "2 3 45",
         "why": "Pretend cooking builds language, counting and turn taking. One of the most played with toys at this age.",
         "know": "Works with any toy kitchen, or a cardboard box stove you make together.",
@@ -471,7 +471,7 @@
       },
       {
         "name": "Melissa & Doug Get Well Doctor's Kit",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "section": "pretend",
         "why": "Playing doctor builds new words, helps with feelings about checkups, and gets kids taking turns.",
@@ -492,7 +492,7 @@
       },
       {
         "name": "Jumbo Magnetic Uppercase Letters",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Fridge letters for spelling names, matching sounds and playing letter hunt.",
         "know": "Start with capitals. A matching lowercase set is sold separately.",
@@ -514,7 +514,7 @@
       },
       {
         "name": "Learning Resources Alphabet Acorns",
-        "tag": "Ages 3 and up",
+        "tag": "Ages 3 to 5",
         "ages": "3 45",
         "section": "letters",
         "why": "Each acorn has a capital letter outside and the lowercase letter inside, plus a tiny object that starts with that sound.",
@@ -536,11 +536,11 @@
       },
       {
         "name": "Kinderfeets Kinderboard",
-        "tag": "Ages 18 months and up",
+        "tag": "Ages 2 to 5",
         "ages": "2 3 45",
         "section": "move",
         "why": "A curved wooden board kids rock, balance, climb and slide on. It turns into a bridge, a boat or a cozy seat.",
-        "know": "Pricey, but it holds adults too, so it lasts for years. Use on a rug and stay close for little ones.",
+        "know": "Pricey, but it holds adults too, so it lasts for years. Kinderfeets rates it for 18 months and up. Use on a rug and stay close.",
         "url": "https://kinderfeets.com/products/kinderboard",
         "aff": false,
         "facts": {
@@ -557,7 +557,7 @@
       },
       {
         "name": "Gonge River Stones",
-        "tag": "Ages 2 and up",
+        "tag": "Ages 2 to 5",
         "ages": "2 3 45",
         "section": "move",
         "why": "Six stepping stones with non slip edges. Kids line them up to hop, balance and cross the pretend river.",
@@ -572,11 +572,11 @@
         }
       },
       {
-        "name": "KiwiCo kits for ages 3 to 6",
+        "name": "KiwiCo preschool kits (Koala line)",
         "tag": "Ages 3 to 5",
         "ages": "3 45",
         "why": "Single hands on kits for preschoolers, like art, science and pretend play projects. Everything comes in the box.",
-        "know": "Single kits from the KiwiCo store, no subscription needed. KiwiCo rates these for ages 3 to 6, so they fit ages 3 to 5 here.",
+        "know": "Single kits from the KiwiCo store, no subscription needed. KiwiCo labels this line for ages 3 to 6. We list it here for ages 3 to 5.",
         "url": "https://www.kiwico.com/us/store/cp/3-6-years-old",
         "aff": false,
         "facts": {
@@ -589,27 +589,6 @@
         "parents_say": "Parents say preschoolers can do most of the building themselves and actually finish the projects. Some steps still need an adult to help.",
         "parents_say_sources": [
           "mombrite.com"
-        ],
-        "parents_say_checked": "December 2026"
-      },
-      {
-        "name": "KiwiCo kits for ages 0 to 3",
-        "tag": "Ages 2 to 3",
-        "ages": "2",
-        "why": "Play kits for babies and young toddlers, matched to what they are learning at each stage.",
-        "know": "Single kits from the KiwiCo store, no subscription needed. On this shelf it fits age 2. Pick the kit for your child's age.",
-        "url": "https://www.kiwico.com/us/store/cp/0-3-years-old",
-        "aff": false,
-        "facts": {
-          "skills": "Senses, movement and early play",
-          "box": "One play kit for your child's stage",
-          "material": "Varies by kit",
-          "price_short": "Varies by kit"
-        },
-        "section": "kits",
-        "parents_say": "Reviewers like that the toys are not plastic junk and each one comes with a card on how to use it. One felt the age ranges are broad for fast changing toddlers.",
-        "parents_say_sources": [
-          "reviewed.com"
         ],
         "parents_say_checked": "December 2026"
       }
@@ -648,7 +627,7 @@
       {
         "id": "kits",
         "name": "Activity Kits",
-        "blurb": "Ready made project kits with everything in the box. Bought one at a time, no subscription."
+        "blurb": "A ready made project kit with everything in the box. Bought one at a time, no subscription."
       }
     ],
     "choose": "There are thousands of toys called educational, so we pick a focused range for ages 2 to 5 that parents can really use at home. We look at the brand's age and safety info, learning through play, toys kids come back to again and again, and what parents say in public reviews. Not every toy has been personally tested. <a href=\"about.html\">See how we pick</a>.",
@@ -838,7 +817,7 @@
     "items": [
       {
         "name": "Teach Your Child to Read in 100 Easy Lessons",
-        "tag": "Book · Ages 4 and up",
+        "tag": "Book · Ages 4 to 5",
         "ages": "45",
         "why": "A classic step by step reading program in one book. About 20 minutes a day, with the script written out for the parent.",
         "know": "Best when your child already knows some letter sounds and wants to read.",
@@ -889,7 +868,7 @@
       },
       {
         "name": "Kumon My First Book of Tracing",
-        "tag": "Workbook · Ages 2 and up",
+        "tag": "Workbook · Ages 2 to 3",
         "ages": "2 3",
         "why": "Gentle tracing paths that build pencil control step by step, before letters and numbers.",
         "know": "Kumon has a whole series. Cutting and pasting books are a nice next step.",
