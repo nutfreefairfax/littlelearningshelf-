@@ -249,7 +249,7 @@
     "tag": "Ages 4 to 5",
     "ages": "45",
     "why": "170 days of planned lessons for phonics, reading, writing and numbers, with teaching aids. A very structured, traditional approach.",
-    "know": "Christian content. Check the complete K4 book and teaching material list before you buy. The Parent Kit does not include every child level book.",
+    "know": "You need two kits. The Parent Kit has 170 days of lesson plans and teaching aids: Essential is $188.40, and Complete is $321.65 with all the extra teaching aids. The Child Kit is $106.25 and has your child's own books for phonics, reading, writing and numbers. Abeka says that covers all of the child's books. Prices from Abeka's site, December 2026.",
     "url": "https://www.abeka.com/abekaonline/bookdescription.aspx?sbn=327654",
     "aff": false,
     "facts": {
@@ -258,14 +258,14 @@
      "length": "170 lesson days",
      "daily": "Under an hour for the core subjects",
      "format": "Printed books (digital version also sold)",
-     "included": "Parent Kit: 170 days of lesson plans and teaching aids. Comes in Essential or Complete, print or cursive.",
-     "extra": "The K4 Child Kit (the child's own books) is a must and costs about $103 more",
+     "included": "Parent Kit: 170 days of lesson plans plus teaching aids. Essential has the lesson plans and 6 teaching aids. Complete adds all the other teaching aids. You pick print or cursive.",
+     "extra": "The K4 Child Kit is required. It has your child's own books for phonics, reading, writing and numbers (24 items) and costs $106.25. Each child needs one.",
      "prep": "Medium. Plans are detailed, but there is more to teach each day.",
-     "price": "Parent kits about $183 to $312, plus the $103 Child Kit",
+     "price": "Essential Parent Kit $188.40 or Complete Parent Kit $321.65, plus the $106.25 Child Kit. That is $294.65 to $427.90 in total.",
      "best": "Families who want a school at home feel and early reading with strong phonics.",
      "style_short": "Traditional, phonics first",
      "faith_short": "Christian",
-     "price_short": "$286 to $415 with Child Kit"
+     "price_short": "$295 to $428 for Parent Kit and Child Kit"
     },
     "parents_say": "Parents praise the strong phonics and step by step reading. Some say K4 is too much for young kids, with long lessons and lots of worksheets.",
     "parents_say_sources": [
@@ -922,7 +922,7 @@
   ],
   "choose_title": "How we pick workbooks",
   "choose": "We look for workbooks with strong reviews from many parents and a fair price. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every workbook has been personally tested. <a href=\"about.html\">See how we pick</a>.",
-  "quick_title": "Which workbook should you start with?",
+  "quick_title": "Which learning resource should you start with?",
   "quick": "<ol><li><b>Age 2 or 3 and new to holding a pencil?</b> Start with Kumon My First Book of Tracing.</li><li><b>Knows some letter sounds and wants to read?</b> Try Teach Your Child to Read in 100 Easy Lessons. It is a reading instruction book, not a workbook.</li><li><b>Want simple phonics practice?</b> Explode the Code, starting with Book A.</li><li><b>Want lots of pages for a low price?</b> The Scholastic Pre-K Jumbo Workbook.</li><li><b>None of those?</b> Brain Quest Workbook: Pre-K, a full year of short pages.</li></ol><p>A page or two a day is plenty at this age.</p>"
  },
  "printables": {
