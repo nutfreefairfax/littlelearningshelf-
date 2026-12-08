@@ -974,6 +974,7 @@
       }
     ],
     "choose_title": "How we pick printables",
-    "choose": "We look for printable sites parents use often, with clear pages and fair prices. Where we found enough public reviews, the card shares what parents say in our own words. Not every printable has been personally tested. <a href=\"about.html\">See how we pick</a>."
+    "choose": "We look for printable sites parents use often, with clear pages and fair prices. Where we found enough public reviews, the card shares what parents say in our own words. Not every printable has been personally tested. <a href=\"about.html\">See how we pick</a>.",
+    "hidden": true
   }
 }

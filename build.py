@@ -18,7 +18,7 @@ ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "docs"
 DATA = json.loads((ROOT / "listings.json").read_text())
 GUIDES = json.loads((ROOT / "guides.json").read_text())
-NAV = [("curriculum", "Curriculum"), ("toys", "Learning Toys"), ("books", "Books"), ("workbooks", "Workbooks"), ("printables", "Printables"), ("guides", "Guides"), ("about", "About")]
+NAV = [("curriculum", "Curriculum"), ("toys", "Learning Toys"), ("books", "Books"), ("workbooks", "Workbooks"), ("guides", "Guides"), ("about", "About")]
 e = html.escape
 
 def link(url):
@@ -126,7 +126,7 @@ def category(slug, c):
 
 HOME = """<section class="hero"><div class="wrap">
 <h1>Learning at home with a little one? <span>Start here.</span></h1>
-<p class="lead">Thoughtfully researched learning resources for ages 2&nbsp;to&nbsp;5, all in one place: curriculum, toys, books, workbooks and printables. No more hopping from site to site. Sorted by age, with honest notes.</p>
+<p class="lead">Thoughtfully researched learning resources for ages 2&nbsp;to&nbsp;5, all in one place: curriculum, toys, books and workbooks. No more hopping from site to site. Sorted by age, with honest notes.</p>
 <p><a class="btn" href="toys.html">Browse the shelves</a> &nbsp; <a class="btn ghost" href="about.html">Why this shelf exists</a></p>
 </div></section>
 <section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
@@ -134,7 +134,7 @@ HOME = """<section class="hero"><div class="wrap">
 <a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning Toys</h3><p>Simple toys built to last and grow with your child.</p></a>
 <a class="cat" href="books.html"><div class="icon">&#128214;</div><h3>Books</h3><p>Read alouds for letters, numbers, colors and feelings.</p></a>
 <a class="cat" href="workbooks.html"><div class="icon">&#9999;&#65039;</div><h3>Workbooks</h3><p>A page or two a day for letters, numbers and tracing.</p></a>
-<a class="cat" href="printables.html"><div class="icon">&#9986;&#65039;</div><h3>Printables</h3><p>Print, laminate, learn. Great for busy mornings.</p></a>
+<a class="cat" href="guides.html"><div class="icon">&#128161;</div><h3>Guides</h3><p>Short how to guides for learning at home with ages 2 to 5.</p></a>
 <a class="cat soft" href="about.html"><div class="icon">&#127793;</div><h3>New here?</h3><p>How we pick and why this shelf exists.</p></a>
 </div></div></section>
 <section class="band"><div class="wrap"><h2>How things get on the shelf</h2><div class="how">
@@ -178,7 +178,7 @@ DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 <p>Some links on Little Learning Shelf are affiliate links, and some are not. When you click an affiliate link and buy something, we may earn a small commission. It never costs you anything extra. Other links earn us nothing at all, and we include them simply because they are good picks.</p>
 {AMAZON}<p>Affiliate partners may include programs like KiwiCo (through the CJ Affiliate network) and Homeschool Preschool. Affiliate links are marked in the page code as sponsored, and we update this page when partners change.</p>
 <h2>How this affects what we list</h2>
-<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf. Many picks on this site, including free printable sites, pay us nothing at all.</p>
+<p>We only list things we believe are a good fit for young children learning at home. A commission never decides what goes on the shelf. Many picks on this site pay us nothing at all.</p>
 <h2>How picks are researched</h2>
 <p>Picks are researched using each brand's own product details and age guidance, plus what parents share in public reviews. We do not claim to have personally tested every item. Prices, ages and plans can change, so always check the brand's site before you buy.</p>
 {SHOP}</div></div></section>"""
@@ -258,7 +258,7 @@ def main():
     for f in (ROOT / "static").iterdir(): shutil.copy(f, OUT / f.name)
     pages = {
         "index": page("index", "Little Learning Shelf | Hand picked learning resources for toddlers and preschoolers at home",
-                      "Hand picked curriculum, learning toys, books, apps and printables for toddlers and preschoolers learning at home, sorted by age.", HOME),
+                      "Hand picked curriculum, learning toys, books and workbooks for toddlers and preschoolers learning at home, sorted by age.", HOME),
         "about": page("about", "About | Little Learning Shelf", "Why Little Learning Shelf exists and how picks are chosen.", ABOUT),
         "disclosure": page("disclosure", "Affiliate disclosure | Little Learning Shelf", "How affiliate links work on Little Learning Shelf.", DISCLOSURE),
     }
@@ -267,7 +267,8 @@ def main():
         pages["contact"] = page("contact", "Contact | Little Learning Shelf", "Get in touch with Little Learning Shelf.", contact_page())
     pages["guides"] = page("guides", "Guides for learning at home with ages 2 to 5 | Little Learning Shelf", "Short, practical guides for parents teaching toddlers and preschoolers at home.", guides_index())
     for g in GUIDES: pages[g["slug"]] = page(g["slug"], g["title"], g["description"], guide_page(g), navkey="guides")
-    for slug, c in DATA.items(): pages[slug] = category(slug, c)
+    for slug, c in DATA.items():
+        if not c.get("hidden"): pages[slug] = category(slug, c)
     for slug, h in pages.items(): (OUT / f"{slug}.html").write_text(h)
     robots = "User-agent: *\nDisallow: /\n" if SETTINGS["noindex"] else "User-agent: *\nAllow: /\n"
     if SETTINGS["domain"] and not SETTINGS["noindex"]:
