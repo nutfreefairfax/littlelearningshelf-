@@ -3,7 +3,7 @@
     "title": "Preschool homeschool curriculum for ages 2 to 5 | Little Learning Shelf",
     "description": "Complete preschool homeschool curriculum for ages 2 to 5 that you buy once, sorted by age, with honest notes.",
     "h1": "Full preschool curriculum for learning at home",
-    "intro": "Only complete programs here: a full year of lessons in one purchase, with no subscription. Each card shows the style, faith, length and price at a glance. Facts come from each publisher's own page (checked December 2026). Prices change, so check before you buy. Looking for single workbooks instead? See the workbooks shelf.",
+    "intro": "Only complete preschool programs here. You buy each one once, with no subscription. Program lengths vary, so each card shows the length, teaching style, faith approach and price at a glance. Facts come from each publisher's own page (checked December 2026). Prices change, so check before you buy. Looking for single workbooks instead? See the workbooks shelf.",
     "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
     "items": [
       {
@@ -643,7 +643,7 @@
       {
         "name": "Chicka Chicka Boom Boom",
         "tag": "Letters",
-        "ages": "2 3",
+        "ages": "2 3 45",
         "why": "By Bill Martin Jr. and John Archambault. The alphabet climbs a coconut tree. Catchy and fun to say out loud.",
         "know": "The board book edition is a practical choice for younger kids.",
         "url": "https://www.amazon.com/dp/1442450703",
@@ -653,12 +653,14 @@
           "goodreads.com",
           "commonsensemedia.org"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 4",
+        "age_note": "Publisher age for this board book: 1 to 4."
       },
       {
         "name": "Brown Bear, Brown Bear, What Do You See?",
         "tag": "Colors",
-        "ages": "2 3",
+        "ages": "2 3 45",
         "why": "By Bill Martin Jr., art by Eric Carle. Colors and animals with a repeating line kids learn fast.",
         "know": "Great for reading together. Pause and let kids guess what comes next.",
         "url": "https://www.amazon.com/dp/0805047905",
@@ -667,7 +669,9 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 4",
+        "age_note": "Our suggested age. The publisher lists none."
       },
       {
         "name": "The Very Hungry Caterpillar",
@@ -681,7 +685,9 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 5",
+        "age_note": "Publisher age: 0 to 3 for the board book, 2 to 5 for the hardcover."
       },
       {
         "name": "Ten Black Dots",
@@ -690,12 +696,14 @@
         "why": "By Donald Crews. Simple counting from 1 to 10 with everyday objects.",
         "know": "Pairs well with hands on counting. Try making your own dot pictures after reading.",
         "url": "https://www.amazon.com/dp/0688135749",
-        "aff": false
+        "aff": false,
+        "age_tag": "Ages 3 to 5",
+        "age_note": "Our suggested age. The publisher lists none."
       },
       {
         "name": "The Color Monster",
         "tag": "Feelings",
-        "ages": "3 45",
+        "ages": "45",
         "why": "By Anna Llenas. Helps kids name feelings by matching each one to a color.",
         "know": "Use it to start a talk about feelings. It is not a replacement for teaching kids how to handle big emotions.",
         "url": "https://www.amazon.com/dp/0316450014",
@@ -704,7 +712,9 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 4 to 5",
+        "age_note": "Publisher age: 4 to 8."
       },
       {
         "name": "Press Here",
@@ -718,7 +728,9 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 3 to 5",
+        "age_note": "Publisher age for this board book: 3 to 5."
       },
       {
         "name": "Dr. Seuss's ABC",
@@ -732,12 +744,14 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 3",
+        "age_note": "Publisher age for this board book: 0 to 3."
       },
       {
         "name": "LMNO Peas",
         "tag": "Letters",
-        "ages": "3 45",
+        "ages": "45",
         "why": "By Keith Baker. Tiny peas show jobs and hobbies for each letter of the alphabet.",
         "know": "Lots of small details to point at and talk about.",
         "url": "https://www.amazon.com/dp/1416991417",
@@ -746,7 +760,9 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 4 to 5",
+        "age_note": "Publisher age: 4 to 8."
       },
       {
         "name": "Mouse Paint",
@@ -760,12 +776,14 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 5",
+        "age_note": "Our suggested age. The publisher lists none."
       },
       {
         "name": "Pete the Cat: I Love My White Shoes",
         "tag": "Colors",
-        "ages": "2 3",
+        "ages": "3 45",
         "why": "By Eric Litwin, art by James Dean. A cat steps in things and his shoes change color. Has a fun song.",
         "know": "Kids learn the repeating line fast and read along.",
         "url": "https://www.amazon.com/dp/0061906220",
@@ -774,7 +792,9 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 3 to 5",
+        "age_note": "Our suggested age. The publisher lists none."
       },
       {
         "name": "Ten Little Fingers and Ten Little Toes",
@@ -788,12 +808,14 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 3",
+        "age_note": "Our suggested age. The publisher lists none."
       },
       {
         "name": "The Way I Feel",
         "tag": "Feelings",
-        "ages": "3 45",
+        "ages": "2 3 45",
         "why": "By Janan Cain. Bright pictures and simple words for feelings like silly, scared and proud.",
         "know": "Good for talking about feelings after a hard moment.",
         "url": "https://www.amazon.com/dp/1884734715",
@@ -802,11 +824,13 @@
         "parents_say_sources": [
           "goodreads.com"
         ],
-        "parents_say_checked": "December 2026"
+        "parents_say_checked": "December 2026",
+        "age_tag": "Ages 2 to 5",
+        "age_note": "Publisher age: 2 to 8."
       }
     ],
     "choose_title": "How we choose books",
-    "choose": "Not every popular children's book makes it onto this shelf. We look for picture books that suit ages 2 to 5, read aloud well, and give kids something to learn or talk about, from letters and numbers to feelings. Some are here simply because they build a love of reading. We research publisher info and public reader reviews, and not every book has been personally read or reviewed by us. <a href=\"about.html\">See how we pick</a>."
+    "choose": "Not every popular children's book makes it onto this shelf. We look for picture books that suit ages 2 to 5, read aloud well, and give kids something to learn or talk about, from letters and numbers to feelings. Some are here simply because they build a love of reading. Every book is tagged with an age from 2 to 5. When the publisher gives an age, we say so on the card. When it does not, the range is our suggestion. We research publisher info and public reader reviews, and not every book has been personally read or reviewed by us. <a href=\"about.html\">See how we pick</a>."
   },
   "workbooks": {
     "title": "Preschool workbooks for learning at home | Little Learning Shelf",

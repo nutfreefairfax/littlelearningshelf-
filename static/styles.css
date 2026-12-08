@@ -187,3 +187,7 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .pin-img{text-align:center;margin:1.2em 0 0}
 .pin-img img{max-width:340px;width:100%;height:auto;border-radius:16px;box-shadow:0 4px 18px rgba(59,54,49,.12)}
 @media(max-width:600px){.gtable table{font-size:.85rem;min-width:540px}.gtable th,.gtable td{padding:8px 9px}}
+.tag.topic{background:#eef1f6;color:#4a5a72}
+.item .age-note{font-size:.8rem;color:#6b6b6b;margin:-4px 0 8px;font-style:italic}
+.grid.aligned.simple .item:has(.age-note){grid-row:span 7}
+.grid.aligned .item .age-note{align-self:start;margin:0 0 8px}

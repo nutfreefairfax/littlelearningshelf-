@@ -99,7 +99,12 @@ def item(i):
         budget = '<span class="tag budget">Budget friendly</span>' if i.get("budget") else ""
         return (f'<div class="item" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
                 f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
-    return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
+    if i.get("age_tag"):
+        tags = f'<div class="tags"><span class="tag">{e(i["age_tag"])}</span><span class="tag topic">{e(i["tag"])}</span></div>'
+        note = f'<p class="age-note">{e(i["age_note"])}</p>' if i.get("age_note") else ""
+    else:
+        tags, note = f'<span class="tag">{e(i["tag"])}</span>', ""
+    return (f'<div class="item" data-ages="{i["ages"]}">{tags}<h3>{e(i["name"])}</h3>{note}'
             f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
 
 FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), ("length", "Length"), ("price", "Price"),
@@ -122,7 +127,7 @@ def compare_table(items):
             '<p class="note">Tap a name to see its full details below.</p>')
 
 def category(slug, c):
-    body = (f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"])}</p>'
+    body = (f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"]).replace("See the workbooks shelf.", '<a href="workbooks.html">See the workbooks shelf</a>.')}</p>'
             '<p class="aff-note">Some links on this shelf are affiliate links. We may earn a small commission at no extra cost to you. <a href="disclosure.html">Learn more</a></p>')
     if slug == "printables" and SETTINGS["shop_url"]:
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
