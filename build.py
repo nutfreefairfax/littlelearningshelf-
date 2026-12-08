@@ -134,7 +134,7 @@ HOME = """<section class="hero"><div class="wrap">
 <a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning Toys</h3><p>Simple toys built to last and grow with your child.</p></a>
 <a class="cat" href="books.html"><div class="icon">&#128214;</div><h3>Books</h3><p>Read alouds for letters, numbers, colors and feelings.</p></a>
 <a class="cat" href="workbooks.html"><div class="icon">&#9999;&#65039;</div><h3>Workbooks</h3><p>A page or two a day for letters, numbers and tracing.</p></a>
-<a class="cat" href="guides.html"><div class="icon">&#128161;</div><h3>Guides</h3><p>Short how to guides for learning at home with ages 2 to 5.</p></a>
+<a class="cat soft" href="guides.html"><div class="icon">&#128161;</div><h3>Guides</h3><p>Short how to guides for learning at home with ages 2 to 5.</p></a>
 <a class="cat soft" href="about.html"><div class="icon">&#127793;</div><h3>New here?</h3><p>How we pick and why this shelf exists.</p></a>
 </div></div></section>
 <section class="band"><div class="wrap"><h2>How things get on the shelf</h2><div class="how">
