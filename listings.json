@@ -651,14 +651,14 @@
         "blurb": "Ready made project kits with everything in the box. Bought one at a time, no subscription."
       }
     ],
-    "choose": "There are thousands of toys called educational. We don't try to list them all. We look at the brand's age guidance and safety info, real learning value through play, toys kids use again and again, and fair value for the price. We also read what parents say in public reviews, including the critical ones, and share it on each card in our own words. Not every toy has been personally tested. <a href=\"about.html\">See how we pick</a>.",
-    "choose_title": "How we pick learning toys"
+    "choose": "There are thousands of toys called educational, so we pick a focused range for ages 2 to 5 that parents can really use at home. We look at the brand's age and safety info, learning through play, toys kids come back to again and again, and what parents say in public reviews. Not every toy has been personally tested. <a href=\"about.html\">See how we pick</a>.",
+    "choose_title": "How we choose learning toys"
   },
   "books": {
     "title": "Best read aloud books for preschool at home | Little Learning Shelf",
     "description": "Classic read aloud picture books for toddlers and preschoolers that teach letters, numbers, colors and feelings.",
     "h1": "Read alouds for little learners",
-    "intro": "Reading together is the easiest homeschool lesson there is. These picture books teach without feeling like school.",
+    "intro": "Reading together is one of the simplest ways to bring learning into everyday life. These picture books introduce early literacy, numbers, colors, feelings, and more through stories little ones love.",
     "pair": "Match each book with a letter or color activity page from curiouslittlered.",
     "items": [
       {
@@ -666,7 +666,7 @@
         "tag": "Letters",
         "ages": "2 3",
         "why": "By Bill Martin Jr. and John Archambault. The alphabet climbs a coconut tree. Catchy and fun to say out loud.",
-        "know": "The board book version holds up to little hands.",
+        "know": "The board book edition is a practical choice for younger kids.",
         "url": "https://www.amazon.com/dp/1442450703",
         "aff": false,
         "parents_say": "Parents say the bouncy rhythm makes it a great read aloud for learning the ABCs. A few say the art is a little abstract for the youngest kids.",
@@ -681,7 +681,7 @@
         "tag": "Colors",
         "ages": "2 3",
         "why": "By Bill Martin Jr., art by Eric Carle. Colors and animals with a repeating line kids learn fast.",
-        "know": "Great first book for reading along.",
+        "know": "Great for reading together. Pause and let kids guess what comes next.",
         "url": "https://www.amazon.com/dp/0805047905",
         "aff": false,
         "parents_say": "Parents say toddlers memorize it fast and feel proud reading along. Some grown ups get tired of the repetition after many rereads.",
@@ -695,7 +695,7 @@
         "tag": "Numbers",
         "ages": "2 3 45",
         "why": "By Eric Carle. Counting, days of the week, and how a caterpillar becomes a butterfly.",
-        "know": "Pairs well with a spring science week.",
+        "know": "A natural start for a simple butterfly life cycle activity.",
         "url": "https://www.amazon.com/dp/0399226907",
         "aff": false,
         "parents_say": "Parents say little ones love poking fingers through the holes, and it teaches counting, days of the week and the butterfly life cycle. A few parents do not love the overeating storyline.",
@@ -709,7 +709,7 @@
         "tag": "Numbers",
         "ages": "3 45",
         "why": "By Donald Crews. Simple counting from 1 to 10 with everyday objects.",
-        "know": "Try making your own dot pictures after reading.",
+        "know": "Pairs well with hands on counting. Try making your own dot pictures after reading.",
         "url": "https://www.amazon.com/dp/0688135749",
         "aff": false
       },
@@ -718,7 +718,7 @@
         "tag": "Feelings",
         "ages": "3 45",
         "why": "By Anna Llenas. Helps kids name feelings by matching each one to a color.",
-        "know": "Helpful for big toddler emotions.",
+        "know": "Use it to start a talk about feelings. It is not a replacement for teaching kids how to handle big emotions.",
         "url": "https://www.amazon.com/dp/0316450014",
         "aff": false,
         "parents_say": "Parents and teachers say the colors help kids put names to their feelings. Some wish it also covered mixed feelings.",
@@ -732,7 +732,7 @@
         "tag": "Colors",
         "ages": "3 45",
         "why": "By Hervé Tullet. An interactive book where kids press, shake and tilt the pages.",
-        "know": "Feels like a game. Kids ask for it again and again.",
+        "know": "Kids press, shake and tilt the pages, so they are part of the reading, not just listening.",
         "url": "https://www.amazon.com/dp/1452178593",
         "aff": false,
         "parents_say": "Parents say kids love pressing, shaking and tilting the book, and it is great practice at following directions. A few find it too simple.",
@@ -826,8 +826,8 @@
         "parents_say_checked": "December 2026"
       }
     ],
-    "choose_title": "How we pick books",
-    "choose": "We look for books with strong ratings from many parents and teachers, and that little kids ask for again and again. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. <a href=\"about.html\">See how we pick</a>."
+    "choose_title": "How we choose books",
+    "choose": "Not every popular children's book makes it onto this shelf. We look for picture books that suit ages 2 to 5, read aloud well, and give kids something to learn or talk about, from letters and numbers to feelings. Some are here simply because they build a love of reading. We research publisher info and public reader reviews, and not every book has been personally read or reviewed by us. <a href=\"about.html\">See how we pick</a>."
   },
   "workbooks": {
     "title": "Preschool workbooks for learning at home | Little Learning Shelf",
