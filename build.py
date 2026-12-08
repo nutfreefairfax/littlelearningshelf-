@@ -77,7 +77,7 @@ def item(i):
         return (f'<div class="item" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
                 f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
-            f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i)}{btn}</div>')
+            f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
 
 FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), ("length", "Length"), ("price", "Price"),
                ("daily", "Daily time"), ("prep", "Parent prep"), ("format", "Format"), ("included", "What you get"),
@@ -105,7 +105,7 @@ def category(slug, c):
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
-    aligned = " aligned" if all(i.get("facts") for i in c["items"]) else ""
+    aligned = " aligned" if all(i.get("facts") for i in c["items"]) else " aligned simple"
     if slug == "curriculum" and aligned:
         aligned += " two"
     if c.get("choose"):
