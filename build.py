@@ -7,7 +7,7 @@ from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
 SETTINGS = {
     "site_name": "Little Learning Shelf",
     "shop_url": "",          # curiouslittlered shop link, e.g. https://www.etsy.com/shop/...
-    "amazon_tag": "janicecui-20",        # Amazon Associates tag, e.g. yourtag-20
+    "amazon_tag": "onamzjani0c91-20",        # Amazon Associates tag, e.g. yourtag-20
     "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
     "noindex": False,        # True hides the site from Google
     "contact_email": "",     # shelf email; Contact page appears when this is set
