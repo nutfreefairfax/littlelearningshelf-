@@ -275,7 +275,9 @@
       }
     ],
     "choose_title": "How we pick curriculum",
-    "choose": "We only list complete programs with strong reviews from many homeschool parents. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every program has been personally tested. <a href=\"about.html\">See how we pick</a>."
+    "choose": "We only list complete programs with strong reviews from many homeschool parents. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every program has been personally tested. <a href=\"about.html\">See how we pick</a>.",
+    "quick_title": "Three kinds of preschool curriculum",
+    "quick": "<ul><li><b>Printable plans, $22 to $49:</b> Blossom and Root, Playing Preschool and The Peaceful Preschool. Mostly PDFs you print at home.</li><li><b>Printed lesson books, about $49 to $415:</b> The Good and the Beautiful, Horizons and Abeka. Books ship to you.</li><li><b>Boxed kits, from about $341:</b> Timberdoodle. A full year of games, books and supplies in one box.</li></ul><p>By faith: The Good and the Beautiful, Horizons and Abeka are Christian. Blossom and Root and Playing Preschool are secular. Timberdoodle comes in a Classic or Nonreligious edition. Want a quick chart? See <a href=\"preschool-curriculum-compared.html\">curriculum compared</a>.</p>"
   },
   "toys": {
     "title": "Learning toys for toddlers and preschoolers at home | Little Learning Shelf",
@@ -831,7 +833,9 @@
       }
     ],
     "choose_title": "How we choose books",
-    "choose": "Not every popular children's book makes it onto this shelf. We look for picture books that suit ages 2 to 5, read aloud well, and give kids something to learn or talk about, from letters and numbers to feelings. Some are here simply because they build a love of reading. Every book is tagged with an age from 2 to 5. When the publisher gives an age, we say so on the card. When it does not, the range is our suggestion. We research publisher info and public reader reviews, and not every book has been personally read or reviewed by us. <a href=\"about.html\">See how we pick</a>."
+    "choose": "Not every popular children's book makes it onto this shelf. We look for picture books that suit ages 2 to 5, read aloud well, and give kids something to learn or talk about, from letters and numbers to feelings. Some are here simply because they build a love of reading. Every book is tagged with an age from 2 to 5. When the publisher gives an age, we say so on the card. When it does not, the range is our suggestion. We research publisher info and public reader reviews, and not every book has been personally read or reviewed by us. <a href=\"about.html\">See how we pick</a>.",
+    "quick_title": "Books by topic",
+    "quick": "<ul><li><b>Letters:</b> Chicka Chicka Boom Boom, Dr. Seuss's ABC, LMNO Peas</li><li><b>Colors:</b> Brown Bear, Brown Bear, What Do You See?, Press Here, Mouse Paint, Pete the Cat: I Love My White Shoes</li><li><b>Numbers:</b> The Very Hungry Caterpillar, Ten Black Dots, Ten Little Fingers and Ten Little Toes</li><li><b>Feelings:</b> The Color Monster, The Way I Feel</li></ul>"
   },
   "workbooks": {
     "title": "Preschool workbooks for learning at home | Little Learning Shelf",
@@ -917,7 +921,9 @@
       }
     ],
     "choose_title": "How we pick workbooks",
-    "choose": "We look for workbooks with strong reviews from many parents and a fair price. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every workbook has been personally tested. <a href=\"about.html\">See how we pick</a>."
+    "choose": "We look for workbooks with strong reviews from many parents and a fair price. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every workbook has been personally tested. <a href=\"about.html\">See how we pick</a>.",
+    "quick_title": "Which workbook should you start with?",
+    "quick": "<ol><li><b>Age 2 or 3 and new to holding a pencil?</b> Start with Kumon My First Book of Tracing.</li><li><b>Knows some letter sounds and wants to read?</b> Try Teach Your Child to Read in 100 Easy Lessons.</li><li><b>Want simple phonics practice?</b> Explode the Code, starting with Book A.</li><li><b>Want lots of pages for a low price?</b> The Scholastic Pre-K Jumbo Workbook.</li><li><b>None of those?</b> Brain Quest Workbook: Pre-K, a full year of short pages.</li></ol><p>A page or two a day is plenty at this age.</p>"
   },
   "printables": {
     "title": "Toddler and preschool printables for learning at home | Little Learning Shelf",

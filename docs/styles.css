@@ -192,3 +192,7 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .grid.aligned.simple .item:has(.age-note){grid-row:span 7}
 .grid.aligned .item .age-note{align-self:start;margin:0 0 8px}
 .age-focus{font-size:.95rem;background:var(--cream);border-radius:12px;padding:10px 14px;margin:0 0 18px}
+.choose.quick{background:var(--blue-soft,#e3eaee)}
+.choose.quick ol,.choose.quick ul{margin:.2em 0 .6em;padding-left:1.3em}
+.choose.quick li{margin-bottom:.35em;color:#3b3631}
+.choose.quick p{color:#3b3631}

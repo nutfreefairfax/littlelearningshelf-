@@ -140,6 +140,8 @@ def category(slug, c):
         aligned += " two"
     if c.get("choose"):
         body += f'<div class="choose"><h2>{e(c.get("choose_title", "How we pick"))}</h2><p>{c["choose"]}</p></div>'
+    if c.get("quick"):
+        body += f'<div class="choose quick"><h2>{e(c.get("quick_title", "Quick guide"))}</h2>{c["quick"]}</div>'
     if c.get("sections"):
         jump = "".join(f'<a href="#{x["id"]}">{e(x["name"])}</a>' for x in c["sections"])
         body += AGES + f'<div class="jump"><span class="jump-label">Jump to:</span>{jump}</div>'
