@@ -1,6 +1,7 @@
 """Builds the static site into ./docs from listings.json and static/.
 Edit SETTINGS below, then run: python3 build.py"""
 import json, html, shutil, pathlib, time, re
+TODAY = time.strftime("%Y-%m-%d")
 VER = time.strftime("%Y%m%d%H%M")
 from urllib.parse import urlparse, urlencode, parse_qsl, urlunparse
 
@@ -27,8 +28,26 @@ def link(url):
         url = urlunparse(p._replace(query=urlencode(q)))
     return url
 
-def page(slug, title, desc, body, filt=False, navkey=None):
+def base_url():
+    return f"https://{SETTINGS['domain']}/" if SETTINGS["domain"] else ""
+
+def page_url(slug):
+    return base_url() + ("" if slug == "index" else slug + ".html")
+
+def jsonld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + '</script>'
+
+def page(slug, title, desc, body, filt=False, navkey=None, schema=None, og_type="website"):
     navkey = navkey or slug
+    url = page_url(slug)
+    img = base_url() + "og-image.png" if base_url() else ""
+    social = (f'<meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{e(SETTINGS["site_name"])}">'
+              + (f'<meta property="og:url" content="{url}"><meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+                 f'<meta property="og:image:alt" content="Little Learning Shelf, learning resources for ages 2 to 5">' if url else "")
+              + f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}">'
+              + (f'<meta name="twitter:image" content="{img}">' if img else ""))
+    ld = "".join(jsonld(x) for x in (schema or []))
+    body = body.replace('<div class="icon">', '<div class="icon" aria-hidden="true">')
     nav = "".join(f'<a{" class=\"active\"" if s == navkey else ""} href="{s}.html">{n}</a>' for s, n in NAV)
     canon = f'<link rel="canonical" href="https://{SETTINGS["domain"]}/{"" if slug == "index" else slug + ".html"}">' if SETTINGS["domain"] else ""
     contact = ' &middot; <a href="contact.html">Contact</a>' if SETTINGS["contact_email"] else ""
@@ -40,12 +59,14 @@ def page(slug, title, desc, body, filt=False, navkey=None):
 {robots}<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+{social}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%239aab8a%22/%3E%3Ctext x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Georgia%22%3EL%3C/text%3E%3C/svg%3E">
-{canon}<link rel="stylesheet" href="styles.css?v={VER}">{js}</head>
+{canon}<link rel="stylesheet" href="styles.css?v={VER}">{js}
+{ld}</head>
 <body>
 <header class="site"><div class="wrap"><a class="logo" href="index.html">Little Learning <span>Shelf</span></a>
 <input type="checkbox" id="navtoggle" class="navtoggle" aria-hidden="true"><label for="navtoggle" class="burger"><span class="bars"></span> Menu</label>
-<nav>{nav}</nav></div></header>
+<nav aria-label="Main">{nav}</nav></div></header>
 <main>{body}</main>
 <footer><div class="wrap">&copy; {SETTINGS['year']} {SETTINGS['site_name']} &middot; <a href="about.html">About</a> &middot; <a href="guides.html">Guides</a> &middot; <a href="disclosure.html">Affiliate disclosure</a> &middot; <a href="privacy.html">Privacy policy</a>{contact}<br>Some links on this site are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you.{amz} <a href="disclosure.html">Read our disclosure</a>.</div></footer>
 </body></html>
@@ -122,7 +143,7 @@ def category(slug, c):
     if c.get("pair") and SETTINGS["shop_url"]:
         body += f'<div class="feature"><h3>Pair it with a printable</h3><p>{e(c["pair"])}</p><a class="btn" href="printables.html">See printables</a></div>'
     body += "</div></section>"
-    return page(slug, c["title"], c["description"], body, filt=True)
+    return page(slug, c["title"], c["description"], body, filt=True, schema=[crumbs([(c["h1"], slug)]), shelf_list(slug, c)])
 
 HOME = """<section class="hero"><div class="wrap">
 <h1>Learning at home with a little one? <span>Start here.</span></h1>
@@ -140,7 +161,6 @@ HOME = """<section class="hero"><div class="wrap">
 <div><span class="num">2</span><h3>Lasts for years</h3><p>No daily deals or trendy gadgets. Only things that stay useful and in print.</p></div>
 <div><span class="num">3</span><h3>Honest notes</h3><p>Each pick says what to know before you buy, based on the brand's details and real parent reviews.</p></div>
 </div></div></section>
-{GUIDES}
 {SHOP}"""
 
 ABOUT = """<section class="about-intro"><div class="wrap"><div class="about-col">
@@ -182,7 +202,6 @@ DISCLOSURE_T = """<section><div class="wrap"><div class="prose">
 {SHOP}</div></div></section>"""
 DISCLOSURE = DISCLOSURE_T.replace("{AMAZON}", "<p>As an Amazon Associate I earn from qualifying purchases.</p>\n" if SETTINGS["amazon_tag"] else "")
 
-HOME = HOME.replace("{GUIDES}", '<section><div class="wrap"><h2>Helpful guides</h2><div class="grid">' + "".join(f'<a class="cat" href="{g["slug"]}.html"><h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>' for g in GUIDES) + '</div><p><a href="guides.html">See all guides</a></p></div></section>')
 HOME = HOME.replace("{SHOP}", """<section><div class="wrap"><div class="feature"><h2>Printables from curiouslittlered</h2>
 <p>Toddler friendly activity pages made by the mom behind this site. Letters, tracing, colors and seasonal fun.</p>
 <a class="btn" href="printables.html">See the printables</a></div></div></section>""" if SETTINGS["shop_url"] else "")
@@ -250,29 +269,107 @@ def guide_page(g):
             f'<section><div class="wrap"><div class="about-head"><h2>More guides</h2><p>Keep going with another guide.</p></div>'
             f'<div class="grid starts three-up">{others}</div></div></section>')
 
+ORG = lambda: {"@type": "Organization", "@id": base_url() + "#org", "name": SETTINGS["site_name"], "url": base_url(),
+               "description": "Researched learning resources for children ages 2 to 5 learning at home: curriculum, learning toys, books and workbooks."}
+
+def home_schema():
+    return [{"@context": "https://schema.org", "@graph": [ORG(),
+             {"@type": "WebSite", "@id": base_url() + "#site", "name": SETTINGS["site_name"], "url": base_url(), "inLanguage": "en-US",
+              "publisher": {"@id": base_url() + "#org"}}]}]
+
+def crumbs(trail):
+    els = [{"@type": "ListItem", "position": 1, "name": "Home", "item": base_url()}]
+    els += [{"@type": "ListItem", "position": n, "name": name, "item": page_url(s)} for n, (name, s) in enumerate(trail, 2)]
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": els}
+
+def shelf_list(slug, c):
+    els = []
+    for n, i in enumerate([i for i in c["items"] if i.get("url")], 1):
+        els.append({"@type": "ListItem", "position": n, "name": i["name"], "url": i["url"], "description": i["why"]})
+    return {"@context": "https://schema.org", "@type": "ItemList", "name": c["h1"], "description": c["description"],
+            "url": page_url(slug), "numberOfItems": len(els), "itemListElement": els}
+
+def article(g):
+    return {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"], "description": g["description"],
+            "url": page_url(g["slug"]), "mainEntityOfPage": page_url(g["slug"]), "inLanguage": "en-US",
+            "datePublished": g.get("published", "2026-12-07"), "dateModified": g.get("modified", g.get("published", "2026-12-07")),
+            "image": base_url() + "og-image.png", "author": {"@type": "Organization", "name": SETTINGS["site_name"], "url": base_url()},
+            "publisher": {"@type": "Organization", "name": SETTINGS["site_name"], "url": base_url()}}
+
+def strip_tags(h):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", h))).strip()
+
+def llms_txt(pages):
+    b = base_url()
+    out = [f"# {SETTINGS['site_name']}", "",
+           "> A directory of researched learning resources for children ages 2 to 5 learning at home in the US: complete preschool curriculum bought once, "
+           "learning toys, read aloud books and workbooks. Every pick is tagged by age with a short summary, things to know before buying, and what parents say "
+           "in public reviews. Picks are researched from brand information and public reviews, not personally tested. Some links are affiliate links.", ""]
+    out += ["## Shelves", ""]
+    for slug, c in DATA.items():
+        if not c.get("hidden"): out.append(f"- [{c['h1']}]({b}{slug}.html): {c['description']}")
+    out += ["", "## Guides", ""]
+    for g in sorted_guides(): out.append(f"- [{g['h1']}]({b}{g['slug']}.html): {g['description']}")
+    for slug, c in DATA.items():
+        if c.get("hidden"): continue
+        out += ["", f"## {c['h1']} (picks)", ""]
+        for i in c["items"]:
+            out.append(f"- {i['name']} ({i['tag']}): {i['why']}")
+    out += ["", "## Optional", "", f"- [About]({b}about.html): Why the site exists and how picks are chosen.",
+            f"- [Affiliate disclosure]({b}disclosure.html): How affiliate links work on this site."]
+    return "\n".join(out) + "\n"
+
+def old_lastmods():
+    """Keep each page's old lastmod unless its content really changed."""
+    old = {}
+    sm = OUT / "sitemap.xml"
+    if sm.exists():
+        for loc, lm in re.findall(r"<loc>([^<]+)</loc>(?:<lastmod>([^<]+)</lastmod>)?", sm.read_text()):
+            old[loc] = lm
+    return old
+
+def norm(h):
+    return re.sub(r"\?v=\d+", "", h)
+
 def main():
+    prev = {f.stem: norm(f.read_text()) for f in OUT.glob("*.html")} if OUT.exists() else {}
+    prev_lm = old_lastmods()
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir()
     for f in (ROOT / "static").iterdir(): shutil.copy(f, OUT / f.name)
     pages = {
         "index": page("index", "Little Learning Shelf | Hand picked learning resources for toddlers and preschoolers at home",
-                      "Hand picked curriculum, learning toys, books and workbooks for toddlers and preschoolers learning at home, sorted by age.", HOME),
+                      "Hand picked curriculum, learning toys, books and workbooks for toddlers and preschoolers learning at home, sorted by age.", HOME,
+                      schema=home_schema()),
         "about": page("about", "About | Little Learning Shelf", "Why Little Learning Shelf exists and how picks are chosen.", ABOUT),
         "disclosure": page("disclosure", "Affiliate disclosure | Little Learning Shelf", "How affiliate links work on Little Learning Shelf.", DISCLOSURE),
     }
     pages["privacy"] = page("privacy", "Privacy policy | Little Learning Shelf", "How Little Learning Shelf handles your privacy.", PRIVACY)
     if SETTINGS["contact_email"]:
         pages["contact"] = page("contact", "Contact | Little Learning Shelf", "Get in touch with Little Learning Shelf.", contact_page())
-    pages["guides"] = page("guides", "Guides for learning at home with ages 2 to 5 | Little Learning Shelf", "Short, practical guides for parents teaching toddlers and preschoolers at home.", guides_index())
-    for g in GUIDES: pages[g["slug"]] = page(g["slug"], g["title"], g["description"], guide_page(g), navkey="guides")
+    pages["guides"] = page("guides", "Guides for learning at home with ages 2 to 5 | Little Learning Shelf", "Short, practical guides for parents teaching toddlers and preschoolers at home.", guides_index(),
+                           schema=[crumbs([("Guides", "guides")]), {"@context": "https://schema.org", "@type": "ItemList", "name": "Guides for learning at home",
+                                   "itemListElement": [{"@type": "ListItem", "position": n, "name": g["h1"], "url": page_url(g["slug"])} for n, g in enumerate(sorted_guides(), 1)]}])
+    for g in GUIDES:
+        pages[g["slug"]] = page(g["slug"], g["title"], g["description"], guide_page(g), navkey="guides", og_type="article",
+                                schema=[crumbs([("Guides", "guides"), (g["h1"], g["slug"])]), article(g)])
     for slug, c in DATA.items():
         if not c.get("hidden"): pages[slug] = category(slug, c)
     for slug, h in pages.items(): (OUT / f"{slug}.html").write_text(h)
-    robots = "User-agent: *\nDisallow: /\n" if SETTINGS["noindex"] else "User-agent: *\nAllow: /\n"
+    AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Applebot-Extended", "Bingbot"]
+    if SETTINGS["noindex"]:
+        robots = "User-agent: *\nDisallow: /\n"
+    else:
+        robots = "User-agent: *\nAllow: /\n\n# AI search and answer engines are welcome\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS)
     if SETTINGS["domain"] and not SETTINGS["noindex"]:
         base = f"https://{SETTINGS['domain']}/"
-        urls = "".join(f"<url><loc>{base}{'' if s == 'index' else s + '.html'}</loc></url>" for s in pages)
-        (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+        urls = ""
+        for s in pages:
+            loc = page_url(s)
+            lm = prev_lm.get(loc) if prev.get(s) == norm(pages[s]) and prev_lm.get(loc) else TODAY
+            urls += f"\n<url><loc>{loc}</loc><lastmod>{lm}</lastmod></url>"
+        (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}\n</urlset>\n')
+        (OUT / "llms.txt").write_text(llms_txt(pages))
         robots += f"Sitemap: {base}sitemap.xml\n"
     (OUT / "robots.txt").write_text(robots)
     (OUT / ".nojekyll").write_text("")
