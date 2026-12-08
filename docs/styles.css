@@ -191,3 +191,4 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .item .age-note{font-size:.8rem;color:#6b6b6b;margin:-4px 0 8px;font-style:italic}
 .grid.aligned.simple .item:has(.age-note){grid-row:span 7}
 .grid.aligned .item .age-note{align-self:start;margin:0 0 8px}
+.age-focus{font-size:.95rem;background:var(--cream);border-radius:12px;padding:10px 14px;margin:0 0 18px}

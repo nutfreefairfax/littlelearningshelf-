@@ -129,6 +129,8 @@ def compare_table(items):
 def category(slug, c):
     body = (f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"]).replace("See the workbooks shelf.", '<a href="workbooks.html">See the workbooks shelf</a>.')}</p>'
             '<p class="aff-note">Some links on this shelf are affiliate links. We may earn a small commission at no extra cost to you. <a href="disclosure.html">Learn more</a></p>')
+    if c.get("age_focus"):
+        body += f'<p class="age-focus">{e(c["age_focus"])}</p>'
     if slug == "printables" and SETTINGS["shop_url"]:
         body += ('<div class="feature top"><span class="tag">Our shop</span><h2>curiouslittlered</h2>'
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
