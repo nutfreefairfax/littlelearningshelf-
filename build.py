@@ -129,14 +129,12 @@ HOME = """<section class="hero"><div class="wrap">
 <p class="lead">Thoughtfully researched learning resources for ages 2&nbsp;to&nbsp;5, all in one place: curriculum, toys, books and workbooks. No more hopping from site to site. Sorted by age, with honest notes.</p>
 <p><a class="btn" href="toys.html">Browse the shelves</a> &nbsp; <a class="btn ghost" href="about.html">Why this shelf exists</a></p>
 </div></section>
-<section><div class="wrap"><h2>Pick a shelf</h2><div class="grid three">
+<section><div class="wrap"><h2>Pick a shelf</h2><div class="grid four">
 <a class="cat" href="curriculum.html"><div class="icon">&#128218;</div><h3>Curriculum</h3><p>Gentle, play based programs you can follow at home.</p></a>
 <a class="cat" href="toys.html"><div class="icon">&#129513;</div><h3>Learning Toys</h3><p>Simple toys built to last and grow with your child.</p></a>
 <a class="cat" href="books.html"><div class="icon">&#128214;</div><h3>Books</h3><p>Read alouds for letters, numbers, colors and feelings.</p></a>
 <a class="cat" href="workbooks.html"><div class="icon">&#9999;&#65039;</div><h3>Workbooks</h3><p>A page or two a day for letters, numbers and tracing.</p></a>
-<a class="cat soft" href="guides.html"><div class="icon">&#128161;</div><h3>Guides</h3><p>Short how to guides for learning at home with ages 2 to 5.</p></a>
-<a class="cat soft" href="about.html"><div class="icon">&#127793;</div><h3>New here?</h3><p>How we pick and why this shelf exists.</p></a>
-</div></div></section>
+</div><div class="duo"><a class="n" href="about.html"><div class="icon">&#127793;</div><div><h3>New here?</h3><p>How we pick and why this shelf exists.</p></div></a><a class="g" href="guides.html"><div class="icon">&#128161;</div><div><h3>Guides</h3><p>Short how to guides for learning at home with ages 2 to 5.</p></div></a></div></div></section>
 <section class="band"><div class="wrap"><h2>How things get on the shelf</h2><div class="how">
 <div><span class="num">1</span><h3>Age first</h3><p>Every pick is tagged by age, so you only see what fits your child right now.</p></div>
 <div><span class="num">2</span><h3>Lasts for years</h3><p>No daily deals or trendy gadgets. Only things that stay useful and in print.</p></div>
