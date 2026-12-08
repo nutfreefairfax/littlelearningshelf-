@@ -58,6 +58,11 @@ def shop_btn(text="Visit the shop"):
 
 AGES = '<div class="ages"><button class="on" data-age="all">All ages</button><button data-age="2">Age 2</button><button data-age="3">Age 3</button><button data-age="45">Age 4 to 5</button></div>'
 
+def say(i, keep_row=False):
+    if i.get("parents_say"):
+        return f'<p class="say"><b>What parents say:</b> {e(i["parents_say"])}</p>'
+    return '<span class="say-none"></span>' if keep_row else ""
+
 def item(i):
     if i["url"]:
         aff = i["aff"] or (SETTINGS["amazon_tag"] and "amazon.com" in i["url"])
@@ -70,9 +75,9 @@ def item(i):
         rows = "".join(f'<li><b>{lab}:</b> {e(f[k])}</li>' for k, lab in (SUMMARY if "style_short" in f else TOY_SUMMARY) if f.get(k))
         budget = '<span class="tag budget">Budget friendly</span>' if i.get("budget") else ""
         return (f'<div class="item" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
-                f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
+                f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
     return (f'<div class="item" data-ages="{i["ages"]}"><span class="tag">{e(i["tag"])}</span><h3>{e(i["name"])}</h3>'
-            f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{btn}</div>')
+            f'<p class="why">{e(i["why"])}</p><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i)}{btn}</div>')
 
 FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), ("length", "Length"), ("price", "Price"),
                ("daily", "Daily time"), ("prep", "Parent prep"), ("format", "Format"), ("included", "What you get"),
@@ -102,7 +107,7 @@ def category(slug, c):
                  + shop_btn() + '</div>')
     aligned = " aligned" if all(i.get("facts") for i in c["items"]) else ""
     if c.get("choose"):
-        body += f'<div class="choose"><h2>How we choose learning toys</h2><p>{c["choose"]}</p></div>'
+        body += f'<div class="choose"><h2>{e(c.get("choose_title", "How we pick"))}</h2><p>{c["choose"]}</p></div>'
     if c.get("sections"):
         jump = "".join(f'<a href="#{x["id"]}">{e(x["name"])}</a>' for x in c["sections"])
         body += AGES + f'<div class="jump"><span class="jump-label">Jump to:</span>{jump}</div>'

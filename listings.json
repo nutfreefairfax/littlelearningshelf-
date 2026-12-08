@@ -28,7 +28,12 @@
           "style_short": "Open and go lessons",
           "faith_short": "Christian",
           "price_short": "$49"
-        }
+        },
+        "parents_say": "Parents and reviewers say it feels more like play than school and is easy to teach, even for new homeschoolers. Some say it runs a bit advanced, and the folder games take some prep.",
+        "parents_say_sources": [
+          "cathyduffyreviews.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Blossom and Root Early Years Vol. 1",
@@ -52,7 +57,12 @@
           "style_short": "Nature and arts",
           "faith_short": "Secular",
           "price_short": "$22"
-        }
+        },
+        "parents_say": "Reviewers like how flexible it is and how it mixes nature, picture books and art through play. The main downside is that it is PDF only, so you print it yourself.",
+        "parents_say_sources": [
+          "howdoihomeschool.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Blossom and Root Early Years Vol. 2",
@@ -76,7 +86,12 @@
           "style_short": "Nature and arts, adds letters",
           "faith_short": "Secular",
           "price_short": "$45"
-        }
+        },
+        "parents_say": "Reviewers like how flexible it is and how it mixes nature, picture books and art through play. The main downside is that it is PDF only, so you print it yourself.",
+        "parents_say_sources": [
+          "howdoihomeschool.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "The Peaceful Preschool",
@@ -100,7 +115,14 @@
           "style_short": "Books and letter of the week",
           "faith_short": "None listed",
           "price_short": "$49"
-        }
+        },
+        "parents_say": "Parents say prep is light, most supplies are already at home, and the book list is lovely. Some found a few activities too advanced, and parents of 5 year olds may want more structure.",
+        "parents_say_sources": [
+          "treehouseschoolhouse.com",
+          "elle-alice.blogspot.com",
+          "cathyduffyreviews.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Playing Preschool by Busy Toddler",
@@ -124,7 +146,13 @@
           "style_short": "Play based",
           "faith_short": "Secular",
           "price_short": "$39.90"
-        }
+        },
+        "parents_say": "Parents say it is easy to follow, setup is quick, and there are no worksheets to print. Some had trouble finding the suggested books at their library.",
+        "parents_say_sources": [
+          "mimosasandmotherhood.com",
+          "honorsgradu.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Timberdoodle Preschool Curriculum Kit",
@@ -148,7 +176,13 @@
           "style_short": "Hands on boxed kit",
           "faith_short": "Your choice",
           "price_short": "$341 to $927"
-        }
+        },
+        "parents_say": "Parents love the hands on pieces and that you can swap items in and out. The common complaints are the price and that it leans on workbooks more than some families want.",
+        "parents_say_sources": [
+          "forums.welltrainedmind.com",
+          "theartkitblog.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Timberdoodle Pre-K Curriculum Kit",
@@ -172,7 +206,13 @@
           "style_short": "Hands on boxed kit",
           "faith_short": "Your choice",
           "price_short": "$459 to $1,215"
-        }
+        },
+        "parents_say": "Parents love the hands on pieces and that you can swap items in and out. The common complaints are the price and that it leans on workbooks more than some families want.",
+        "parents_say_sources": [
+          "forums.welltrainedmind.com",
+          "theartkitblog.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Horizons Preschool for Threes",
@@ -196,7 +236,13 @@
           "style_short": "Traditional workbooks",
           "faith_short": "Christian",
           "price_short": "$120"
-        }
+        },
+        "parents_say": "Parents say kids enjoy the workbook and the short Bible stories suit wiggly 3 year olds. The main complaint is that many pages need cutting out before you start.",
+        "parents_say_sources": [
+          "raisingleafs.blogspot.com",
+          "forums.welltrainedmind.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Abeka K4 Parent Kit",
@@ -220,9 +266,16 @@
           "style_short": "Traditional, phonics first",
           "faith_short": "Christian",
           "price_short": "$286 to $415 with Child Kit"
-        }
+        },
+        "parents_say": "Parents praise the strong phonics and step by step reading. Some say K4 is too much for young kids, with long lessons and lots of worksheets.",
+        "parents_say_sources": [
+          "thehomeschoolmom.com"
+        ],
+        "parents_say_checked": "December 2026"
       }
-    ]
+    ],
+    "choose_title": "How we pick curriculum",
+    "choose": "We only list complete programs with strong reviews from many homeschool parents. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every program has been personally tested. <a href=\"about.html\">See how we pick</a>."
   },
   "toys": {
     "title": "Learning toys for toddlers and preschoolers at home | Little Learning Shelf",
@@ -245,7 +298,12 @@
           "material": "Plastic",
           "price_short": "See store for price"
         },
-        "section": "build"
+        "section": "build",
+        "parents_say": "Parents like the bright colors, the mix of brick sizes, and that pieces are big enough to not worry about choking. The storage box is a plus. Complaints are rare.",
+        "parents_say_sources": [
+          "bestbuy.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Magna-Tiles Classic 32 piece set",
@@ -261,7 +319,13 @@
           "material": "BPA free plastic",
           "price_short": "$49.99 list"
         },
-        "section": "build"
+        "section": "build",
+        "parents_say": "Parents say these are some of the most played with toys in the house, and the magnets hold up for years. The big complaint is price, and kids usually want more tiles.",
+        "parents_say_sources": [
+          "theeverymom.com",
+          "shopsavvy.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Three Bear Family Counters",
@@ -277,7 +341,13 @@
           "material": "Plastic",
           "price_short": "$27.99 list"
         },
-        "section": "math"
+        "section": "math",
+        "parents_say": "Parents and teachers use them for counting, patterns and sorting by size and color. Reviews are very positive, with no common complaints.",
+        "parents_say_sources": [
+          "walmart.com reviews",
+          "staples.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Melissa & Doug Shape Sorting Cube",
@@ -293,7 +363,13 @@
           "material": "Wood",
           "price_short": "$20.99 list"
         },
-        "section": "math"
+        "section": "math",
+        "parents_say": "Parents like the real wood, bright colors and shapes sized for small hands. A common complaint is that some similar shapes share a color, which can confuse toddlers.",
+        "parents_say_sources": [
+          "walmart.com reviews",
+          "babylist.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Melissa & Doug Farm Animals Chunky Puzzle",
@@ -310,7 +386,12 @@
           "price_short": "$12.99 list"
         },
         "section": "math",
-        "budget": true
+        "budget": true,
+        "parents_say": "Parents call it sturdy, with pieces the perfect size for toddler hands. A few kids would rather play with the animals than put them back in the board.",
+        "parents_say_sources": [
+          "staples.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Pattern Blocks and Boards",
@@ -360,7 +441,12 @@
           "price_short": "Usually under $10"
         },
         "section": "fine",
-        "budget": true
+        "budget": true,
+        "parents_say": "Parents say the small tools fit little hands and kids love making the shapes. Some say a few tools broke quickly.",
+        "parents_say_sources": [
+          "staples.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Melissa & Doug Wooden Play Food Set",
@@ -376,7 +462,12 @@
           "material": "Wood",
           "price_short": "$30.99 list"
         },
-        "section": "pretend"
+        "section": "pretend",
+        "parents_say": "Parents like that it is wood instead of plastic, easy to clean, and has a good mix of foods. Complaints are rare.",
+        "parents_say_sources": [
+          "bestbuy.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Melissa & Doug Get Well Doctor's Kit",
@@ -392,7 +483,12 @@
           "box": "25 pieces, like a stethoscope, thermometer and bandages, plus a carry case",
           "material": "Plastic and fabric",
           "price_short": "$29.99 list"
-        }
+        },
+        "parents_say": "Parents say kids play with it daily and love that it needs no batteries. One parent found the toy scissors hard for little ones to use.",
+        "parents_say_sources": [
+          "staples.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Jumbo Magnetic Uppercase Letters",
@@ -409,7 +505,12 @@
           "price_short": "$17.99 list"
         },
         "section": "letters",
-        "budget": true
+        "budget": true,
+        "parents_say": "Parents say the size is just right for small hands. A few found that some letters arrived bent or did not stick well to the fridge.",
+        "parents_say_sources": [
+          "staples.com reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Learning Resources Alphabet Acorns",
@@ -425,7 +526,13 @@
           "box": "26 acorns that open, 26 mini objects, storage",
           "material": "Plastic",
           "price_short": "$35.99 list"
-        }
+        },
+        "parents_say": "Parents say kids love opening the acorns to find the tiny objects, and some use it for speech practice. The downsides: lids can be hard for small hands, and small pieces get lost.",
+        "parents_say_sources": [
+          "staples.com reviews",
+          "learningresources.com Q&A"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Kinderfeets Kinderboard",
@@ -441,7 +548,12 @@
           "box": "One curved board, 32 inches long",
           "material": "Beech wood",
           "price_short": "About $110 to $120"
-        }
+        },
+        "parents_say": "Parents use it as a slide, bridge, rocker and seat, and say it feels solid enough for adults. A couple noticed chipped edges after heavy use.",
+        "parents_say_sources": [
+          "well.ca reviews"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Gonge River Stones",
@@ -473,7 +585,12 @@
           "material": "Varies by kit",
           "price_short": "Varies by kit"
         },
-        "section": "kits"
+        "section": "kits",
+        "parents_say": "Parents say preschoolers can do most of the building themselves and actually finish the projects. Some steps still need an adult to help.",
+        "parents_say_sources": [
+          "mombrite.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "KiwiCo kits for ages 0 to 3",
@@ -489,7 +606,12 @@
           "material": "Varies by kit",
           "price_short": "Varies by kit"
         },
-        "section": "kits"
+        "section": "kits",
+        "parents_say": "Reviewers like that the toys are not plastic junk and each one comes with a card on how to use it. One felt the age ranges are broad for fast changing toddlers.",
+        "parents_say_sources": [
+          "reviewed.com"
+        ],
+        "parents_say_checked": "December 2026"
       }
     ],
     "sections": [
@@ -529,7 +651,8 @@
         "blurb": "Ready made project kits with everything in the box. Bought one at a time, no subscription."
       }
     ],
-    "choose": "There are thousands of toys called educational. We don't try to list them all. We look at the brand's age guidance and safety info, real learning value through play, toys kids can use in many ways again and again, fair value for the price, and what parents say in public reviews. Not every toy has been personally tested. <a href=\"about.html\">See how we pick</a>."
+    "choose": "There are thousands of toys called educational. We don't try to list them all. We look at the brand's age guidance and safety info, real learning value through play, toys kids use again and again, and fair value for the price. We also read what parents say in public reviews, including the critical ones, and share it on each card in our own words. Not every toy has been personally tested. <a href=\"about.html\">See how we pick</a>.",
+    "choose_title": "How we pick learning toys"
   },
   "books": {
     "title": "Best read aloud books for preschool at home | Little Learning Shelf",
@@ -545,7 +668,13 @@
         "why": "By Bill Martin Jr. and John Archambault. The alphabet climbs a coconut tree. Catchy and fun to say out loud.",
         "know": "The board book version holds up to little hands.",
         "url": "https://www.amazon.com/dp/1442450703",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say the bouncy rhythm makes it a great read aloud for learning the ABCs. A few say the art is a little abstract for the youngest kids.",
+        "parents_say_sources": [
+          "goodreads.com",
+          "commonsensemedia.org"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Brown Bear, Brown Bear, What Do You See?",
@@ -554,7 +683,12 @@
         "why": "By Bill Martin Jr., art by Eric Carle. Colors and animals with a repeating line kids learn fast.",
         "know": "Great first book for reading along.",
         "url": "https://www.amazon.com/dp/0805047905",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say toddlers memorize it fast and feel proud reading along. Some grown ups get tired of the repetition after many rereads.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "The Very Hungry Caterpillar",
@@ -563,7 +697,12 @@
         "why": "By Eric Carle. Counting, days of the week, and how a caterpillar becomes a butterfly.",
         "know": "Pairs well with a spring science week.",
         "url": "https://www.amazon.com/dp/0399226907",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say little ones love poking fingers through the holes, and it teaches counting, days of the week and the butterfly life cycle. A few parents do not love the overeating storyline.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Ten Black Dots",
@@ -581,7 +720,12 @@
         "why": "By Anna Llenas. Helps kids name feelings by matching each one to a color.",
         "know": "Helpful for big toddler emotions.",
         "url": "https://www.amazon.com/dp/0316450014",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents and teachers say the colors help kids put names to their feelings. Some wish it also covered mixed feelings.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Press Here",
@@ -590,16 +734,26 @@
         "why": "By Hervé Tullet. An interactive book where kids press, shake and tilt the pages.",
         "know": "Feels like a game. Kids ask for it again and again.",
         "url": "https://www.amazon.com/dp/1452178593",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say kids love pressing, shaking and tilting the book, and it is great practice at following directions. A few find it too simple.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Dr. Seuss's ABC",
         "tag": "Letters",
         "ages": "2 3",
         "why": "Silly rhymes for every letter, with the big and small letter shown together.",
-        "know": "Short pages, so it works even for wiggly listeners.",
+        "know": "Each letter gets its own short page, so it is easy to stop partway.",
         "url": "https://www.amazon.com/dp/0679882812",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say kids love the silly rhymes and ask for it again and again. Some say the made up words and length can be a lot for the youngest listeners.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "LMNO Peas",
@@ -608,7 +762,12 @@
         "why": "By Keith Baker. Tiny peas show jobs and hobbies for each letter of the alphabet.",
         "know": "Lots of small details to point at and talk about.",
         "url": "https://www.amazon.com/dp/1416991417",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say the rhyme reads aloud well and kids love spotting all the jobs and hobbies. Some find a few words advanced for the youngest kids.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Mouse Paint",
@@ -617,7 +776,12 @@
         "why": "By Ellen Stoll Walsh. Three white mice step in paint and learn how colors mix.",
         "know": "Easy to follow with a real color mixing activity.",
         "url": "https://www.amazon.com/dp/0152001182",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents and teachers say it is a simple, clear way to show how colors mix. Some note there is not much story.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Pete the Cat: I Love My White Shoes",
@@ -626,7 +790,12 @@
         "why": "By Eric Litwin, art by James Dean. A cat steps in things and his shoes change color. Has a fun song.",
         "know": "Kids learn the repeating line fast and read along.",
         "url": "https://www.amazon.com/dp/0061906220",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say kids love guessing the shoe colors and singing along. Some find the story very simple, and the song gets stuck in your head.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Ten Little Fingers and Ten Little Toes",
@@ -635,7 +804,12 @@
         "why": "By Mem Fox, art by Helen Oxenbury. Gentle rhymes and counting with babies from around the world.",
         "know": "Board book version is sturdy for toddlers.",
         "url": "https://www.amazon.com/dp/0547366205",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say the rhyme feels like singing and the pictures are warm and sweet. Some readers wish it showed more kinds of babies.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "The Way I Feel",
@@ -644,9 +818,16 @@
         "why": "By Janan Cain. Bright pictures and simple words for feelings like silly, scared and proud.",
         "know": "Good for talking about feelings after a hard moment.",
         "url": "https://www.amazon.com/dp/1884734715",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents like that no feeling is called good or bad, and the bright faces help kids name emotions. Some find the rhymes a bit clunky.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       }
-    ]
+    ],
+    "choose_title": "How we pick books",
+    "choose": "We look for books with strong ratings from many parents and teachers, and that little kids ask for again and again. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. <a href=\"about.html\">See how we pick</a>."
   },
   "workbooks": {
     "title": "Preschool workbooks for learning at home | Little Learning Shelf",
@@ -662,7 +843,12 @@
         "why": "A classic step by step reading program in one book. About 20 minutes a day, with the script written out for the parent.",
         "know": "Best when your child already knows some letter sounds and wants to read.",
         "url": "https://www.amazon.com/dp/0671631985",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say the scripted lessons are easy to follow and many kids read well by the end. The common complaint is that lessons can feel long and repetitive, and some kids get frustrated.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Brain Quest Workbook: Pre-K",
@@ -671,7 +857,12 @@
         "why": "A full year of short pages for letters, numbers, shapes and early reading, with stickers and a progress chart.",
         "know": "Do a page or two a day. It goes fast if you rush it.",
         "url": "https://www.amazon.com/dp/1523517336",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say it is colorful and easy to follow, and kids enjoy the stickers. Some say kids who already know their basics breeze through it, and it is not spiral bound.",
+        "parents_say_sources": [
+          "goodreads.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Scholastic Pre-K Jumbo Workbook",
@@ -689,7 +880,12 @@
         "why": "Colorful pages for ABCs, counting, matching and tracing. Easy for kids to do with little help.",
         "know": "Pick a few pages a day instead of going in order.",
         "url": "https://www.amazon.com/dp/1681473992",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents like the colorful pictures and the many activities, and say it builds following directions. Some say pages are not perforated and a few activities repeat.",
+        "parents_say_sources": [
+          "babybargains.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Kumon My First Book of Tracing",
@@ -707,9 +903,17 @@
         "why": "Phonics workbooks that teach letter sounds with pictures and simple writing. Book A is the starting point.",
         "know": "Books A, B and C go in order. Very little parent prep.",
         "url": "https://www.amazon.com/dp/0838878199",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents say it is cheap, needs no prep, and builds letter sounds well. It suits kids who like sitting for seat work, and pages can tear when erasing.",
+        "parents_say_sources": [
+          "kosheronabudget.com",
+          "thehomeschoolmom.com"
+        ],
+        "parents_say_checked": "December 2026"
       }
-    ]
+    ],
+    "choose_title": "How we pick workbooks",
+    "choose": "We look for workbooks with strong reviews from many parents and a fair price. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every workbook has been personally tested. <a href=\"about.html\">See how we pick</a>."
   },
   "printables": {
     "title": "Toddler and preschool printables for learning at home | Little Learning Shelf",
@@ -752,7 +956,12 @@
         "why": "A huge marketplace of preschool packs made by teachers. Search by theme, skill or season.",
         "know": "Quality varies, so check the preview pages first.",
         "url": "https://www.teacherspayteachers.com/browse/preschool",
-        "aff": false
+        "aff": false,
+        "parents_say": "Parents and teachers like the huge variety. Some buyers say a download did not match its description, and digital files are hard to refund.",
+        "parents_say_sources": [
+          "smartcustomer.com"
+        ],
+        "parents_say_checked": "December 2026"
       },
       {
         "name": "Etsy toddler printables",
@@ -763,6 +972,8 @@
         "url": "https://www.etsy.com/search?q=toddler+printable+activities",
         "aff": false
       }
-    ]
+    ],
+    "choose_title": "How we pick printables",
+    "choose": "We look for printable sites parents use often, with clear pages and fair prices. Where we found enough public reviews, the card shares what parents say in our own words. Not every printable has been personally tested. <a href=\"about.html\">See how we pick</a>."
   }
 }

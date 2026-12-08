@@ -70,7 +70,7 @@ article.prose li{margin-bottom:.4em}
 .item .tag{white-space:nowrap}
 @media(max-width:640px){header.site nav{display:flex;flex-wrap:wrap;gap:6px 16px}header.site nav a{margin:0}}
 .grid.aligned{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));row-gap:0;column-gap:20px}
-.grid.aligned .item{display:grid;grid-row:span 9;grid-template-rows:subgrid;row-gap:0;margin-bottom:20px}
+.grid.aligned .item{display:grid;grid-row:span 10;grid-template-rows:subgrid;row-gap:0;margin-bottom:20px}
 .grid.aligned .item .tag{align-self:start}
 .grid.aligned .item h3{align-self:start}
 .grid.aligned .item .why{margin:0 0 12px}
@@ -163,3 +163,6 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .shelf-sec h2{margin-bottom:.2em}
 .shelf-sec .sec-blurb{color:var(--muted);margin:0 0 16px}
 .jump .jump-label{font-size:.9rem;color:var(--muted);align-self:center;margin-right:2px}
+.item .say{font-size:.9rem;border-left:3px solid var(--sage);padding:2px 0 2px 12px;margin:0 0 14px;color:var(--ink)}
+.item .say b{color:#56684a}
+.grid.aligned .item .say{margin:0 0 14px;align-self:start}
