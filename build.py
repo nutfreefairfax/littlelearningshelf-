@@ -239,9 +239,9 @@ def contact_page():
 </div></div></section>"""
 
 GUIDE_ICON = {"how-to-start-preschool-at-home": "&#127968;", "learning-activities-for-2-year-olds": "2",
-              "learning-activities-for-3-year-olds": "3", "learning-activities-for-4-and-5-year-olds": "4+"}
+              "learning-activities-for-3-year-olds": "3", "learning-activities-for-4-and-5-year-olds": "4+", "preschool-curriculum-compared": "&#9878;&#65039;"}
 GUIDE_ORDER = ["how-to-start-preschool-at-home", "learning-activities-for-2-year-olds",
-               "learning-activities-for-3-year-olds", "learning-activities-for-4-and-5-year-olds"]
+               "learning-activities-for-3-year-olds", "learning-activities-for-4-and-5-year-olds", "preschool-curriculum-compared"]
 
 def guide_card(g):
     soft = " soft" if g["slug"] == "how-to-start-preschool-at-home" else ""
