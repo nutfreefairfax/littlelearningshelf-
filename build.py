@@ -253,14 +253,14 @@ def contact_page():
 <p>Brands: we are happy to look at products for ages 2 to 5. Listing is never paid, and we only add things that fit our <a href="about.html">picking rules</a>.</p>
 </div></div></section>"""
 
-GUIDE_ICON = {"how-to-start-preschool-at-home": "&#127968;", "learning-activities-for-2-year-olds": "2",
-              "learning-activities-for-3-year-olds": "3", "learning-activities-for-4-and-5-year-olds": "4+", "preschool-curriculum-compared": "&#9878;&#65039;", "how-to-teach-a-3-year-old-letters": "A", "educational-toys-for-3-year-olds": "&#129528;"}
+GUIDE_ICON = {"how-to-start-preschool-at-home": "&#127968;", "learning-activities-for-2-year-olds": "&#127793;",
+              "learning-activities-for-3-year-olds": "&#127912;", "learning-activities-for-4-and-5-year-olds": "&#9999;&#65039;", "preschool-curriculum-compared": "&#9878;&#65039;", "how-to-teach-a-3-year-old-letters": "&#128292;", "educational-toys-for-3-year-olds": "&#129528;"}
 GUIDE_ORDER = ["how-to-start-preschool-at-home", "learning-activities-for-2-year-olds",
                "learning-activities-for-3-year-olds", "learning-activities-for-4-and-5-year-olds", "preschool-curriculum-compared", "how-to-teach-a-3-year-old-letters", "educational-toys-for-3-year-olds"]
 
 def guide_card(g):
     soft = " soft" if g["slug"] == "how-to-start-preschool-at-home" else ""
-    return (f'<a class="cat{soft}" href="{g["slug"]}.html"><div class="icon">{GUIDE_ICON.get(g["slug"], "&#128214;")}</div>'
+    return (f'<a class="cat{soft}" href="{g["slug"]}.html"><div class="icon" aria-hidden="true">{GUIDE_ICON.get(g["slug"], "&#128214;")}</div>'
             f'<h3>{e(g["h1"])}</h3><p>{e(g["summary"])}</p></a>')
 
 def sorted_guides():
