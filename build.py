@@ -13,6 +13,7 @@ SETTINGS = {
     "noindex": False,        # True hides the site from Google
     "contact_email": "",     # shelf email; Contact page appears when this is set
     "year": "2026",
+    "pinterest_verify": "",  # code from Pinterest "claim website" (the content="..." part only)
 }
 
 ROOT = pathlib.Path(__file__).parent
@@ -54,9 +55,10 @@ def page(slug, title, desc, body, filt=False, navkey=None, schema=None, og_type=
     robots = '<meta name="robots" content="noindex">\n' if SETTINGS["noindex"] else ""
     amz = " As an Amazon Associate I earn from qualifying purchases." if SETTINGS["amazon_tag"] else ""
     js = f'<script src="filter.js?v={VER}" defer></script>' if filt else ""
+    pv = f'<meta name="p:domain_verify" content="{e(SETTINGS["pinterest_verify"])}">' if SETTINGS["pinterest_verify"] else ""
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-{robots}<title>{e(title)}</title>
+{robots}{pv}<title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 {social}
@@ -336,7 +338,9 @@ def main():
     prev_lm = old_lastmods()
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir()
-    for f in (ROOT / "static").iterdir(): shutil.copy(f, OUT / f.name)
+    for f in (ROOT / "static").iterdir():
+        if f.is_dir(): shutil.copytree(f, OUT / f.name)
+        else: shutil.copy(f, OUT / f.name)
     pages = {
         "index": page("index", "Little Learning Shelf | Hand picked learning resources for toddlers and preschoolers at home",
                       "Hand picked curriculum, learning toys, books and workbooks for toddlers and preschoolers learning at home, sorted by age.", HOME,
