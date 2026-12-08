@@ -106,6 +106,8 @@ def category(slug, c):
                  '<p>Toddler printable activities made by the mom behind this site. Letters, tracing, colors, counting and seasonal packs.</p>'
                  + shop_btn() + '</div>')
     aligned = " aligned" if all(i.get("facts") for i in c["items"]) else ""
+    if slug == "curriculum" and aligned:
+        aligned += " two"
     if c.get("choose"):
         body += f'<div class="choose"><h2>{e(c.get("choose_title", "How we pick"))}</h2><p>{c["choose"]}</p></div>'
     if c.get("sections"):

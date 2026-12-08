@@ -166,3 +166,5 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .item .say{font-size:.9rem;border-left:3px solid var(--sage);padding:2px 0 2px 12px;margin:0 0 14px;color:var(--ink)}
 .item .say b{color:#56684a}
 .grid.aligned .item .say{margin:0 0 14px;align-self:start}
+.grid.aligned.two{grid-template-columns:repeat(2,1fr);column-gap:24px}
+@media(max-width:760px){.grid.aligned.two{grid-template-columns:1fr}}
