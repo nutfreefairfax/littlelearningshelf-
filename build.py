@@ -176,15 +176,21 @@ HOME = """<section class="hero"><div class="wrap">
 
 ABOUT = """<section class="about-intro"><div class="wrap"><div class="about-col">
 <p class="eyebrow">About Little Learning Shelf</p>
-<h1>Why this shelf exists</h1>
-<p class="about-lead">Little Learning Shelf was created by a mom who knows how much time it takes to find the right learning resources for little ones.</p>
-<p>When you're teaching at home, finding activities, toys, books, and curriculum that are actually appropriate for your child's age can take hours. Many recommendations are geared toward school age children, making it harder to find resources that fit the preschool years.</p>
-<p>I created this shelf to make that search easier.</p>
-<p>Here, you'll find thoughtfully researched learning resources for children ages 2 to 5, organized by age and category. Each pick is researched using the manufacturer's information, age recommendations, and publicly available parent reviews, with practical notes to help you understand what to expect before buying.</p>
-<div class="about-callout"><p>Not every item has been personally tested, and we won't pretend otherwise. Our goal is to give parents useful information so they can make more informed choices for their little learners.</p></div>
+<h1>Hey mama! I'm Jen.</h1>
+<p class="about-lead">Homeschooling mom of a 4 year old. And the person behind this shelf.</p>
+<p>I chose to homeschool my son for one big reason. I wanted to give him a head start. One on one attention. Time to learn how to focus.</p>
+<p>Simple, right?</p>
+<p>Then I started looking for curriculum, toys and books.</p>
+<p>Oh. My. Goodness.</p>
+<p>So many choices. Every site said something different. And so much of it was made for older kids.</p>
+<p>I wanted ONE place to see the good options for ages 2 to 5. So I built it.</p>
+<p>Here, you'll find researched learning resources for ages 2 to 5, sorted by age and category. Each pick is researched using the maker's own information, age guidance and public parent reviews. Practical notes tell you what to expect before you buy.</p>
+<p>What do I believe? Little kids learn best with lots of play and imagination time first. Then gentle learning. No pressure. Ever.</p>
+<div class="about-callout"><p>Not every item has been personally tested, and I won't pretend otherwise. My goal is simple: give you clear, honest information so you can choose what fits your child.</p></div>
+<p>Here's to happy little learners,<br>Jen</p>
 {SHOP}</div></div></section>
 <section class="band"><div class="wrap">
-<div class="about-head"><h2>How picks are chosen</h2><p>Not everything marketed as educational makes it onto this shelf.</p></div>
+<div class="about-head"><h2>How picks are chosen</h2><p>Not everything that says "educational" makes it onto this shelf. Here are my rules.</p></div>
 <div class="rules">
 <div><div class="icon">&#127793;</div><h3>Age appropriate</h3><p>Recommendations should have a meaningful age range, not vague labels like "ages 2 to 12."</p></div>
 <div><div class="icon">&#128722;</div><h3>Available</h3><p>Products should be reasonably easy to find in the US and currently available.</p></div>
@@ -192,7 +198,7 @@ ABOUT = """<section class="about-intro"><div class="wrap"><div class="about-col"
 <div><div class="icon">&#128221;</div><h3>Honest about the details</h3><p>If a product has limitations, age considerations, or something parents should know before buying, we'll include it.</p></div>
 </div></div></section>
 <section><div class="wrap">
-<div class="about-head"><h2>Start here</h2><p>New to learning at home? Start with our guide. Looking for something for your child's age? Explore the age guides.</p></div>
+<div class="about-head"><h2>Start here</h2><p>New to learning at home? Start with the first guide. Looking for your child's age? Jump right in!</p></div>
 <div class="grid starts">
 <a class="cat soft" href="how-to-start-preschool-at-home.html"><div class="icon">&#127968;</div><h3>How to Start Preschool at Home</h3><p>Our guide for new homeschool parents.</p></a>
 <a class="cat" href="learning-activities-for-2-year-olds.html"><div class="icon">2</div><h3>2 year olds</h3><p>Learning resources for age 2.</p></a>
