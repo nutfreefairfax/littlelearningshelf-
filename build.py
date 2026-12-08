@@ -13,7 +13,7 @@ SETTINGS = {
     "noindex": False,        # True hides the site from Google
     "contact_email": "",     # shelf email; Contact page appears when this is set
     "year": "2026",
-    "pinterest_verify": "",  # code from Pinterest "claim website" (the content="..." part only)
+    "pinterest_verify": "f56ab13d29dc20d88d5d7dcc6564e4ca",  # code from Pinterest "claim website" (the content="..." part only)
 }
 
 ROOT = pathlib.Path(__file__).parent
