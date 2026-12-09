@@ -593,6 +593,369 @@
      "mombrite.com"
     ],
     "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Melissa & Doug 100 Wood Blocks",
+    "tag": "Ages 2 to 5",
+    "ages": "2 3 45",
+    "section": "build",
+    "why": "A big set of plain wooden blocks in 9 shapes and 4 colors. Towers, roads, houses, and later sorting and patterns.",
+    "know": "Some pieces are small, so watch younger toddlers. Plain blocks grow with your child more than themed sets.",
+    "url": "https://www.amazon.com/dp/B000068CKY",
+    "aff": false,
+    "facts": {
+     "skills": "Building, shapes, colors, balance",
+     "box": "100 blocks in 9 shapes and 4 colors, storage box",
+     "material": "Wood",
+     "price_short": "About $25"
+    },
+    "parents_say": "Parents say it is a lot of blocks for the price and gets played with for years. The main worry is that the smallest pieces are not safe for very young toddlers.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Gears! Gears! Gears! Deluxe Building Set",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "build",
+    "why": "Snap gears onto a base and crank them to watch everything spin. Early engineering and cause and effect.",
+    "know": "Works best on a flat table. Turning the crank takes some practice at first.",
+    "url": "https://www.amazon.com/dp/B00000DMCE",
+    "aff": false,
+    "facts": {
+     "skills": "Building, cause and effect, fine motor",
+     "box": "100 pieces: gears, connectors, cranks and base plates",
+     "material": "Plastic",
+     "price_short": "About $25 to $37"
+    },
+    "parents_say": "Parents say it keeps kids busy for a long time and works little hands. Some say the gears can slip apart if the base is not flat.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Snap-n-Learn Matching Dinos",
+    "tag": "Ages 2 to 3",
+    "ages": "2 3",
+    "section": "math",
+    "why": "Pull the dinos apart, match the colors, and snap them back together. Colors and matching for little hands.",
+    "know": "Learning Resources rates it for 18 months and up. A small, cheap first sorting toy.",
+    "url": "https://www.amazon.com/dp/B07177JFGZ",
+    "aff": false,
+    "facts": {
+     "skills": "Colors, matching, fine motor",
+     "box": "6 two piece dinos",
+     "material": "Plastic",
+     "price_short": "About $13"
+    },
+    "budget": true,
+    "parents_say": "Store ratings are very high and parents use them for colors and counting. Twisting them apart can take a little help at first.",
+    "parents_say_sources": [
+     "staples.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Mini Muffin Match Up",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "math",
+    "why": "Use the tongs to pick up little muffins and sort them by color into the tray. Counting, colors and hand strength in one.",
+    "know": "The tongs take practice. Start with fingers, then switch to tongs.",
+    "url": "https://www.amazon.com/dp/B00H56I05O",
+    "aff": false,
+    "facts": {
+     "skills": "Counting, colors, sorting, fine motor",
+     "box": "Muffin tray, 72 mini muffins, tongs, spinner, activity cards",
+     "material": "Plastic",
+     "price_short": "About $20"
+    },
+    "parents_say": "Parents love the bright colors and how it works counting and sorting together. Some younger kids need time to get the tongs.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "HABA First Orchard",
+    "tag": "Ages 2 to 4",
+    "ages": "2 3",
+    "section": "games",
+    "why": "Everyone works together to pick the fruit before the raven reaches the orchard. A first board game with chunky wooden pieces.",
+    "know": "Made for ages 2 and up. Games are short, so toddlers can finish one.",
+    "url": "https://www.amazon.com/dp/B004BW8TYC",
+    "aff": false,
+    "facts": {
+     "skills": "Colors, turn taking, counting",
+     "box": "Board, 16 wooden fruits, raven, baskets, color die",
+     "material": "Wood and cardboard",
+     "price_short": "About $27"
+    },
+    "parents_say": "Parents say the wooden pieces are sturdy and great quality. A couple found the fruit a bit big for the tree spots.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Hoot Owl Hoot",
+    "tag": "Ages 4 to 5",
+    "ages": "45",
+    "section": "games",
+    "why": "Team up to fly the owls home before the sun comes up. Match colors, plan moves and help each other.",
+    "know": "No reading needed. Younger kids may need help remembering the rules at first.",
+    "url": "https://www.amazon.com/dp/B004HVKAAI",
+    "aff": false,
+    "facts": {
+     "skills": "Colors, planning, teamwork",
+     "box": "Board, owl pieces, color cards, sun token",
+     "material": "Cardboard",
+     "price_short": "About $19"
+    },
+    "budget": true,
+    "parents_say": "Homeschool reviewers like that kids play as a team and no reading is needed. Some 3 year olds still need help with the rules.",
+    "parents_say_sources": [
+     "theoldschoolhouse.com"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Spike the Fine Motor Hedgehog",
+    "tag": "Ages 2 to 3",
+    "ages": "2 3",
+    "section": "fine",
+    "why": "Push the colorful quills into Spike's back and pull them out again. Builds the pinch and push skills toddlers need.",
+    "know": "Learning Resources rates it for 18 months and up. The quills store inside Spike.",
+    "url": "https://www.amazon.com/dp/B078WM314M",
+    "aff": false,
+    "facts": {
+     "skills": "Fine motor, colors, counting",
+     "box": "Hedgehog and 12 quills",
+     "material": "Plastic",
+     "price_short": "About $11"
+    },
+    "budget": true,
+    "parents_say": "Reviewers like the solid build, the easy storage, and how it works little fingers. The quills can pop out easily.",
+    "parents_say_sources": [
+     "motherandbaby.com"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Helping Hands Fine Motor Tool Set",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "fine",
+    "why": "Four kid size tools like tweezers and scoops. Use them for pom pom sorting, water play and sensory bins.",
+    "know": "Pair it with any small things you have at home, like pom poms, beans or cereal.",
+    "url": "https://www.amazon.com/dp/B00I0CEAZG",
+    "aff": false,
+    "facts": {
+     "skills": "Fine motor, hand strength, sorting",
+     "box": "4 tools: tweezers, scissor scoop, squeezer and twisty dropper",
+     "material": "Plastic",
+     "price_short": "About $13"
+    },
+    "budget": true,
+    "parents_say": "Parents say the tools hold up to lots of use. Some find the tweezers stiff for small hands.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Water Wow! reusable pad (Safari)",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "fine",
+    "why": "Paint with water and the colors appear, then fade as it dries. Mess free and reusable.",
+    "know": "Leave the pages open to dry so they do not stick. Great for car rides and waiting rooms.",
+    "url": "https://www.amazon.com/dp/B01B1TIJWE",
+    "aff": false,
+    "facts": {
+     "skills": "Fine motor, colors, calm play",
+     "box": "Activity pad and refillable water pen",
+     "material": "Card pages and plastic pen",
+     "price_short": "About $7"
+    },
+    "budget": true,
+    "parents_say": "Parents love that it is mess free and keeps kids busy on trips and at appointments. One said the pages stuck when closed wet.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Kinetic Sand Sandbox Set",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "fine",
+    "why": "Soft, moldable sand that sticks to itself. Squeeze, mold and cut it in its own little sandbox.",
+    "know": "Play on a tray or table. It cleans up easier than real sand.",
+    "url": "https://www.amazon.com/dp/B08FCQB3PL",
+    "aff": false,
+    "facts": {
+     "skills": "Fine motor, sensory, calm play",
+     "box": "1 lb of sand, sandbox tray, 3 molds",
+     "material": "Sand and plastic",
+     "price_short": "About $25"
+    },
+    "parents_say": "Parents say kids love it and it is easy to clean up. Ratings are high and complaints are few.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Pretend & Play Calculator Cash Register",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "pretend",
+    "why": "A play store with a working calculator, play money and a scale. Counting, numbers and money through pretend play.",
+    "know": "It has a small calculator display but no apps or games. Takes batteries.",
+    "url": "https://www.amazon.com/dp/B00000DMD2",
+    "aff": false,
+    "facts": {
+     "skills": "Pretend play, counting, early math, money",
+     "box": "Register, play coins and bills, credit card, scale",
+     "material": "Plastic",
+     "price_short": "About $35"
+    },
+    "parents_say": "Parents say it is a fun way to practice numbers and money. The main complaint is coins that jam now and then.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Green Toys Tea Set",
+    "tag": "Ages 2 to 5",
+    "ages": "2 3 45",
+    "section": "pretend",
+    "why": "A simple tea set for tea parties, sharing and polite words. Made from recycled milk jugs.",
+    "know": "Dishwasher safe, so it can go in the water table or bath too.",
+    "url": "https://www.amazon.com/dp/B08QR52X3N",
+    "aff": false,
+    "facts": {
+     "skills": "Pretend play, talking, sharing",
+     "box": "17 pieces: teapot, cups, saucers, spoons, creamer and sugar bowl",
+     "material": "Recycled plastic",
+     "price_short": "About $29"
+    },
+    "parents_say": "Parents say it is sturdy and easy to clean. The main complaint is the price.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Melissa & Doug Dust! Sweep! Mop! Set",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "pretend",
+    "why": "Kid size broom, mop and duster so little ones can help with real chores. Montessori style practical life play.",
+    "know": "Real helping counts as learning at this age. Give them a small job next to you.",
+    "url": "https://www.amazon.com/dp/B07PBXRJ7G",
+    "aff": false,
+    "facts": {
+     "skills": "Practical life, big movement, pretend play",
+     "box": "Broom, mop, duster, dust pan, brush and stand",
+     "material": "Wood and fabric",
+     "price_short": "About $28"
+    },
+    "parents_say": "Parents say the pieces are sturdy and the right size for toddlers. The most common complaint is that the stand can crack or come loose.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Melissa & Doug See & Spell",
+    "tag": "Ages 4 to 5",
+    "ages": "45",
+    "section": "letters",
+    "why": "Picture boards with cut out spaces for each letter. Kids match letters to spell short words like CAT and SUN.",
+    "know": "Start with letter matching before spelling. The box has no lid, so keep a bag for the letters.",
+    "url": "https://www.amazon.com/dp/B0007Y4DLG",
+    "aff": false,
+    "facts": {
+     "skills": "Letters, spelling, matching",
+     "box": "8 double sided boards and 64 wooden letters",
+     "material": "Wood",
+     "price_short": "About $21"
+    },
+    "parents_say": "Parents say it is a hands on way to learn letters and spelling. The common complaint is that the box has no lid.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Snap-n-Learn Alphabet Alligators",
+    "tag": "Ages 2 to 4",
+    "ages": "2 3 45",
+    "section": "letters",
+    "why": "Each alligator has a capital letter on one half and the lowercase letter on the other. Match and snap them together.",
+    "know": "Learning Resources rates it for 18 months and up. Start with the letters in your child's name.",
+    "url": "https://www.amazon.com/dp/B00I0CECYU",
+    "aff": false,
+    "facts": {
+     "skills": "Letters, uppercase and lowercase matching, fine motor",
+     "box": "26 two piece alligators",
+     "material": "Plastic",
+     "price_short": "About $23"
+    },
+    "parents_say": "Parents like it for matching big and small letters. Ratings are more mixed than other picks here, with some low scores that give no reason.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Strider 12 Classic Balance Bike",
+    "tag": "Ages 2 to 3",
+    "ages": "2 3",
+    "section": "move",
+    "why": "A bike with no pedals. Kids push with their feet and learn to balance, which makes riding a pedal bike easier later.",
+    "know": "Strider rates it for 18 months to 3 years. Always use a helmet.",
+    "url": "https://www.amazon.com/dp/B00IZXBZBW",
+    "aff": false,
+    "facts": {
+     "skills": "Balance, coordination, big movement",
+     "box": "One balance bike, tool free height adjustments",
+     "material": "Steel frame, foam tires",
+     "price_short": "About $80"
+    },
+    "parents_say": "Parents say toddlers learn to balance quickly. Some say the foam tires slip on smooth or wet ground.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Stomp Rocket Jr. Glow",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "move",
+    "why": "Stomp on the pad and the foam rocket flies up. Running, jumping and lots of outdoor giggles.",
+    "know": "Outdoor toy. The rockets glow in the dark for evening play.",
+    "url": "https://www.amazon.com/dp/B00000K3BR",
+    "aff": false,
+    "facts": {
+     "skills": "Big movement, cause and effect",
+     "box": "Launcher and 4 foam rockets",
+     "material": "Plastic and foam",
+     "price_short": "About $18"
+    },
+    "budget": true,
+    "parents_say": "Parents say it is a hit with kids and the whole family. A few say the launcher is light and tips over.",
+    "parents_say_sources": [
+     "walmart.com reviews"
+    ],
+    "parents_say_checked": "December 2026"
    }
   ],
   "sections": [
@@ -605,6 +968,11 @@
     "id": "math",
     "name": "Math and Sorting",
     "blurb": "Counting, sorting, shapes and patterns, all through play."
+   },
+   {
+    "id": "games",
+    "name": "First Board Games",
+    "blurb": "Simple team games where everyone wins or loses together. Great for turn taking, colors and handling the waiting part."
    },
    {
     "id": "fine",
@@ -658,7 +1026,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 4",
-    "age_note": "Publisher age for this board book: 1 to 4."
+    "age_note": "Publisher age for this board book: 1 to 4.",
+    "section": "letters"
    },
    {
     "name": "Brown Bear, Brown Bear, What Do You See?",
@@ -674,7 +1043,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 4",
-    "age_note": "Our suggested age. The publisher lists none."
+    "age_note": "Our suggested age. The publisher lists none.",
+    "section": "colors"
    },
    {
     "name": "The Very Hungry Caterpillar",
@@ -690,7 +1060,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 5",
-    "age_note": "Publisher age: 0 to 3 for the board book, 2 to 5 for the hardcover."
+    "age_note": "Publisher age: 0 to 3 for the board book, 2 to 5 for the hardcover.",
+    "section": "numbers"
    },
    {
     "name": "Ten Black Dots",
@@ -701,7 +1072,8 @@
     "url": "https://www.amazon.com/dp/0688135749",
     "aff": false,
     "age_tag": "Ages 3 to 5",
-    "age_note": "Our suggested age. The publisher lists none."
+    "age_note": "Our suggested age. The publisher lists none.",
+    "section": "numbers"
    },
    {
     "name": "The Color Monster",
@@ -717,7 +1089,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 4 to 5",
-    "age_note": "Publisher age: 4 to 8."
+    "age_note": "Publisher age: 4 to 8.",
+    "section": "feelings"
    },
    {
     "name": "Press Here",
@@ -733,7 +1106,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 3 to 5",
-    "age_note": "Publisher age for this board book: 3 to 5."
+    "age_note": "Publisher age for this board book: 3 to 5.",
+    "section": "colors"
    },
    {
     "name": "Dr. Seuss's ABC",
@@ -749,7 +1123,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 3",
-    "age_note": "Publisher age for this board book: 0 to 3."
+    "age_note": "Publisher age for this board book: 0 to 3.",
+    "section": "letters"
    },
    {
     "name": "LMNO Peas",
@@ -765,7 +1140,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 4 to 5",
-    "age_note": "Publisher age: 4 to 8."
+    "age_note": "Publisher age: 4 to 8.",
+    "section": "letters"
    },
    {
     "name": "Mouse Paint",
@@ -781,7 +1157,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 5",
-    "age_note": "Our suggested age. The publisher lists none."
+    "age_note": "Our suggested age. The publisher lists none.",
+    "section": "colors"
    },
    {
     "name": "Pete the Cat: I Love My White Shoes",
@@ -797,7 +1174,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 3 to 5",
-    "age_note": "Our suggested age. The publisher lists none."
+    "age_note": "Our suggested age. The publisher lists none.",
+    "section": "colors"
    },
    {
     "name": "Ten Little Fingers and Ten Little Toes",
@@ -813,7 +1191,8 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 3",
-    "age_note": "Our suggested age. The publisher lists none."
+    "age_note": "Our suggested age. The publisher lists none.",
+    "section": "numbers"
    },
    {
     "name": "The Way I Feel",
@@ -829,13 +1208,377 @@
     ],
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 5",
-    "age_note": "Publisher age: 2 to 8."
+    "age_note": "Publisher age: 2 to 8.",
+    "section": "feelings"
+   },
+   {
+    "name": "Goodnight Moon",
+    "tag": "Bedtime",
+    "section": "bedtime",
+    "ages": "2 3",
+    "why": "By Margaret Wise Brown, art by Clement Hurd. A little bunny says goodnight to everything in the room.",
+    "know": "Short and calm. Look for the little mouse on each page.",
+    "url": "https://www.amazon.com/dp/0694003611",
+    "aff": false,
+    "parents_say": "Parents call it the classic bedtime read and say the gentle rhyme calms little ones down. Some grown ups find it a bit odd or slow.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 3",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Llama Llama Red Pajama",
+    "tag": "Bedtime",
+    "section": "bedtime",
+    "ages": "2 3 45",
+    "why": "By Anna Dewdney. Baby Llama gets upset when Mama does not come right away at bedtime.",
+    "know": "Good for kids who call out at bedtime. Mama always comes back.",
+    "url": "https://www.amazon.com/dp/0670059838",
+    "aff": false,
+    "parents_say": "Parents say the bouncy rhyme is fun to read and helps with bedtime worries. A few find Baby Llama's meltdown a lot.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "The Going to Bed Book",
+    "tag": "Bedtime",
+    "section": "bedtime",
+    "ages": "2 3",
+    "why": "By Sandra Boynton. Animals on a boat take a bath, brush their teeth and go to bed.",
+    "know": "A tiny board book. Easy to read every night as part of the routine.",
+    "url": "https://www.amazon.com/dp/0671449028",
+    "aff": false,
+    "parents_say": "Parents say toddlers love the silly animals and the routine. Some grown ups say it is very short and a little random.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 3",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Dear Zoo",
+    "tag": "Animals",
+    "section": "animals",
+    "ages": "2 3",
+    "why": "By Rod Campbell. A child writes to the zoo for a pet, and each flap hides a new animal.",
+    "know": "Lift the flaps together and guess the animal first.",
+    "url": "https://www.amazon.com/dp/141694737X",
+    "aff": false,
+    "parents_say": "Parents and libraries call it a classic first lift the flap book that kids hand back to read again. Flaps can tear with rough use.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 3",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Where's Spot?",
+    "tag": "Animals",
+    "section": "animals",
+    "ages": "2 3",
+    "why": "By Eric Hill. Look for Spot the puppy behind doors, under beds and in the piano.",
+    "know": "A great first book for little hands that like flaps.",
+    "url": "https://www.amazon.com/dp/0399207589",
+    "aff": false,
+    "parents_say": "Parents say toddlers love finding the hidden animals. It is very simple, so older preschoolers may move on fast.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 3",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Giraffes Can't Dance",
+    "tag": "Animals",
+    "section": "animals",
+    "ages": "3 45",
+    "why": "By Giles Andreae, art by Guy Parker-Rees. Gerald the giraffe finds his own way to dance.",
+    "know": "A good one for talking about feeling different or left out.",
+    "url": "https://www.amazon.com/dp/0439287197",
+    "aff": false,
+    "parents_say": "Parents and teachers say it has a sweet message about being yourself and fun rhymes. Some find the teasing part sad for sensitive kids.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 3 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Bear Snores On",
+    "tag": "Animals",
+    "section": "animals",
+    "ages": "2 3 45",
+    "why": "By Karma Wilson, art by Jane Chapman. Forest friends throw a party in a sleeping bear's cave.",
+    "know": "Nice for winter and talking about hibernation.",
+    "url": "https://www.amazon.com/dp/0689831870",
+    "aff": false,
+    "parents_say": "Teachers say kids enjoy the pictures and it explains hibernation a little. Some say the later books in the series feel the same.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Little Blue Truck",
+    "tag": "Animals",
+    "section": "animals",
+    "ages": "2 3",
+    "why": "By Alice Schertle, art by Jill McElmurry. A friendly truck and farm animals help each other out of the mud.",
+    "know": "Kids love making all the animal sounds.",
+    "url": "https://www.amazon.com/dp/0544568036",
+    "aff": false,
+    "parents_say": "Parents say it teaches kindness and teamwork and kids love the animal sounds. Few complaints.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 4",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "The Kissing Hand",
+    "tag": "Feelings",
+    "section": "feelings",
+    "ages": "3 45",
+    "why": "By Audrey Penn. Chester the raccoon is scared to start school, so his mom gives him a kiss to keep in his hand.",
+    "know": "A popular pick before the first day of preschool or any time apart.",
+    "url": "https://www.amazon.com/dp/1933718005",
+    "aff": false,
+    "parents_say": "Parents say it helps kids who miss mom or dad, and many make the kissing hand part of their goodbye. Some find it a little long.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 3 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Owl Babies",
+    "tag": "Feelings",
+    "section": "feelings",
+    "ages": "2 3 45",
+    "why": "By Martin Waddell, art by Patrick Benson. Three baby owls wait for their mother to come home.",
+    "know": "Good for kids who worry when a parent leaves. Mom always comes back.",
+    "url": "https://www.amazon.com/dp/0763617105",
+    "aff": false,
+    "parents_say": "Parents say little ones love the baby owls and relate to missing mom. The night pictures are dark, which a few kids find a bit scary.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 4",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Grumpy Monkey",
+    "tag": "Feelings",
+    "section": "feelings",
+    "ages": "3 45",
+    "why": "By Suzanne Lang, art by Max Lang. Jim is grumpy for no reason, and his friends keep trying to fix it.",
+    "know": "Shows kids it is OK to feel grumpy sometimes.",
+    "url": "https://www.amazon.com/dp/0553537865",
+    "aff": false,
+    "parents_say": "Parents say it is funny and helps kids see that bad moods are normal. Some wish it showed more ways to cope.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 3 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "The Snowy Day",
+    "tag": "Seasons and Nature",
+    "section": "nature",
+    "ages": "2 3 45",
+    "why": "By Ezra Jack Keats. Peter explores his city after the first snow. Winner of the Caldecott Medal.",
+    "know": "Read it before or after your own snowy walk.",
+    "url": "https://www.amazon.com/dp/0670867330",
+    "aff": false,
+    "parents_say": "Parents and teachers say it captures the magic of a snow day. Some find the story very quiet.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Planting a Rainbow",
+    "tag": "Seasons and Nature",
+    "section": "nature",
+    "ages": "2 3 45",
+    "why": "By Lois Ehlert. A child and mom plant a garden in every color of the rainbow.",
+    "know": "Pairs well with planting seeds in a cup.",
+    "url": "https://www.amazon.com/dp/0152626107",
+    "aff": false,
+    "parents_say": "Parents say it is a bright, simple way to learn colors and how plants grow. There is not much story.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 4",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Five Little Monkeys Jumping on the Bed",
+    "tag": "Numbers",
+    "section": "numbers",
+    "ages": "2 3 45",
+    "why": "By Eileen Christelow. The classic counting rhyme, from five monkeys down to none.",
+    "know": "Kids can act it out with five fingers.",
+    "url": "https://www.amazon.com/dp/0899197698",
+    "aff": false,
+    "parents_say": "Parents say kids sing along and laugh every time. A few grown ups do not love that the monkeys keep ignoring the doctor.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 4",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "From Head to Toe",
+    "tag": "Play Along Favorites",
+    "section": "playalong",
+    "ages": "2 3 45",
+    "why": "By Eric Carle. Animals show a move and ask, can you do it? Kids clap, stomp and wiggle along.",
+    "know": "A great book for wiggly days. Stand up and do every move.",
+    "url": "https://www.amazon.com/dp/0061119725",
+    "aff": false,
+    "parents_say": "Parents say it gets kids moving and teaches body parts and animals. Some kids would rather just do the moves than listen.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "We're Going on a Bear Hunt",
+    "tag": "Play Along Favorites",
+    "section": "playalong",
+    "ages": "2 3 45",
+    "why": "By Michael Rosen, art by Helen Oxenbury. A family goes through grass, mud and snow looking for a bear.",
+    "know": "Kids love the sound words. Add hand motions for each part.",
+    "url": "https://www.amazon.com/dp/0689815816",
+    "aff": false,
+    "parents_say": "Parents say it is fun to read with actions and kids learn it by heart. A few little ones find the bear chase scary.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "The Gruffalo",
+    "tag": "Play Along Favorites",
+    "section": "playalong",
+    "ages": "3 45",
+    "why": "By Julia Donaldson, art by Axel Scheffler. A clever mouse tricks the animals in the woods with tales of a scary Gruffalo.",
+    "know": "Great rhyme. Older kids love guessing what comes next.",
+    "url": "https://www.amazon.com/dp/0142403873",
+    "aff": false,
+    "parents_say": "Parents say it is a new favorite fast and fun to read aloud. A few say the Gruffalo looks scary for very young kids.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 3 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Don't Let the Pigeon Drive the Bus!",
+    "tag": "Play Along Favorites",
+    "section": "playalong",
+    "ages": "3 45",
+    "why": "By Mo Willems. The pigeon begs to drive the bus, and kids get to say NO.",
+    "know": "Kids shout NO to the pigeon. Expect lots of giggles.",
+    "url": "https://www.amazon.com/dp/078681988X",
+    "aff": false,
+    "parents_say": "Parents say kids love being in charge of saying no. Some grown ups find the pigeon annoying.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 3 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
+   },
+   {
+    "name": "Corduroy",
+    "tag": "Play Along Favorites",
+    "section": "playalong",
+    "ages": "3 45",
+    "why": "By Don Freeman. A toy bear looks for his missing button and finds a friend.",
+    "know": "A sweet story about friendship. Good for longer bedtime reads.",
+    "url": "https://www.amazon.com/dp/0140501738",
+    "aff": false,
+    "parents_say": "Parents call it a heartwarming classic. Some find it long for younger listeners.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 3 to 5",
+    "age_note": "Our suggested age. The publisher lists none."
    }
   ],
   "choose_title": "How we choose books",
   "choose": "Not every popular children's book makes it onto this shelf. We look for picture books that suit ages 2 to 5, read aloud well, and give kids something to learn or talk about, from letters and numbers to feelings. Some are here simply because they build a love of reading. Every book is tagged with an age from 2 to 5. When the publisher gives an age, we say so on the card. When it does not, the range is our suggestion. We research publisher info and public reader reviews, and not every book has been personally read or reviewed by us. <a href=\"about.html\">See how we pick</a>.",
-  "quick_title": "Books by topic",
-  "quick": "<ul><li><b>Letters:</b> Chicka Chicka Boom Boom, Dr. Seuss's ABC, LMNO Peas</li><li><b>Colors:</b> Brown Bear, Brown Bear, What Do You See?, Press Here, Mouse Paint, Pete the Cat: I Love My White Shoes</li><li><b>Numbers:</b> The Very Hungry Caterpillar, Ten Black Dots, Ten Little Fingers and Ten Little Toes</li><li><b>Feelings:</b> The Color Monster, The Way I Feel</li></ul>"
+  "sections": [
+   {
+    "id": "letters",
+    "name": "Letters",
+    "blurb": "Books that make the alphabet fun to say and spot."
+   },
+   {
+    "id": "colors",
+    "name": "Colors",
+    "blurb": "Name colors, mix them and find them on every page."
+   },
+   {
+    "id": "numbers",
+    "name": "Numbers",
+    "blurb": "Counting books and rhymes kids can count along with."
+   },
+   {
+    "id": "feelings",
+    "name": "Feelings",
+    "blurb": "Books that help kids name big feelings and get through big moments."
+   },
+   {
+    "id": "animals",
+    "name": "Animals",
+    "blurb": "Animal stories little ones ask for again and again."
+   },
+   {
+    "id": "bedtime",
+    "name": "Bedtime",
+    "blurb": "Calm books for winding down at night."
+   },
+   {
+    "id": "nature",
+    "name": "Seasons and Nature",
+    "blurb": "Snow, seeds and the world outside."
+   },
+   {
+    "id": "playalong",
+    "name": "Play Along Favorites",
+    "blurb": "Books kids act out, shout along with and laugh at."
+   }
+  ]
  },
  "workbooks": {
   "title": "Preschool workbooks for learning at home | Little Learning Shelf",
