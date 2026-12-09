@@ -301,7 +301,7 @@ def guide_page(g):
     callout = ('' if 'How we researched' in g['body'] else f'<div class="about-callout"><p>This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p></div>')
     others = "".join(guide_card(o) for o in sorted_guides() if o is not g)
     return (f'<section class="about-intro"><div class="wrap"><div class="about-col guide-intro">'
-            f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>{pin_btn(g["slug"], g["h1"] + ". " + g["summary"])}'
+            f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>{pin_btn(g["slug"], g["h1"] + ("" if g["h1"].endswith("?") else ".") + " " + g["summary"])}'
             f'<div class="about-lead">{intro}</div></div></div></section>'
             f'<section class="band"><div class="wrap"><div class="about-col guide-body">{boxes}'
             f'{callout}'
