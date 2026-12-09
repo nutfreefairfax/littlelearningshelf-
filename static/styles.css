@@ -205,3 +205,7 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .pin-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink,#3b3631);border:1px solid var(--line,#e8dfd2);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;text-decoration:none}
 .pin-btn svg{color:#b5654a}
 .pin-btn:hover{border-color:#b5654a;color:#b5654a}
+.pin-row{display:grid;gap:22px;margin-top:14px;grid-template-columns:repeat(auto-fit,minmax(220px,300px));justify-content:center}
+.pin-card{margin:0;text-align:center}
+.pin-card img{width:100%;height:auto;border-radius:14px;box-shadow:0 4px 18px rgba(59,54,49,.12);display:block;margin-bottom:12px}
+@media(max-width:600px){.pin-row{grid-template-columns:minmax(0,320px)}}

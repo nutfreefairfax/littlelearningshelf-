@@ -294,8 +294,38 @@ def pin_btn(slug, desc):
     return (f'<p class="pin-save"><a class="pin-btn" href="https://www.pinterest.com/pin/create/button/?{e(q)}" '
             f'target="_blank" rel="noopener">{PIN_SVG}Save to Pinterest</a></p>')
 
+PIN_EXTRA = {"preschool-curriculum-compared": ["25c-preschool-curriculum-by-faith.png"]}
+
+def pin_url(slug, img, desc):
+    q = urlencode({"url": page_url(slug), "media": base_url() + "pins/" + img, "description": desc})
+    return "https://www.pinterest.com/pin/create/button/?" + q
+
+def pin_box(g, body):
+    """Pulls inline pin images out of the guide body and shows them together near the end."""
+    found = re.findall(r'<p class="pin-img"><img src="pins/([^"]+)" alt="([^"]*)"[^>]*></p>', body)
+    body = re.sub(r'<p class="pin-img"><img src="pins/[^"]+"[^>]*></p>', "", body)
+    pins = []
+    if g["slug"] in PIN_IMG: pins.append((PIN_IMG[g["slug"]], g["h1"]))
+    pins += [(f, g["h1"]) for f in PIN_EXTRA.get(g["slug"], [])]
+    for f, alt in found:
+        c = f.replace(".png", "").split("-", 1)
+        newer = f"{c[0]}c-{c[1]}.png"
+        pins.append((newer if (ROOT / "static" / "pins" / newer).exists() else f, alt))
+    seen, out = set(), []
+    for f, alt in pins:
+        if f not in seen: seen.add(f); out.append((f, alt))
+    out = out[:3]
+    if not out or not base_url(): return body, ""
+    desc = g["h1"] + ("" if g["h1"].endswith("?") else ".") + " " + g["summary"]
+    cards = "".join(f'<figure class="pin-card"><img src="pins/{e(f)}" alt="{e(alt)}" width="1000" height="1500" loading="lazy">'
+                    f'<a class="pin-btn" href="{e(pin_url(g["slug"], f, desc))}" target="_blank" rel="noopener">{PIN_SVG}Save this pin</a></figure>'
+                    for f, alt in out)
+    return body, (f'<div class="gbox pin-box"><h2>Pin this for later</h2><p>Save one of these to your Pinterest board so you can find this guide again.</p>'
+                  f'<div class="pin-row n{len(out)}">{cards}</div></div>')
+
 def guide_page(g):
-    parts = re.split(r'(?=<h2>)', g["body"])
+    gbody, pinbox = pin_box(g, g["body"])
+    parts = re.split(r'(?=<h2>)', gbody)
     intro, sections = parts[0], parts[1:]
     boxes = "".join(f'<div class="gbox">{sec}</div>' for sec in sections)
     callout = ('' if 'How we researched' in g['body'] else f'<div class="about-callout"><p>This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p></div>')
@@ -304,7 +334,7 @@ def guide_page(g):
             f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>{pin_btn(g["slug"], g["h1"] + ("" if g["h1"].endswith("?") else ".") + " " + g["summary"])}'
             f'<div class="about-lead">{intro}</div></div></div></section>'
             f'<section class="band"><div class="wrap"><div class="about-col guide-body">{boxes}'
-            f'{callout}'
+            f'{pinbox}{callout}'
             f'</div></div></section>'
             f'<section><div class="wrap"><div class="about-head"><h2>More guides</h2><p>Keep going with another guide.</p></div>'
             f'<div class="grid starts three-up">{others}</div></div></section>')
