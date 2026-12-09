@@ -201,3 +201,7 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 @media(max-width:700px){.gtable.stack{overflow:visible}.gtable.stack table{min-width:0;font-size:.95rem;background:transparent}.gtable.stack thead{display:none}.gtable.stack table,.gtable.stack tbody,.gtable.stack tr,.gtable.stack th,.gtable.stack td{display:block;width:auto}.gtable.stack tr{background:#fff;border:1px solid var(--line,#e8dfd2);border-radius:12px;margin:0 0 12px;padding:4px 0}.gtable.stack tbody th{background:#f1e7da;border-radius:12px 12px 0 0;margin:-4px 0 4px;padding:10px 12px;border-bottom:0}.gtable.stack td{border-bottom:0;padding:5px 12px}.gtable.stack td::before{content:attr(data-label) ": ";font-weight:700;color:var(--ink,#3b3631)}}
 .item[id]{scroll-margin-top:90px}
 @media(min-width:701px){.gtable.stack td[data-label="Ages"]{white-space:nowrap}.gtable.stack td[data-label="Price"]{min-width:140px}.gtable.stack td[data-label="Format"]{min-width:120px}.gtable.stack td[data-label="Style"]{min-width:150px}.gtable.stack th,.gtable.stack td{padding:12px 10px}}
+.pin-save{margin:10px 0 18px}
+.pin-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink,#3b3631);border:1px solid var(--line,#e8dfd2);border-radius:999px;padding:8px 16px;font-size:.9rem;font-weight:600;text-decoration:none}
+.pin-btn svg{color:#b5654a}
+.pin-btn:hover{border-color:#b5654a;color:#b5654a}

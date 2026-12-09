@@ -127,7 +127,7 @@ def compare_table(items):
             '<p class="note">Tap a name to see its full details below.</p>')
 
 def category(slug, c):
-    body = (f'<section><div class="wrap"><h1>{e(c["h1"])}</h1><p class="prose">{e(c["intro"]).replace("See the workbooks shelf.", '<a href="workbooks.html">See the workbooks shelf</a>.')}</p>'
+    body = (f'<section><div class="wrap"><h1>{e(c["h1"])}</h1>{pin_btn(slug, c["h1"] + ". Researched picks for ages 2 to 5, all in one place.")}<p class="prose">{e(c["intro"]).replace("See the workbooks shelf.", '<a href="workbooks.html">See the workbooks shelf</a>.')}</p>'
             '<p class="aff-note">Some links on this shelf are affiliate links. We may earn a small commission at no extra cost to you. <a href="disclosure.html">Learn more</a></p>')
     if c.get("age_focus"):
         body += f'<p class="age-focus">{e(c["age_focus"])}</p>'
@@ -272,6 +272,28 @@ def guides_index():
             f'<h1>Guides for learning at home</h1><p>Short, practical guides for parents of 2 to 5 year olds. Each one links to the picks that fit.</p></div>'
             f'<div class="grid starts">{cards}</div></div></section>')
 
+PIN_IMG = {
+    "learning-activities-for-2-year-olds": "01c-learning-activities-2-year-olds.png",
+    "learning-activities-for-3-year-olds": "03c-learning-activities-3-year-olds.png",
+    "learning-activities-for-4-and-5-year-olds": "05c-pre-k-at-home-4-5-year-olds.png",
+    "how-to-start-preschool-at-home": "06c-how-to-start-preschool-at-home.png",
+    "preschool-curriculum-compared": "07c-preschool-curriculum-buy-once.png",
+    "how-to-teach-a-3-year-old-letters": "27c-teach-letters-6-week-plan.png",
+    "educational-toys-for-3-year-olds": "29c-best-3-toys-for-3-year-olds.png",
+    "curriculum": "25c-preschool-curriculum-by-faith.png",
+    "toys": "08c-learning-toys-by-skill.png",
+    "books": "09b-read-aloud-books.png",
+    "workbooks": "10b-preschool-workbooks.png",
+}
+PIN_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.6-1.8-4.4-4.5-4.4-3 0-4.8 2.3-4.8 4.6 0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.3-.4.2-1.4-.6-2.2-2.6-2.2-4.2 0-3.4 2.5-6.6 7.2-6.6 3.8 0 6.7 2.7 6.7 6.3 0 3.7-2.4 6.8-5.6 6.8-1.1 0-2.2-.6-2.5-1.3l-.7 2.6c-.2 1-.9 2.2-1.4 2.9A10 10 0 1 0 12 2z"/></svg>'
+
+def pin_btn(slug, desc):
+    img = PIN_IMG.get(slug)
+    if not img or not base_url(): return ""
+    q = urlencode({"url": page_url(slug), "media": base_url() + "pins/" + img, "description": desc})
+    return (f'<p class="pin-save"><a class="pin-btn" href="https://www.pinterest.com/pin/create/button/?{e(q)}" '
+            f'target="_blank" rel="noopener">{PIN_SVG}Save to Pinterest</a></p>')
+
 def guide_page(g):
     parts = re.split(r'(?=<h2>)', g["body"])
     intro, sections = parts[0], parts[1:]
@@ -279,7 +301,7 @@ def guide_page(g):
     callout = ('' if 'How we researched' in g['body'] else f'<div class="about-callout"><p>This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p></div>')
     others = "".join(guide_card(o) for o in sorted_guides() if o is not g)
     return (f'<section class="about-intro"><div class="wrap"><div class="about-col guide-intro">'
-            f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>'
+            f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>{pin_btn(g["slug"], g["h1"] + ". " + g["summary"])}'
             f'<div class="about-lead">{intro}</div></div></div></section>'
             f'<section class="band"><div class="wrap"><div class="about-col guide-body">{boxes}'
             f'{callout}'
