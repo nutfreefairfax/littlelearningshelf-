@@ -83,7 +83,8 @@ AGES = '<div class="ages"><button class="on" data-age="all">All ages</button><bu
 
 def say(i, keep_row=False):
     if i.get("parents_say"):
-        return f'<p class="say"><b>What parents say:</b> {e(i["parents_say"])}</p>'
+        lab = "What readers say" if i.get("age_tag") else "What reviewers say"
+        return f'<p class="say"><b>{lab}:</b> {e(i["parents_say"])}</p>'
     return '<span class="say-none"></span>' if keep_row else ""
 
 def item(i):
@@ -100,7 +101,7 @@ def item(i):
         return (f'<div class="item" id="{slugify(i["name"])}" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
                 f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
     if i.get("age_tag"):
-        tags = f'<div class="tags"><span class="tag">{e(i["age_tag"])}</span><span class="tag topic">{e(i["tag"])}</span></div>'
+        tags = f'<div class="tags"><span class="tag">Suggested: {e(i["age_tag"].replace("Ages ", "ages "))}</span><span class="tag topic">{e(i["tag"])}</span></div>'
         note = f'<p class="age-note">{e(i["age_note"])}</p>' if i.get("age_note") else ""
     else:
         tags, note = f'<span class="tag">{e(i["tag"])}</span>', ""
@@ -373,7 +374,7 @@ def llms_txt(pages):
     b = base_url()
     out = [f"# {SETTINGS['site_name']}", "",
            "> A directory of researched learning resources for children ages 2 to 5 learning at home in the US: complete preschool curriculum bought once, "
-           "learning toys, read aloud books and workbooks. Every pick is tagged by age with a short summary, things to know before buying, and what parents say "
+           "learning toys, read aloud books and workbooks. Every pick is tagged by age with a short summary, things to know before buying, and what reviewers say "
            "in public reviews. Picks are researched from brand information and public reviews, not personally tested. Some links are affiliate links.", ""]
     out += ["## Shelves", ""]
     for slug, c in DATA.items():
