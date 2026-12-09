@@ -276,12 +276,13 @@ def guide_page(g):
     parts = re.split(r'(?=<h2>)', g["body"])
     intro, sections = parts[0], parts[1:]
     boxes = "".join(f'<div class="gbox">{sec}</div>' for sec in sections)
+    callout = ('' if 'How we researched' in g['body'] else f'<div class="about-callout"><p>This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p></div>')
     others = "".join(guide_card(o) for o in sorted_guides() if o is not g)
     return (f'<section class="about-intro"><div class="wrap"><div class="about-col guide-intro">'
             f'<p class="crumb"><a href="guides.html">Guides</a></p><p class="eyebrow">Guide</p><h1>{e(g["h1"])}</h1>'
             f'<div class="about-lead">{intro}</div></div></div></section>'
             f'<section class="band"><div class="wrap"><div class="about-col guide-body">{boxes}'
-            f'<div class="about-callout"><p>This guide is based on research into common early learning advice and brand information, not personal testing. Every child is different, so follow your child\'s lead.</p></div>'
+            f'{callout}'
             f'</div></div></section>'
             f'<section><div class="wrap"><div class="about-head"><h2>More guides</h2><p>Keep going with another guide.</p></div>'
             f'<div class="grid starts three-up">{others}</div></div></section>')
