@@ -199,3 +199,4 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .gtable.stack table{font-size:.9rem}
 .gtable.stack tbody th{white-space:normal;min-width:140px}
 @media(max-width:700px){.gtable.stack{overflow:visible}.gtable.stack table{min-width:0;font-size:.95rem;background:transparent}.gtable.stack thead{display:none}.gtable.stack table,.gtable.stack tbody,.gtable.stack tr,.gtable.stack th,.gtable.stack td{display:block;width:auto}.gtable.stack tr{background:#fff;border:1px solid var(--line,#e8dfd2);border-radius:12px;margin:0 0 12px;padding:4px 0}.gtable.stack tbody th{background:#f1e7da;border-radius:12px 12px 0 0;margin:-4px 0 4px;padding:10px 12px;border-bottom:0}.gtable.stack td{border-bottom:0;padding:5px 12px}.gtable.stack td::before{content:attr(data-label) ": ";font-weight:700;color:var(--ink,#3b3631)}}
+.item[id]{scroll-margin-top:90px}

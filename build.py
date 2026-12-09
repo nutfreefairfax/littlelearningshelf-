@@ -97,7 +97,7 @@ def item(i):
     if f:
         rows = "".join(f'<li><b>{lab}:</b> {e(f[k])}</li>' for k, lab in (SUMMARY if "style_short" in f else TOY_SUMMARY) if f.get(k))
         budget = '<span class="tag budget">Budget friendly</span>' if i.get("budget") else ""
-        return (f'<div class="item" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
+        return (f'<div class="item" id="{slugify(i["name"])}" data-ages="{i["ages"]}"><div class="tags"><span class="tag">{e(i["tag"])}</span>{budget}</div><h3>{e(i["name"])}</h3>'
                 f'<p class="why">{e(i["why"])}</p><ul class="sum">{rows}</ul><p class="know"><b>Good to know:</b> {e(i["know"])}</p>{say(i, True)}{btn}</div>')
     if i.get("age_tag"):
         tags = f'<div class="tags"><span class="tag">{e(i["age_tag"])}</span><span class="tag topic">{e(i["tag"])}</span></div>'
