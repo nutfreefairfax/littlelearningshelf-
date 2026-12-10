@@ -293,8 +293,16 @@ def pin_btn(slug, desc):
     img = PIN_IMG.get(slug)
     if not img or not base_url(): return ""
     q = urlencode({"url": page_url(slug), "media": base_url() + "pins/" + img, "description": desc})
-    return (f'<p class="pin-save"><a class="pin-btn" data-img="pins/{e(img)}" data-desc="{e(desc)}" href="https://www.pinterest.com/pin/create/button/?{e(q)}" '
+    return (f'<p class="pin-save"><a class="pin-btn"{live_attr(img)} href="https://www.pinterest.com/pin/create/button/?{e(q)}" '
             f'target="_blank" rel="noopener">{PIN_SVG}Save to Pinterest</a></p>')
+
+# Live pin pages on Pinterest, by image file. Phones open these instead (the app drops images from create links).
+# Fill in as scheduled pins go live: "07c-preschool-curriculum-buy-once.png": "https://www.pinterest.com/pin/123/"
+PIN_LIVE = {}
+
+def live_attr(img):
+    u = PIN_LIVE.get(img)
+    return f' data-pin-page="{e(u)}"' if u else ""
 
 PIN_EXTRA = {"preschool-curriculum-compared": ["25c-preschool-curriculum-by-faith.png"]}
 
@@ -320,7 +328,7 @@ def pin_box(g, body):
     if not out or not base_url(): return body, ""
     desc = g["h1"] + ("" if g["h1"].endswith("?") else ".") + " " + g["summary"]
     cards = "".join(f'<figure class="pin-card"><img src="pins/{e(f)}" alt="{e(alt)}" width="1000" height="1500" loading="lazy">'
-                    f'<a class="pin-btn" data-img="pins/{e(f)}" data-desc="{e(desc)}" href="{e(pin_url(g["slug"], f, desc))}" target="_blank" rel="noopener">{PIN_SVG}Save this pin</a></figure>'
+                    f'<a class="pin-btn"{live_attr(f)} href="{e(pin_url(g["slug"], f, desc))}" target="_blank" rel="noopener">{PIN_SVG}Save this pin</a></figure>'
                     for f, alt in out)
     return body, (f'<div class="gbox pin-box"><h2>Pin this for later</h2><p>Save one of these to your Pinterest board so you can find this guide again.</p>'
                   f'<div class="pin-row n{len(out)}">{cards}</div></div>')
