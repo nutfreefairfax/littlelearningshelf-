@@ -360,17 +360,21 @@ def contact_page():
     to = e(SETTINGS["contact_form_to"])
     mail = e(SETTINGS["contact_email"])
     email_line = f'<p>Prefer email? Write to us at <a href="mailto:{mail}">{mail}</a>.</p>\n' if mail else ""
-    return f"""<section><div class="wrap"><div class="prose">
+    return f"""<section><div class="wrap">
+<div class="contact-intro">
 <h1>Contact Little Learning Shelf</h1>
-<h2>Have a question or a product we should look at?</h2>
-<p>We'd love to hear from parents, teachers and makers. We choose every product ourselves using <a href="about.html#how-picks-are-chosen">our picking rules</a>. Some links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
+<p>Have a question or a product we should look at? We'd love to hear from parents, teachers and makers. We choose every product ourselves using <a href="about.html#how-picks-are-chosen">our picking rules</a>. Some links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
+</div>
+<div class="contact-grid">
 <form class="contact-form" action="https://formsubmit.co/{to}" method="POST">
 <input type="hidden" name="_subject" value="New message from Little Learning Shelf">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_next" value="https://littlelearningshelf.com/thanks.html">
 <div class="hp" aria-hidden="true"><label for="cf-honey">Leave this field empty</label><input type="text" id="cf-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
+<div class="field-row">
 <div class="field"><label for="cf-name">Your name</label><input type="text" id="cf-name" name="name" autocomplete="name" required maxlength="100"></div>
-<div class="field"><label for="cf-email">Your email</label><input type="email" id="cf-email" name="email" autocomplete="email" required maxlength="200"><p class="hint" id="cf-email-hint">So we can reply to you.</p></div>
+<div class="field"><label for="cf-email">Your email</label><input type="email" id="cf-email" name="email" autocomplete="email" required maxlength="200" aria-describedby="cf-email-hint"><p class="hint" id="cf-email-hint">So we can reply to you.</p></div>
+</div>
 <div class="field"><label for="cf-topic">Topic</label><select id="cf-topic" name="topic" required>
 <option value="" selected disabled>Choose a topic</option>
 <option>General question</option>
@@ -378,10 +382,11 @@ def contact_page():
 <option>Brand or partnership</option>
 <option>Other</option>
 </select></div>
-<div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="6" required maxlength="5000"></textarea></div>
+<div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="5" required maxlength="5000"></textarea></div>
 <p class="fine">Messages are delivered through FormSubmit. Please do not include personal details you would not want to share by email. See our <a href="privacy.html">privacy policy</a>.</p>
 <button class="btn" type="submit">Send</button>
 </form>
+<aside class="contact-side">
 <h2>What you can send us</h2>
 <ul>
 <li><b>Suggestions:</b> a curriculum, toy, book or workbook you think fits ages 2 to 5.</li>
@@ -389,8 +394,10 @@ def contact_page():
 <li><b>Questions:</b> about a pick, a guide, or where to start.</li>
 </ul>
 <p>We read every message and will reply as soon as we can.</p>
-{email_line}<p class="fine">You can also find us on <a href="{pin}" target="_blank" rel="noopener">Pinterest</a>.</p>
-</div></div></section>"""
+{email_line}<p>You can also find us on <a href="{pin}" target="_blank" rel="noopener">Pinterest</a>.</p>
+</aside>
+</div>
+</div></section>"""
 
 def thanks_page():
     return """<section><div class="wrap"><div class="prose">

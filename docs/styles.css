@@ -238,13 +238,23 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 /* no white gap between a closing related band and the footer */
 main > section.related:last-child{margin-bottom:-40px}
 /* Contact form */
-.contact-form{max-width:640px;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;margin:8px 0 32px}
+.contact-form{max-width:none;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;margin:8px 0 32px}
 .contact-form .field{margin:0 0 18px}
 .contact-form label{display:block;font-weight:700;margin-bottom:6px}
 .contact-form input[type=text],.contact-form input[type=email],.contact-form select,.contact-form textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px}
-.contact-form textarea{resize:vertical;min-height:140px}
+.contact-form textarea{resize:vertical;min-height:120px}
 .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:3px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
 .contact-form .hint,.contact-form .fine{font-size:.85rem;color:var(--muted);margin:6px 0 0}
 .contact-form .fine{margin:0 0 16px}
 .contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media(max-width:600px){.contact-form{padding:20px 16px}}
+.contact-intro{max-width:760px}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:8px}
+.contact-grid .contact-form{margin:0 0 32px}
+.contact-form .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px}
+.contact-side h2{margin-top:0;font-size:1.25rem}
+.contact-side ul{padding-left:1.1em;margin:0 0 14px}
+.contact-side li{margin-bottom:.5em}
+.contact-side p{margin:0 0 10px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:20px}.contact-form .field-row{grid-template-columns:1fr;gap:0}}
