@@ -1650,91 +1650,103 @@
  },
  "workbooks": {
   "title": "Preschool workbooks for learning at home | Little Learning Shelf",
-  "description": "Simple preschool workbooks and learn to read books for ages 2 to 5, sorted by age, with honest notes.",
+  "description": "Preschool workbooks and one learn to read book for ages 2 to 5, sorted by skill, with honest notes on what each one really covers.",
   "h1": "Workbooks for little learners",
-  "intro": "Not ready for a full curriculum? A good workbook gives you a simple page or two a day. These are popular, low cost and easy to start. We also include one reading instruction book that parents often use alongside them, and it is labeled.",
+  "intro": "Not ready for a full curriculum? A workbook can be an easy way to practice one skill at home, like tracing, letter sounds or counting. Some kids love a few pages at a time. Others do better with one page here and there, or none at all for a while. Both are totally fine. Each card shows the skill it works on and the exact edition we link to, so you can pick what fits your child right now.",
   "pair": "",
   "items": [
+   {
+    "name": "Kumon My First Book of Tracing",
+    "tag": "Workbook · Ages 2 to 4",
+    "ages": "2 3 45",
+    "why": "Kids trace paths through colorful scenes, like a trip to the zoo, to build pencil control before letters and numbers.",
+    "know": "A good first workbook for a child who already likes to scribble and draw. If they don't, play dough and crayons build the same hand muscles.",
+    "url": "https://www.amazon.com/dp/1953845002",
+    "aff": false,
+    "skill": "Pencil control",
+    "details": "This link is the revised edition. Publisher age: 2 to 4."
+   },
+   {
+    "name": "School Zone Big Preschool Workbook",
+    "tag": "Workbook · Ages 3 to 5",
+    "ages": "3 45",
+    "why": "320 colorful pages of ABCs, early phonics, counting, colors, shapes, matching and following directions. Pages get harder as you go.",
+    "know": "Kids can do some pages with little help, but you will need to read the directions out loud. Skip around to the parts your child enjoys.",
+    "url": "https://www.amazon.com/dp/1681473992",
+    "aff": false,
+    "parents_say": "Parents like the bright pictures and the wide mix of activities, and say it helps with following directions. A few say some activities repeat.",
+    "parents_say_sources": [
+     "babybargains.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "skill": "Mixed preschool skills",
+    "details": "This link is the spiral bound version, 320 pages. Publisher age: 3 to 5."
+   },
+   {
+    "name": "Scholastic Pre-K Jumbo Workbook",
+    "tag": "Workbook · Ages 3 to 5",
+    "ages": "3 45",
+    "why": "240 full color pages of tracing, mazes, letters, letter sounds, rhymes, numbers, shapes, sorting and a little first science. Comes with sticker pages and a certificate at the end.",
+    "know": "Parent tips are printed throughout, which helps if you are not sure how to explain a page.",
+    "url": "https://www.amazon.com/dp/1338292153",
+    "aff": false,
+    "skill": "Mixed preschool skills",
+    "details": "This link is the Scholastic Early Learners edition, 240 pages. Publisher age: 3 to 5."
+   },
+   {
+    "name": "Brain Quest Workbook: Pre-K",
+    "tag": "Workbook · Ages 4 to 5",
+    "ages": "45",
+    "why": "Hundreds of short activities for letters, numbers, shapes and early reading, plus a sticker map so kids can see how far they have come.",
+    "know": "Kids who already know their letters and numbers may find it easy. It is a paperback, not spiral bound.",
+    "url": "https://www.amazon.com/dp/1523517336",
+    "aff": false,
+    "parents_say": "Parents say it is colorful and easy to follow, and kids love the stickers. Some say kids who already know the basics move through it fast.",
+    "parents_say_sources": [
+     "goodreads.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "skill": "Mixed preschool skills",
+    "details": "This link is the revised edition, 320 pages. Publisher age: 4 to 5."
+   },
+   {
+    "name": "Explode the Code: Get Ready for the Code",
+    "tag": "Workbook · Ages 4 to 5",
+    "ages": "45",
+    "why": "Book A starts with six letters (b, f, k, m, r, t). Kids match pictures to sounds, trace and copy letters, and follow simple directions.",
+    "know": "It is the first of three small books (A, B, C) that come before the main Explode the Code series. Little ones need you nearby to read directions. A separate teacher's guide is sold for Books A to C.",
+    "url": "https://www.amazon.com/dp/0838878199",
+    "aff": false,
+    "parents_say": "Parents say it is low cost, quick to start and builds letter sounds well. It suits kids who like sitting for seat work, and pages can tear when erasing.",
+    "parents_say_sources": [
+     "kosheronabudget.com",
+     "thehomeschoolmom.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "skill": "Letter sounds",
+    "details": "This link is Book A, second edition, 78 pages. Publisher level: pre K to grade 1."
+   },
    {
     "name": "Teach Your Child to Read in 100 Easy Lessons",
     "tag": "Reading book · Ages 4 to 5",
     "ages": "45",
-    "why": "Not a workbook. A reading instruction book that teaches step by step in one book, about 20 minutes a day, with the script written out for the parent.",
-    "know": "Best when your child already knows some letter sounds and wants to read.",
+    "why": "Not a workbook. It is a full learn to read program in one book. You sit with your child and read from a script, and the book says to plan about 20 minutes a day.",
+    "know": "This one needs YOU for every lesson. It works best when your child is curious about reading and can sit with you for a short lesson. If it starts to feel like a fight, take a break.",
     "url": "https://www.amazon.com/dp/0671631985",
     "aff": false,
     "parents_say": "Parents say the scripted lessons are easy to follow and many kids read well by the end. The common complaint is that lessons can feel long and repetitive, and some kids get frustrated.",
     "parents_say_sources": [
      "goodreads.com"
     ],
-    "parents_say_checked": "December 2026"
-   },
-   {
-    "name": "Brain Quest Workbook: Pre-K",
-    "tag": "Workbook · Ages 4 to 5",
-    "ages": "45",
-    "why": "A full year of short pages for letters, numbers, shapes and early reading, with stickers and a progress chart.",
-    "know": "Do a page or two a day. It goes fast if you rush it.",
-    "url": "https://www.amazon.com/dp/1523517336",
-    "aff": false,
-    "parents_say": "Parents say it is colorful and easy to follow, and kids enjoy the stickers. Some say kids who already know their basics breeze through it, and it is not spiral bound.",
-    "parents_say_sources": [
-     "goodreads.com"
-    ],
-    "parents_say_checked": "December 2026"
-   },
-   {
-    "name": "Scholastic Pre-K Jumbo Workbook",
-    "tag": "Workbook · Ages 3 to 5",
-    "ages": "3 45",
-    "why": "Over 300 pages covering letters, numbers, colors, shapes and fine motor practice. Lots of practice for a low price.",
-    "know": "Black and white pages, so kids can color them in.",
-    "url": "https://www.amazon.com/dp/1338292153",
-    "aff": false
-   },
-   {
-    "name": "School Zone Big Preschool Workbook",
-    "tag": "Workbook · Ages 3 to 5",
-    "ages": "3 45",
-    "why": "Colorful pages for ABCs, counting, matching and tracing. Easy for kids to do with little help.",
-    "know": "Pick a few pages a day instead of going in order.",
-    "url": "https://www.amazon.com/dp/1681473992",
-    "aff": false,
-    "parents_say": "Parents like the colorful pictures and the many activities, and say it builds following directions. Some say pages are not perforated and a few activities repeat.",
-    "parents_say_sources": [
-     "babybargains.com"
-    ],
-    "parents_say_checked": "December 2026"
-   },
-   {
-    "name": "Kumon My First Book of Tracing",
-    "tag": "Workbook · Ages 2 to 3",
-    "ages": "2 3",
-    "why": "Gentle tracing paths that build pencil control step by step, before letters and numbers.",
-    "know": "Kumon has a whole series. Cutting and pasting books are a nice next step.",
-    "url": "https://www.amazon.com/dp/1953845002",
-    "aff": false
-   },
-   {
-    "name": "Explode the Code: Get Ready for the Code",
-    "tag": "Workbook · Ages 4 to 5",
-    "ages": "45",
-    "why": "Phonics workbooks that teach letter sounds with pictures and simple writing. Book A is the starting point.",
-    "know": "Books A, B and C go in order. Very little parent prep.",
-    "url": "https://www.amazon.com/dp/0838878199",
-    "aff": false,
-    "parents_say": "Parents say it is cheap, needs no prep, and builds letter sounds well. It suits kids who like sitting for seat work, and pages can tear when erasing.",
-    "parents_say_sources": [
-     "kosheronabudget.com",
-     "thehomeschoolmom.com"
-    ],
-    "parents_say_checked": "December 2026"
+    "parents_say_checked": "December 2026",
+    "skill": "Learning to read",
+    "details": "This link is the revised second edition, which adds a practice guide. Publisher age not listed."
    }
   ],
-  "choose_title": "How we pick workbooks",
-  "choose": "We look for workbooks with strong reviews from many parents and a fair price. We read the critical reviews too, so each card shares what parents say, good and bad, in our own words. Not every workbook has been personally tested. <a href=\"about.html\">See how we pick</a>.",
-  "quick_title": "Which learning resource should you start with?",
-  "quick": "<ol><li><b>Age 2 or 3 and new to holding a pencil?</b> Start with Kumon My First Book of Tracing.</li><li><b>Knows some letter sounds and wants to read?</b> Try Teach Your Child to Read in 100 Easy Lessons. It is a reading instruction book, not a workbook.</li><li><b>Want simple phonics practice?</b> Explode the Code, starting with Book A.</li><li><b>Want lots of pages for a low price?</b> The Scholastic Pre-K Jumbo Workbook.</li><li><b>None of those?</b> Brain Quest Workbook: Pre-K, a full year of short pages.</li></ol><p>A page or two a day is plenty at this age.</p>"
+  "choose_title": "How we choose workbooks",
+  "choose": "We look at what each workbook actually teaches, the age the publisher lists, how pages build from easy to harder, and how much help you will need to give. Then we read reviews from lots of parents, the happy ones and the critical ones, and sum them up in our own words.</p><p>We check that every link goes to the exact edition we describe. We don't list prices here because they change all the time. Not every workbook has been personally tested. Our notes come from publisher details and public parent reviews. <a href=\"about.html\">See how we pick</a>.",
+  "quick_title": "Where to start",
+  "quick": "<ol><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing builds pencil control with simple paths.</li><li><b>Want a little of everything?</b> School Zone or Scholastic Pre-K Jumbo for ages 3 to 5. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Starting to notice letter sounds?</b> Explode the Code, Book A.</li><li><b>Asking to read and ready to sit with you each day?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play teaches the same skills. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>"
  },
  "printables": {
   "title": "Toddler and preschool printables for learning at home | Little Learning Shelf",

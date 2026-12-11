@@ -104,6 +104,9 @@ def item(i):
     if i.get("age_tag"):
         tags = f'<div class="tags"><span class="tag">Suggested: {e(i["age_tag"].replace("Ages ", "ages "))}</span><span class="tag topic">{e(i["tag"])}</span></div>'
         note = f'<p class="age-note">{e(i["age_note"])}</p>' if i.get("age_note") else ""
+    elif i.get("skill"):
+        tags = f'<div class="tags"><span class="tag">{e(i["tag"])}</span><span class="tag topic">Skill: {e(i["skill"])}</span></div>'
+        note = f'<p class="age-note">{e(i["details"])}</p>' if i.get("details") else ""
     else:
         tags, note = f'<span class="tag">{e(i["tag"])}</span>', ""
     return (f'<div class="item" data-ages="{i["ages"]}">{tags}<h3>{e(i["name"])}</h3>{note}'
