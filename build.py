@@ -299,7 +299,7 @@ ABOUT = """<section class="about-intro"><div class="wrap"><div class="about-col"
 <p>Here's to happy little learners,<br>Jen</p>
 {SHOP}</div></div></section>
 <section class="band"><div class="wrap">
-<div class="about-head"><h2>How picks are chosen</h2><p>Not everything that says "educational" makes it onto this shelf. Here are my rules.</p></div>
+<div class="about-head"><h2 id="how-picks-are-chosen">How picks are chosen</h2><p>Not everything that says "educational" makes it onto this shelf. Here are my rules.</p></div>
 <div class="rules">
 <div><div class="icon">&#127793;</div><h3>Age appropriate</h3><p>Recommendations should have a meaningful age range, not vague labels like "ages 2 to 12."</p></div>
 <div><div class="icon">&#128722;</div><h3>Available</h3><p>Products should be reasonably easy to find in the US and currently available.</p></div>
@@ -361,7 +361,7 @@ def contact_page():
     return f"""<section><div class="wrap"><div class="prose">
 <h1>Contact Little Learning Shelf</h1>
 <h2>Have a question or a product we should look at?</h2>
-<p>We'd love to hear from parents, teachers and makers. We choose every product ourselves using our picking rules. Some links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
+<p>We'd love to hear from parents, teachers and makers. We choose every product ourselves using <a href="about.html#how-picks-are-chosen">our picking rules</a>. Some links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
 <form class="contact-form" action="https://formsubmit.co/{to}" method="POST">
 <input type="hidden" name="_subject" value="New message from Little Learning Shelf">
 <input type="hidden" name="_template" value="table">
