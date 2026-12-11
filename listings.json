@@ -1,7 +1,7 @@
 {
  "curriculum": {
-  "title": "Preschool homeschool curriculum for ages 2 to 5 | Little Learning Shelf",
-  "description": "Complete preschool homeschool curriculum for ages 2 to 5 that you buy once, sorted by age, with honest notes.",
+  "title": "Preschool homeschool curriculum for ages 2 to 5",
+  "description": "Complete preschool homeschool curriculum for ages 2 to 5 that you buy once, with style, faith, length and price at a glance, sorted by age, with honest notes.",
   "h1": "Full preschool curriculum for learning at home",
   "intro": "Only complete preschool programs here. You buy each one once, with no subscription. A few, like Abeka, sell the child's books separately, and those cards say so. Program lengths vary, so each card shows the length, teaching style, faith approach and price at a glance. Facts come from each publisher's own page (checked December 2026). Prices change, so check before you buy. Looking for single workbooks instead? See the workbooks shelf.",
   "pair": "Add a letter of the week pack from curiouslittlered to any of these programs.",
@@ -280,8 +280,8 @@
   "quick": "<ul><li><b>Printable plans, $22 to $49:</b> Blossom and Root, Playing Preschool and The Peaceful Preschool. Mostly PDFs you print at home.</li><li><b>Printed lesson books, about $49 to $428:</b> The Good and the Beautiful, Horizons and Abeka. Books ship to you.</li><li><b>Boxed kits:</b> Timberdoodle. A full year of games, books and supplies in one box. Pricing varies by kit and package. The <a href=\"#timberdoodle-preschool-curriculum-kit\">Preschool Kit</a> and <a href=\"#timberdoodle-pre-k-curriculum-kit\">Pre K Kit</a> are separate programs, so compare their contents and prices individually.</li></ul><p>By faith: The Good and the Beautiful, Horizons and Abeka are Christian. Blossom and Root and Playing Preschool are secular. Timberdoodle comes in a Classic or Nonreligious edition. Want a quick chart? See <a href=\"preschool-curriculum-compared.html\">curriculum compared</a>.</p>"
  },
  "toys": {
-  "title": "Learning toys for toddlers and preschoolers at home | Little Learning Shelf",
-  "description": "Open ended learning toys for ages 2 to 5 that build fine motor, early math and pretend play skills, sorted by age.",
+  "title": "Learning toys for toddlers and preschoolers",
+  "description": "Open ended learning toys for ages 2 to 5 that build fine motor, early math and pretend play skills, sorted by age and skill, with honest notes on each pick.",
   "h1": "Learning Toys",
   "intro": "Simple, open ended toys and learning materials for ages 2 to 5, grouped by the skills they build. Each card shows the skills, what's in the box, what it's made of and the list price. Prices come from the brand or store page (checked December 2026) and change often, so check before you buy.",
   "pair": "Use counting bears with a sorting mat from curiouslittlered.",
@@ -1117,8 +1117,8 @@
   "age_focus": "Our focus is ages 2 to 5. Some brands list a wider age range. When they do, we say so in the card's note. Always check the maker's age and safety advice before you buy."
  },
  "books": {
-  "title": "Best read aloud books for preschool at home | Little Learning Shelf",
-  "description": "Classic read aloud picture books for toddlers and preschoolers that teach letters, numbers, colors and feelings.",
+  "title": "Best read aloud books for preschool at home",
+  "description": "Classic read aloud picture books for toddlers and preschoolers that teach letters, numbers, colors and feelings, sorted by age, with honest notes on each pick.",
   "h1": "Read alouds for little learners",
   "intro": "Reading together is one of the simplest ways to bring learning into everyday life. These picture books introduce early literacy, numbers, colors, feelings, and more through stories little ones love.",
   "pair": "Match each book with a letter or color activity page from curiouslittlered.",
@@ -1803,8 +1803,8 @@
   "quick": "<p><b>Ages:</b> The ages shown on each listing are our suggested reading ages, not a guarantee that every child will enjoy the book at that stage. When publishers provide an age recommendation, we include it separately under the title. Some books may be enjoyed outside the age range shown, depending on a child's interests and development. Suggested ages are starting points, not strict rules. A child's interests, attention span, and familiarity with a book can make a difference.</p><p><b>Editions:</b> Board books, hardcovers and paperbacks can have different publisher ages, so each card says which edition the link goes to when we know it.</p><p><b>Reviews:</b> Reader feedback is summarized from publicly available reviews, mostly on Goodreads. These reflect individual experiences and preferences, not formal testing or a survey of parents, and aren't representative of every family's experience.</p>"
  },
  "workbooks": {
-  "title": "Preschool workbooks for learning at home | Little Learning Shelf",
-  "description": "Preschool workbooks and one learn to read book for ages 2 to 5, sorted by skill, with honest notes on what each one really covers.",
+  "title": "Preschool workbooks for learning at home",
+  "description": "Preschool workbooks and one learn to read book for ages 2 to 5, sorted by skill, with honest notes on what each one really covers, and where to begin.",
   "h1": "Workbooks for little learners",
   "intro": "Not ready for a full curriculum? A workbook can be an easy way to practice one skill at home, like tracing, letter sounds or counting. Some kids love a few pages at a time. Others do better with one page here and there, or none at all for a while. Both are totally fine. Each card shows the skill it works on and the exact edition we link to, so you can pick what fits your child right now.",
   "pair": "",
@@ -2016,8 +2016,8 @@
   "practice": "<ul><li><b>Pre writing:</b> tracing lines, shapes and simple paths.</li><li><b>Early reading:</b> spotting letters, letter sounds and first phonics.</li><li><b>Early math:</b> counting, numbers, sorting and matching.</li><li><b>Little hands:</b> coloring, drawing and tracing.</li><li><b>Following directions:</b> listening and finishing a simple task.</li></ul><p>Workbooks are just ONE way to practice. Books, play, chatting and everyday moments teach all of this too.</p>"
  },
  "printables": {
-  "title": "Toddler and preschool printables for learning at home | Little Learning Shelf",
-  "description": "Printable activity pages for toddlers and preschoolers: letters, tracing, colors, counting and seasonal fun.",
+  "title": "Toddler and preschool printables for home",
+  "description": "Printable activity pages for toddlers and preschoolers: letters, tracing, colors, counting and seasonal fun, picked for busy mornings at home and sorted by age.",
   "h1": "Printables for busy mornings",
   "intro": "Print, laminate, and you have a lesson ready in two minutes. Here are the best places to find printables for little learners, from free sites to paid theme packs.",
   "pair": "",

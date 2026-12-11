@@ -209,3 +209,31 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .pin-card{margin:0;text-align:center}
 .pin-card img{width:100%;height:auto;border-radius:14px;box-shadow:0 4px 18px rgba(59,54,49,.12);display:block;margin-bottom:12px}
 @media(max-width:600px){.pin-row{grid-template-columns:minmax(0,320px)}}
+
+/* Breadcrumbs */
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:.88rem;color:var(--muted);padding:16px 0 0}
+.breadcrumb a{text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb .sep{opacity:.6}
+.breadcrumb [aria-current="page"]{color:var(--ink)}
+/* Footer nav */
+.foot-nav{margin:8px 0 12px}
+.breadcrumb a,.foot-nav a{margin-left:0;font-weight:400;font-size:inherit;color:var(--muted)}
+.breadcrumb a:hover,.foot-nav a:hover{color:var(--red-dark)}
+/* Related blocks on shelves and guides */
+.related .more-shelves{margin-top:40px}
+.related .about-head{margin-bottom:20px}
+/* "About Little Learning Shelf" byline box on guides */
+.byline{border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:20px 24px;margin-top:24px}
+.byline p{margin:0;color:var(--muted);font-size:.95rem}
+.byline .byline-title{font-family:'Fraunces',serif;font-weight:700;color:var(--ink);font-size:1.05rem;margin-bottom:6px}
+/* Email signup (only appears once an embed code is added in build.py) */
+.signup-box{max-width:640px;margin:0 auto;text-align:center}
+.signup-box h2{margin-bottom:10px}
+.signup-form{margin:18px 0 10px}
+.signup-box .fine{font-size:.85rem;color:var(--muted)}
+/* Optional product image: only styled when an <img class="item-img"> is added inside a card. No image = no extra space. */
+.item > img.item-img{display:block;width:100%;height:auto;max-height:220px;object-fit:contain;border-radius:12px;margin:0 0 14px;background:var(--cream)}
+.grid.aligned .item:has(> img.item-img){grid-row:span 11}
+/* no white gap between a closing related band and the footer */
+main > section.related:last-child{margin-bottom:-40px}
