@@ -15,7 +15,7 @@ SETTINGS = {
     "contact_email": "littlelearningshelf@gmail.com",     # shelf email; Contact page appears when this is set
     "year": "2026",
     "pinterest_url": "https://www.pinterest.com/thelittlelearningshelf/",   # shown on the Contact page
-    "ga4_id": "",            # Google Analytics 4 Measurement ID, e.g. G-ABC123XYZ. Leave empty to keep analytics off (a commented-out snippet stays in the page head).
+    "ga4_id": "G-S6G7R8FENN",            # Google Analytics 4 Measurement ID, e.g. G-ABC123XYZ. Leave empty to keep analytics off (a commented-out snippet stays in the page head).
     "google_verify": "",     # Google Search Console verification code (the content="..." part only). Empty = commented placeholder.
     "bing_verify": "",       # Bing Webmaster Tools verification code (msvalidate.01). Empty = commented placeholder.
     "signup_embed": "",      # Paste your email provider's (Kit, MailerLite...) form embed code here to turn the signup section on. Empty = section stays hidden.
