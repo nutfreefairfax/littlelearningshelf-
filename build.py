@@ -145,6 +145,8 @@ def category(slug, c):
         aligned += " two"
     if c.get("choose"):
         body += f'<div class="choose"><h2>{e(c.get("choose_title", "How we pick"))}</h2><p>{c["choose"]}</p></div>'
+    if c.get("practice"):
+        body += f'<div class="choose quick"><h2>{e(c.get("practice_title", "Good to know"))}</h2>{c["practice"]}</div>'
     if c.get("quick"):
         body += f'<div class="choose quick"><h2>{e(c.get("quick_title", "Quick guide"))}</h2>{c["quick"]}</div>'
     if c.get("sections"):

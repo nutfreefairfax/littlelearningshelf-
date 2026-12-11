@@ -1660,7 +1660,7 @@
     "tag": "Workbook · Ages 2 to 4",
     "ages": "2 3 45",
     "why": "Kids trace paths through colorful scenes, like a trip to the zoo, to build pencil control before letters and numbers.",
-    "know": "A good first workbook for a child who already likes to scribble and draw. If they don't, play dough and crayons build the same hand muscles.",
+    "know": "A good first workbook for a child who already likes to scribble and draw. Not interested yet? Play dough, coloring and everyday hands on play are other great ways to practice using little hands.",
     "url": "https://www.amazon.com/dp/1953845002",
     "aff": false,
     "skill": "Pencil control",
@@ -1739,9 +1739,11 @@
    }
   ],
   "choose_title": "How we choose workbooks",
-  "choose": "We look at what each workbook actually teaches, the age the publisher lists, how pages build from easy to harder, and how much help you will need to give. Then we read reviews from lots of parents, the happy ones and the critical ones, and sum them up in our own words.</p><p>We check that every link goes to the exact edition we describe. We don't list prices here because they change all the time. Not every workbook has been personally tested. Our notes come from publisher details and public parent reviews. <a href=\"about.html\">See how we pick</a>.",
+  "choose": "We look at what each workbook actually teaches, the age the publisher lists, how pages build from easy to harder, and how much help you will need to give. We also read publicly available parent reviews, the happy ones and the critical ones, and sum up what comes up again and again in our own words.</p><p>We check that every link goes to the exact edition we describe. We don't list prices here because they change all the time. Where a card says \"Our suggested age,\" that is our starting point, not the publisher's age. Not every workbook has been personally tested. Our notes come from publisher details and public parent reviews. <a href=\"about.html\">See how we pick</a>.",
   "quick_title": "Where to start",
-  "quick": "<ol><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing builds pencil control with simple paths.</li><li><b>Want a little of everything?</b> School Zone or Scholastic Pre-K Jumbo for ages 3 to 5. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Starting to notice letter sounds?</b> Explode the Code, Book A.</li><li><b>Asking to read and ready to sit with you each day?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play teaches the same skills. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>"
+  "quick": "<ol><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing builds pencil control with simple paths.</li><li><b>Want a little of everything?</b> School Zone or Scholastic Pre-K Jumbo for ages 3 to 5. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Starting to notice letter sounds?</b> Explode the Code, Book A.</li><li><b>Curious about reading and happy to do short lessons with you?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play builds these skills too. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>",
+  "practice_title": "What can workbooks help with?",
+  "practice": "<ul><li><b>Pre writing:</b> tracing lines, shapes and simple paths.</li><li><b>Early reading:</b> spotting letters, letter sounds and first phonics.</li><li><b>Early math:</b> counting, numbers, sorting and matching.</li><li><b>Little hands:</b> coloring, drawing and tracing.</li><li><b>Following directions:</b> listening and finishing a simple task.</li></ul><p>Workbooks are just ONE way to practice. Books, play, chatting and everyday moments teach all of this too.</p>"
  },
  "printables": {
   "title": "Toddler and preschool printables for learning at home | Little Learning Shelf",
