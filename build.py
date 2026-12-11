@@ -11,6 +11,7 @@ SETTINGS = {
     "amazon_tag": "littleshelf-20",        # Amazon Associates tag, e.g. yourtag-20
     "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
     "noindex": False,        # True hides the site from Google
+    "contact_form_to": "nutfreefairfax@gmail.com",   # FormSubmit destination: the email address, or the random alias FormSubmit gives to hide it
     "contact_email": "",     # shelf email; Contact page appears when this is set
     "year": "2026",
     "pinterest_url": "https://www.pinterest.com/thelittlelearningshelf/",   # shown on the Contact page
@@ -90,7 +91,7 @@ def signup_section():
             '(3) paste the embed code into SETTINGS["signup_embed"] at the top of build.py and run python3 build.py. The section below then appears on the home page, shelves and guides. '
             'Preview of what will show:\n' + sec + '\n-->')
 
-def page(slug, title, desc, body, filt=False, navkey=None, schema=None, og_type="website", trail=None, signup=False):
+def page(slug, title, desc, body, filt=False, navkey=None, schema=None, og_type="website", trail=None, signup=False, noindex=False):
     navkey = navkey or slug
     suffix = " | " + SETTINGS["site_name"]
     if SETTINGS["site_name"] not in title and len(title) + len(suffix) <= 60: title += suffix
@@ -107,7 +108,7 @@ def page(slug, title, desc, body, filt=False, navkey=None, schema=None, og_type=
     body = body.replace('<div class="icon">', '<div class="icon" aria-hidden="true">')
     nav = "".join(f'<a{" class=\"active\"" if s == navkey else ""} href="{s}.html">{n}</a>' for s, n in NAV)
     canon = f'<link rel="canonical" href="https://{SETTINGS["domain"]}/{"" if slug == "index" else slug + ".html"}">' if SETTINGS["domain"] else ""
-    robots = '<meta name="robots" content="noindex">\n' if SETTINGS["noindex"] else ""
+    robots = '<meta name="robots" content="noindex">\n' if SETTINGS["noindex"] or noindex else ""
     amz = " As an Amazon Associate I earn from qualifying purchases." if SETTINGS["amazon_tag"] else ""
     js = f'<script src="filter.js?v={VER}" defer></script>' if filt else ""
     if 'class="pin-btn"' in body: js += f'<script src="pin.js?v={VER}" defer></script>'
@@ -347,7 +348,7 @@ PRIVACY = """<section><div class="wrap"><div class="prose">
 <h2>Affiliate links and cookies</h2>
 <p>Some links are affiliate links. When you click one and visit a store, that store or affiliate network (for example Amazon Associates or CJ Affiliate) may set a cookie so the sale can be credited to us. Those cookies are set by them, not by this site, and are covered by their own privacy policies. As an Amazon Associate I earn from qualifying purchases. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
 <h2>If you contact us</h2>
-<p>If you message us, for example on Pinterest or by email, we only use what you send to reply. We never sell or share it. Pinterest and any email service follow their own privacy policies.</p>
+<p>If you send us a message through the contact form, or by email, we only use what you send to reply. We never sell or share it. Messages from the contact form are delivered to us by FormSubmit, a third party form service, which processes the name, email address and message you enter. FormSubmit follows its own privacy policy.</p>
 <h2>Children</h2>
 <p>This site is written for parents and caregivers. We do not knowingly collect any information from children.</p>
 <h2>Changes</h2>
@@ -355,16 +356,29 @@ PRIVACY = """<section><div class="wrap"><div class="prose">
 </div></div></section>"""
 
 def contact_page():
-    m = e(SETTINGS["contact_email"])
     pin = e(SETTINGS["pinterest_url"])
-    email = (f'<p class="big"><a class="btn ghost" href="mailto:{m}">Email {m}</a></p>' if SETTINGS["contact_email"] else
-             '<!-- CONTACT EMAIL (not shown yet). To add one: set SETTINGS["contact_email"] at the top of build.py and run python3 build.py. '
-             'A button with an email link then appears here. Or paste a contact form embed code (from Kit, MailerLite, Formspree, etc.) at this spot. -->')
+    to = e(SETTINGS["contact_form_to"])
     return f"""<section><div class="wrap"><div class="prose">
 <h1>Contact Little Learning Shelf</h1>
 <p>Have a question, a resource you think belongs on the shelf, or a correction? We would love to hear from you. Little Learning Shelf is a small, hand built site, and every message helps make it more useful for parents learning at home with ages 2 to 5.</p>
-<p class="big"><a class="btn" href="{pin}" target="_blank" rel="noopener">Message us on Pinterest</a></p>
-{email}
+<form class="contact-form" action="https://formsubmit.co/{to}" method="POST">
+<input type="hidden" name="_subject" value="New message from Little Learning Shelf">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://littlelearningshelf.com/thanks.html">
+<div class="hp" aria-hidden="true"><label for="cf-honey">Leave this field empty</label><input type="text" id="cf-honey" name="_honey" tabindex="-1" autocomplete="off"></div>
+<div class="field"><label for="cf-name">Your name</label><input type="text" id="cf-name" name="name" autocomplete="name" required maxlength="100"></div>
+<div class="field"><label for="cf-email">Your email</label><input type="email" id="cf-email" name="email" autocomplete="email" required maxlength="200"><p class="hint" id="cf-email-hint">So we can reply to you.</p></div>
+<div class="field"><label for="cf-topic">Topic</label><select id="cf-topic" name="topic" required>
+<option value="" selected disabled>Choose a topic</option>
+<option>General question</option>
+<option>Product suggestion</option>
+<option>Brand or partnership</option>
+<option>Other</option>
+</select></div>
+<div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="6" required maxlength="5000"></textarea></div>
+<p class="fine">Messages are delivered through FormSubmit. Please do not include personal details you would not want to share by email. See our <a href="privacy.html">privacy policy</a>.</p>
+<button class="btn" type="submit">Send</button>
+</form>
 <h2>What you can send us</h2>
 <ul>
 <li><b>Suggestions:</b> a curriculum, toy, book or workbook you think fits ages 2 to 5.</li>
@@ -374,6 +388,14 @@ def contact_page():
 <h2>For brands</h2>
 <p>We are happy to look at products for ages 2 to 5. Listing is never paid, and we only add things that fit our <a href="about.html">picking rules</a>. Read more about how links work in our <a href="disclosure.html">affiliate disclosure</a>.</p>
 <p>We read every message and will reply as soon as we can.</p>
+<p class="fine">You can also find us on <a href="{pin}" target="_blank" rel="noopener">Pinterest</a>.</p>
+</div></div></section>"""
+
+def thanks_page():
+    return """<section><div class="wrap"><div class="prose">
+<h1>Thank you for your message</h1>
+<p>Your message has been sent to Little Learning Shelf. We read every message and will reply as soon as we can.</p>
+<p><a class="btn" href="index.html">Back to the home page</a> &nbsp; <a class="btn ghost" href="guides.html">Browse the guides</a></p>
 </div></div></section>"""
 
 GUIDE_ICON = {"how-to-start-preschool-at-home": "&#127968;", "learning-activities-for-2-year-olds": "&#127793;",
@@ -555,7 +577,8 @@ def main():
         "disclosure": page("disclosure", "Affiliate disclosure", "How affiliate links work on Little Learning Shelf: which links earn a commission, what it costs you (nothing), and why a commission never decides what we list.", DISCLOSURE, trail=[("Affiliate disclosure", "disclosure")]),
     }
     pages["privacy"] = page("privacy", "Privacy policy", "How Little Learning Shelf handles your privacy: what hosting, analytics and affiliate partners may see, how we treat email, and how we protect children.", PRIVACY, trail=[("Privacy policy", "privacy")])
-    pages["contact"] = page("contact", "Contact Little Learning Shelf", "Contact Little Learning Shelf with a question, a correction or a resource you think belongs on the shelf. Message us on Pinterest and we will get back to you.", contact_page(), trail=[("Contact", "contact")])
+    pages["contact"] = page("contact", "Contact Little Learning Shelf", "Send Little Learning Shelf a message with a question, a correction or a resource you think belongs on the shelf. Use the contact form and we will reply soon.", contact_page(), trail=[("Contact", "contact")])
+    extra_pages = {"thanks": page("thanks", "Thank you for your message", "Your message has been sent to Little Learning Shelf. We read every message and will reply as soon as we can, usually within a few days. Thank you for writing.", thanks_page(), noindex=True, navkey="contact")}
     pages["guides"] = page("guides", "Guides for learning at home, ages 2 to 5", "Short, practical guides for parents of toddlers and preschoolers learning at home: how to start, activities by age, curriculum comparisons, letters and toys.", guides_index(),
                            trail=[("Guides", "guides")], signup=True, schema=[{"@context": "https://schema.org", "@type": "ItemList", "name": "Guides for learning at home",
                                    "itemListElement": [{"@type": "ListItem", "position": n, "name": g["h1"], "url": page_url(g["slug"])} for n, g in enumerate(sorted_guides(), 1)]}])
@@ -564,7 +587,7 @@ def main():
                                 trail=[("Guides", "guides"), (g["h1"], g["slug"])], signup=True, schema=[article(g)])
     for slug, c in DATA.items():
         if not c.get("hidden"): pages[slug] = category(slug, c)
-    for slug, h in pages.items(): (OUT / f"{slug}.html").write_text(h)
+    for slug, h in {**pages, **extra_pages}.items(): (OUT / f"{slug}.html").write_text(h)
     AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Applebot-Extended", "Bingbot"]
     if SETTINGS["noindex"]:
         robots = "User-agent: *\nDisallow: /\n"

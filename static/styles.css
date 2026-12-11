@@ -237,3 +237,14 @@ h1{font-size:clamp(1.9rem,3.6vw,2.5rem)}
 .grid.aligned .item:has(> img.item-img){grid-row:span 11}
 /* no white gap between a closing related band and the footer */
 main > section.related:last-child{margin-bottom:-40px}
+/* Contact form */
+.contact-form{max-width:640px;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:26px 26px 22px;margin:8px 0 32px}
+.contact-form .field{margin:0 0 18px}
+.contact-form label{display:block;font-weight:700;margin-bottom:6px}
+.contact-form input[type=text],.contact-form input[type=email],.contact-form select,.contact-form textarea{display:block;width:100%;max-width:100%;box-sizing:border-box;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 12px}
+.contact-form textarea{resize:vertical;min-height:140px}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:3px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
+.contact-form .hint,.contact-form .fine{font-size:.85rem;color:var(--muted);margin:6px 0 0}
+.contact-form .fine{margin:0 0 16px}
+.contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+@media(max-width:600px){.contact-form{padding:20px 16px}}
