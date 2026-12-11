@@ -11,7 +11,7 @@ SETTINGS = {
     "amazon_tag": "littleshelf-20",        # Amazon Associates tag, e.g. yourtag-20
     "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
     "noindex": False,        # True hides the site from Google
-    "contact_form_to": "nutfreefairfax@gmail.com",   # FormSubmit destination: the email address, or the random alias FormSubmit gives to hide it
+    "contact_form_to": "14c05875588967d4b6fa18adea5f69fe",   # FormSubmit destination: the email address, or the random alias FormSubmit gives to hide it
     "contact_email": "",     # shelf email; Contact page appears when this is set
     "year": "2026",
     "pinterest_url": "https://www.pinterest.com/thelittlelearningshelf/",   # shown on the Contact page
