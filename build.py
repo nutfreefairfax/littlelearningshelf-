@@ -361,7 +361,7 @@ def contact_page():
     return f"""<section><div class="wrap"><div class="prose">
 <h1>Contact Little Learning Shelf</h1>
 <h2>Have a question or a product we should look at?</h2>
-<p>We'd love to hear from parents, teachers and makers. We review every suggestion against our picking rules, and brands can't pay to be listed. Some of our links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a> for how that works.</p>
+<p>We'd love to hear from parents, teachers and makers. We choose every product ourselves using our picking rules. Some links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a>.</p>
 <form class="contact-form" action="https://formsubmit.co/{to}" method="POST">
 <input type="hidden" name="_subject" value="New message from Little Learning Shelf">
 <input type="hidden" name="_template" value="table">
