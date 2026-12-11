@@ -11,8 +11,8 @@ SETTINGS = {
     "amazon_tag": "littleshelf-20",        # Amazon Associates tag, e.g. yourtag-20
     "domain": "littlelearningshelf.com",          # custom domain, e.g. littlelearningshelf.com (set after DNS is ready)
     "noindex": False,        # True hides the site from Google
-    "contact_form_to": "14c05875588967d4b6fa18adea5f69fe",   # FormSubmit destination: the email address, or the random alias FormSubmit gives to hide it
-    "contact_email": "",     # shelf email; Contact page appears when this is set
+    "contact_form_to": "littlelearningshelf@gmail.com",   # FormSubmit destination: the email address, or the random alias FormSubmit gives to hide it
+    "contact_email": "littlelearningshelf@gmail.com",     # shelf email; Contact page appears when this is set
     "year": "2026",
     "pinterest_url": "https://www.pinterest.com/thelittlelearningshelf/",   # shown on the Contact page
     "ga4_id": "",            # Google Analytics 4 Measurement ID, e.g. G-ABC123XYZ. Leave empty to keep analytics off (a commented-out snippet stays in the page head).
@@ -358,6 +358,8 @@ PRIVACY = """<section><div class="wrap"><div class="prose">
 def contact_page():
     pin = e(SETTINGS["pinterest_url"])
     to = e(SETTINGS["contact_form_to"])
+    mail = e(SETTINGS["contact_email"])
+    email_line = f'<p>Prefer email? Write to us at <a href="mailto:{mail}">{mail}</a>.</p>\n' if mail else ""
     return f"""<section><div class="wrap"><div class="prose">
 <h1>Contact Little Learning Shelf</h1>
 <h2>Have a question or a product we should look at?</h2>
@@ -387,7 +389,7 @@ def contact_page():
 <li><b>Questions:</b> about a pick, a guide, or where to start.</li>
 </ul>
 <p>We read every message and will reply as soon as we can.</p>
-<p class="fine">You can also find us on <a href="{pin}" target="_blank" rel="noopener">Pinterest</a>.</p>
+{email_line}<p class="fine">You can also find us on <a href="{pin}" target="_blank" rel="noopener">Pinterest</a>.</p>
 </div></div></section>"""
 
 def thanks_page():
