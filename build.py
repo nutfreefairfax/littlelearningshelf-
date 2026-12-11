@@ -360,7 +360,8 @@ def contact_page():
     to = e(SETTINGS["contact_form_to"])
     return f"""<section><div class="wrap"><div class="prose">
 <h1>Contact Little Learning Shelf</h1>
-<p>Have a question, a resource you think belongs on the shelf, or a correction? We would love to hear from you. Little Learning Shelf is a small, hand built site, and every message helps make it more useful for parents learning at home with ages 2 to 5.</p>
+<h2>Have a question or a product we should look at?</h2>
+<p>We'd love to hear from parents, teachers and makers. We review every suggestion against our picking rules, and brands can't pay to be listed. Some of our links are affiliate links, so we may earn a small commission at no extra cost to you. See our <a href="disclosure.html">affiliate disclosure</a> for how that works.</p>
 <form class="contact-form" action="https://formsubmit.co/{to}" method="POST">
 <input type="hidden" name="_subject" value="New message from Little Learning Shelf">
 <input type="hidden" name="_template" value="table">
@@ -385,8 +386,6 @@ def contact_page():
 <li><b>Corrections:</b> a price, age range or detail that looks out of date. Details can change, and we want the notes to stay accurate.</li>
 <li><b>Questions:</b> about a pick, a guide, or where to start.</li>
 </ul>
-<h2>For brands</h2>
-<p>We are happy to look at products for ages 2 to 5. Listing is never paid, and we only add things that fit our <a href="about.html">picking rules</a>. Read more about how links work in our <a href="disclosure.html">affiliate disclosure</a>.</p>
 <p>We read every message and will reply as soon as we can.</p>
 <p class="fine">You can also find us on <a href="{pin}" target="_blank" rel="noopener">Pinterest</a>.</p>
 </div></div></section>"""
