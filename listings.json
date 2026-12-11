@@ -723,6 +723,52 @@
     "parents_say_checked": "December 2026"
    },
    {
+    "name": "The Sneaky, Snacky Squirrel Game",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "games",
+    "why": "Spin, then use the squirrel squeezer to grab a matching acorn for your log. First to fill a log wins. Kids match colors and work those little hand muscles.",
+    "know": "Made for ages 3 and up because of small pieces. It is a winner takes all game, so it is good practice for losing nicely too.",
+    "url": "https://www.amazon.com/dp/B00486ZVC4",
+    "aff": false,
+    "facts": {
+     "skills": "Colors, fine motor, turn taking",
+     "box": "Tree board, squirrel squeezer, 20 acorns, 4 logs, spinner",
+     "material": "Plastic and cardboard",
+     "price_short": "About $25"
+    },
+    "parents_say": "Parents say kids love using the squirrel squeezer and it builds hand strength. The most common complaint is a flimsy spinner.",
+    "parents_say_sources": [
+     "amazon.com",
+     "walmart.com",
+     "target.com"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
+    "name": "Count Your Chickens",
+    "tag": "Ages 3 to 5",
+    "ages": "3 45",
+    "section": "games",
+    "why": "Spin, count the spaces out loud and bring that many baby chicks home to the coop. Everyone plays as one team, so nobody ends up crying over losing.",
+    "know": "A good next step after First Orchard. Lots of counting practice in every turn. Some families say it gets repetitive after many rounds.",
+    "url": "https://www.amazon.com/dp/B004HVKAAS",
+    "aff": false,
+    "facts": {
+     "skills": "Counting, turn taking, teamwork",
+     "box": "Board, 40 chicks, mother hen piece, spinner",
+     "material": "Cardboard",
+     "price_short": "About $14"
+    },
+    "budget": true,
+    "parents_say": "Reviewers like that the whole family plays as a team and that 3 and 4 year olds pick it up fast. A few found it too short or too easy to replay a lot.",
+    "parents_say_sources": [
+     "amazon.com",
+     "target.com"
+    ],
+    "parents_say_checked": "December 2026"
+   },
+   {
     "name": "Spike the Fine Motor Hedgehog",
     "tag": "Ages 2 to 3",
     "ages": "2 3",
@@ -1210,6 +1256,42 @@
     "section": "letters"
    },
    {
+    "name": "Alphablock",
+    "tag": "Letters",
+    "section": "letters",
+    "ages": "2 3",
+    "why": "By Christopher Franceschelli, art by Peski Studio. Each thick page is cut in the shape of a letter, and the next page shows a word that starts with it.",
+    "know": "A chunky book with lots of pages. Great for little hands that like to flip.",
+    "url": "https://www.amazon.com/dp/1419709364",
+    "aff": false,
+    "parents_say": "Parents love the sturdy cut out pages and bright pictures. A few say some cut out pages can tear.",
+    "parents_say_sources": [
+     "goodreads.com",
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 3",
+    "age_note": "This link is the board book. Publisher age: 1 to 4."
+   },
+   {
+    "name": "Z Is for Moose",
+    "tag": "Letters",
+    "section": "letters",
+    "ages": "45",
+    "why": "By Kelly Bingham, art by Paul O. Zelinsky. Zebra is running an alphabet show, and Moose cannot wait for his turn.",
+    "know": "A silly ABC book for kids who already know their letters. Lots of jokes in the pictures.",
+    "url": "https://www.amazon.com/dp/0060799846",
+    "aff": false,
+    "parents_say": "Families say it makes everyone laugh, grown ups too. It also opens a talk about waiting your turn.",
+    "parents_say_sources": [
+     "goodreads.com",
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 4 to 5",
+    "age_note": "This link is the hardcover. Publisher age: 4 to 7."
+   },
+   {
     "name": "Mouse Paint",
     "tag": "Colors",
     "ages": "2 3 45",
@@ -1327,6 +1409,42 @@
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 3",
     "age_note": "This link is the board book. Publisher age: 0 to 2. We suggest it up to 3 as part of a bedtime routine."
+   },
+   {
+    "name": "Goodnight, Goodnight, Construction Site",
+    "tag": "Bedtime",
+    "section": "bedtime",
+    "ages": "2 3 45",
+    "why": "By Sherri Duskey Rinker, art by Tom Lichtenheld. The big trucks finish their work and settle down to sleep one by one.",
+    "know": "A perfect pick for truck lovers who fight bedtime.",
+    "url": "https://www.amazon.com/dp/0811877825",
+    "aff": false,
+    "parents_say": "Truck loving kids ask for it every night, and parents like the calm rhyme. A small number of reviewers did not enjoy it.",
+    "parents_say_sources": [
+     "goodreads.com",
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "This link is the hardcover. Publisher age: 2 to 5. A smaller board book is also sold."
+   },
+   {
+    "name": "Time for Bed",
+    "tag": "Bedtime",
+    "section": "bedtime",
+    "ages": "2 3",
+    "why": "By Mem Fox, art by Jane Dyer. Baby animals are tucked in by their mamas in short, gentle rhymes.",
+    "know": "Very short and soft. Nice as the very last book of the night.",
+    "url": "https://www.amazon.com/dp/0152010661",
+    "aff": false,
+    "parents_say": "Parents say the soothing rhymes and soft pictures help wind down. A few wish the board book were bigger.",
+    "parents_say_sources": [
+     "goodreads.com",
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 3",
+    "age_note": "This link is the board book. Publisher age: 0 to 2. We suggest it up to 3 as a calm bedtime routine book."
    },
    {
     "name": "Dear Zoo",
@@ -1497,6 +1615,42 @@
     "parents_say_checked": "December 2026",
     "age_tag": "Ages 2 to 4",
     "age_note": "This link is the paperback. Publisher age: 4 to 8. We suggest it younger because the words are few and the pictures do the teaching."
+   },
+   {
+    "name": "The Mitten",
+    "tag": "Seasons and Nature",
+    "section": "nature",
+    "ages": "2 3 45",
+    "why": "By Jan Brett. Nicki drops his white mitten in the snow, and one woodland animal after another squeezes inside.",
+    "know": "Little ones love guessing who comes next. Peek at the side pictures for clues.",
+    "url": "https://www.amazon.com/dp/0399252967",
+    "aff": false,
+    "parents_say": "A winter favorite with rich, detailed pictures kids pore over. A few wish the book were bigger.",
+    "parents_say_sources": [
+     "goodreads.com",
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "This link is the 20th anniversary hardcover. Publisher age: 3 to 5. Younger kids enjoy the animals and the big sneeze at the end."
+   },
+   {
+    "name": "Tap the Magic Tree",
+    "tag": "Seasons and Nature",
+    "section": "nature",
+    "ages": "2 3 45",
+    "why": "By Christie Matheson. Tap, rub, shake and blow on the pages to take a bare tree through all four seasons.",
+    "know": "An interactive book with no screens. Let your child do the tapping.",
+    "url": "https://www.amazon.com/dp/0062274457",
+    "aff": false,
+    "parents_say": "Kids love making the tree change, and parents say it teaches the seasons in a fun way. Some say it goes fast once kids know it.",
+    "parents_say_sources": [
+     "goodreads.com",
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "age_tag": "Ages 2 to 5",
+    "age_note": "This link is the hardcover. Publisher age: 4 to 8. We suggest it younger because the tapping keeps toddlers busy. A board book version is also sold."
    },
    {
     "name": "Five Little Monkeys Jumping on the Bed",
@@ -1678,6 +1832,23 @@
     "aff": false
    },
    {
+    "name": "My First Learn-to-Write Workbook",
+    "tag": "Workbook · Ages 3 to 5",
+    "ages": "3 45",
+    "why": "By Crystal Radke. Starts with simple lines and curves, moves to shapes, then letters and numbers. Over 75 practice pages.",
+    "know": "A gentle step by step path. Your child can stay on the easy pages as long as they need. Grab a chunky pencil or crayon.",
+    "url": "https://www.amazon.com/dp/1641526270",
+    "aff": false,
+    "parents_say": "Parents say the step by step pages build pencil control and keep kids interested. A couple wanted more variety, like dot to dots or games.",
+    "parents_say_sources": [
+     "amazon.com",
+     "target.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "skill": "Pencil control",
+    "details": "This link is the paperback from Rockridge Press. Publisher age: 3 to 5."
+   },
+   {
     "name": "Kumon Let's Sticker & Paste!",
     "tag": "Workbook · Ages 2 and up",
     "ages": "2 3",
@@ -1709,6 +1880,39 @@
     "details": "This link is the revised edition, 80 pages. Publisher age: 3 to 5.",
     "url": "https://www.amazon.com/dp/1953845010",
     "aff": false
+   },
+   {
+    "name": "Scholastic Little Skill Seekers: Pre-K Math Practice",
+    "tag": "Workbook · Ages 3 to 5",
+    "ages": "3 45",
+    "why": "Short, colorful pages on numbers 1 to 10: counting, writing numbers, matching numbers to groups, shapes and patterns.",
+    "know": "Only 48 pages, so it feels doable. Read the directions out loud and count real objects together too.",
+    "url": "https://www.amazon.com/dp/1338306332",
+    "aff": false,
+    "parents_say": "Parents say it is fun, colorful and a nice way to get ready for school. Very few complaints in the reviews we read.",
+    "parents_say_sources": [
+     "amazon.com",
+     "walmart.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "skill": "Early math",
+    "details": "This link is the paperback, 48 pages. Publisher age: 3 to 5."
+   },
+   {
+    "name": "Scholastic Little Skill Seekers: Early Math",
+    "tag": "Workbook · Ages 4 to 5",
+    "ages": "45",
+    "why": "The next step after Pre-K Math Practice. Numbers 1 to 20, counting, number words, more and fewer, and very simple adding.",
+    "know": "Best once your child counts to 10 easily. Skip the adding pages if they feel too hard for now.",
+    "url": "https://www.amazon.com/dp/1338306367",
+    "aff": false,
+    "parents_say": "In the Amazon reviews we read, parents say kids enjoy the activities and can work at their own pace.",
+    "parents_say_sources": [
+     "amazon.com"
+    ],
+    "parents_say_checked": "December 2026",
+    "skill": "Early math",
+    "details": "This link is the paperback, 48 pages. Listed age on Amazon: 3 to 5. Our suggested age: 4 to 5."
    },
    {
     "name": "School Zone Big Preschool Workbook",
@@ -1807,7 +2011,7 @@
   "choose_title": "How we choose workbooks",
   "choose": "We look at what each workbook actually teaches, the age the publisher lists, how pages build from easy to harder, and how much help you will need to give. We also read publicly available parent reviews, the happy ones and the critical ones, and sum up what comes up again and again in our own words.</p><p>We check that every link goes to the exact edition we describe. We don't list prices here because they change all the time. Where a card says \"Our suggested age,\" that is our starting point, not the publisher's age. Not every workbook has been personally tested. Our notes come from publisher details and public parent reviews. <a href=\"about.html\">See how we pick</a>.",
   "quick_title": "Where to start",
-  "quick": "<ol><li><b>Not ready for a pencil yet?</b> Kumon Let's Sticker &amp; Paste uses stickers and glue instead.</li><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing, then Kumon Easy Mazes.</li><li><b>Ready to try scissors?</b> Kumon My First Book of Cutting.</li><li><b>Tracing well and curious about letters?</b> Kumon Uppercase Letters for writing, or Explode the Code, Book A for letter sounds.</li><li><b>Want a little of everything?</b> School Zone, Scholastic Jumbo or the Scholastic Wipe-Clean book for ages 3 to 5. Highlights Big Fun if your child loves puzzles. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Curious about reading and happy to do short lessons with you?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play builds these skills too. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>",
+  "quick": "<ol><li><b>Not ready for a pencil yet?</b> Kumon Let's Sticker &amp; Paste uses stickers and glue instead.</li><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing, then Kumon Easy Mazes. My First Learn-to-Write Workbook is another gentle path from lines to letters.</li><li><b>Ready to try scissors?</b> Kumon My First Book of Cutting.</li><li><b>Tracing well and curious about letters?</b> Kumon Uppercase Letters for writing, or Explode the Code, Book A for letter sounds.</li><li><b>Ready for numbers?</b> Little Skill Seekers Pre-K Math Practice for 1 to 10, then Little Skill Seekers Early Math for 1 to 20.</li><li><b>Want a little of everything?</b> School Zone, Scholastic Jumbo or the Scholastic Wipe-Clean book for ages 3 to 5. Highlights Big Fun if your child loves puzzles. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Curious about reading and happy to do short lessons with you?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play builds these skills too. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>",
   "practice_title": "What can workbooks help with?",
   "practice": "<ul><li><b>Pre writing:</b> tracing lines, shapes and simple paths.</li><li><b>Early reading:</b> spotting letters, letter sounds and first phonics.</li><li><b>Early math:</b> counting, numbers, sorting and matching.</li><li><b>Little hands:</b> coloring, drawing and tracing.</li><li><b>Following directions:</b> listening and finishing a simple task.</li></ul><p>Workbooks are just ONE way to practice. Books, play, chatting and everyday moments teach all of this too.</p>"
  },
