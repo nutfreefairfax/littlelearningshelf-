@@ -248,7 +248,7 @@ main > section.related:last-child{margin-bottom:-40px}
 .contact-form .fine{margin:0 0 16px}
 .contact-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 @media(max-width:600px){.contact-form{padding:20px 16px}}
-.contact-intro{max-width:760px}
+.contact-intro{max-width:none}
 .contact-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:8px}
 .contact-grid .contact-form{margin:0 0 32px}
 .contact-form .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
