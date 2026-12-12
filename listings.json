@@ -1860,7 +1860,7 @@
     "aff": false
    },
    {
-    "name": "Kumon My First Book of Cutting",
+    "name": "Kumon My Book of Cutting",
     "tag": "Workbook · Ages 3 to 5",
     "ages": "3 45",
     "skill": "Scissor skills",
@@ -1938,23 +1938,23 @@
    },
    {
     "name": "Scholastic Pre-K Wipe-Clean Workbook",
-    "tag": "Workbook · Ages 3 to 5",
-    "ages": "3 45",
+    "tag": "Workbook · Ages 2 to 4",
+    "ages": "2 3 45",
     "skill": "Mixed preschool skills",
     "why": "Spiral bound wipe clean pages for tracing letters, numbers, shapes and patterns. Kids can practice the same page again and again.",
     "know": "It comes with a wipe clean pen. Nice for kids who like to redo a page until they are happy with it.",
-    "details": "This link is the Scholastic Early Learners edition, 56 pages. Publisher age: 3 to 5.",
+    "details": "This link is the Scholastic Early Learners edition, 56 pages. Publisher age: 2 to 4.",
     "url": "https://www.amazon.com/dp/0545903246",
     "aff": false
    },
    {
     "name": "Highlights Preschool Big Fun Workbook",
-    "tag": "Workbook · Ages 3 to 4",
+    "tag": "Workbook · Ages 3 to 6",
     "ages": "3 45",
     "skill": "Mixed preschool skills",
     "why": "Over 250 puzzle style activities like Hidden Pictures, mazes, letters, counting and patterns. It feels more like a game book than a worksheet book.",
     "know": "A great pick for kids who are not excited about plain worksheets. Short tips for parents are included.",
-    "details": "This link is the 256 page edition. Publisher age: 3 to 4.",
+    "details": "This link is the 256 page edition. Publisher age: 3 to 6.",
     "url": "https://www.amazon.com/dp/1629797626",
     "aff": false
    },
@@ -2011,7 +2011,7 @@
   "choose_title": "How we choose workbooks",
   "choose": "We look at what each workbook actually teaches, the age the publisher lists, how pages build from easy to harder, and how much help you will need to give. We also read publicly available parent reviews, the happy ones and the critical ones, and sum up what comes up again and again in our own words.</p><p>We check that every link goes to the exact edition we describe. We don't list prices here because they change all the time. Where a card says \"Our suggested age,\" that is our starting point, not the publisher's age. Not every workbook has been personally tested. Our notes come from publisher details and public parent reviews. <a href=\"about.html\">See how we pick</a>.",
   "quick_title": "Where to start",
-  "quick": "<ol><li><b>Not ready for a pencil yet?</b> Kumon Let's Sticker &amp; Paste uses stickers and glue instead.</li><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing, then Kumon Easy Mazes. My First Learn-to-Write Workbook is another gentle path from lines to letters.</li><li><b>Ready to try scissors?</b> Kumon My First Book of Cutting.</li><li><b>Tracing well and curious about letters?</b> Kumon Uppercase Letters for writing, or Explode the Code, Book A for letter sounds.</li><li><b>Ready for numbers?</b> Little Skill Seekers Pre-K Math Practice for 1 to 10, then Little Skill Seekers Early Math for 1 to 20.</li><li><b>Want a little of everything?</b> School Zone, Scholastic Jumbo or the Scholastic Wipe-Clean book for ages 3 to 5. Highlights Big Fun if your child loves puzzles. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Curious about reading and happy to do short lessons with you?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play builds these skills too. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>",
+  "quick": "<ol><li><b>Not ready for a pencil yet?</b> Kumon Let's Sticker &amp; Paste uses stickers and glue instead.</li><li><b>Loves to scribble and draw?</b> Kumon My First Book of Tracing, then Kumon Easy Mazes. My First Learn-to-Write Workbook is another gentle path from lines to letters.</li><li><b>Ready to try scissors?</b> Kumon My Book of Cutting.</li><li><b>Tracing well and curious about letters?</b> Kumon Uppercase Letters for writing, or Explode the Code, Book A for letter sounds.</li><li><b>Ready for numbers?</b> Little Skill Seekers Pre-K Math Practice for 1 to 10, then Little Skill Seekers Early Math for 1 to 20.</li><li><b>Want a little of everything?</b> School Zone or Scholastic Jumbo for ages 3 to 5, or the Scholastic Wipe-Clean book for ages 2 to 4. Highlights Big Fun if your child loves puzzles. Brain Quest Pre-K for ages 4 to 5.</li><li><b>Curious about reading and happy to do short lessons with you?</b> Teach Your Child to Read in 100 Easy Lessons. It is parent led, not a workbook.</li></ol><p><b>Not into worksheets yet?</b> That's okay, mama. Hands on play builds these skills too. Try our <a href=\"toys.html\">learning toys</a> and <a href=\"books.html\">read alouds</a>, or see the <a href=\"curriculum.html\">curriculum shelf</a> if you want a full plan.</p>",
   "practice_title": "What can workbooks help with?",
   "practice": "<ul><li><b>Pre writing:</b> tracing lines, shapes and simple paths.</li><li><b>Early reading:</b> spotting letters, letter sounds and first phonics.</li><li><b>Early math:</b> counting, numbers, sorting and matching.</li><li><b>Little hands:</b> coloring, drawing and tracing.</li><li><b>Following directions:</b> listening and finishing a simple task.</li></ul><p>Workbooks are just ONE way to practice. Books, play, chatting and everyday moments teach all of this too.</p>"
  },
