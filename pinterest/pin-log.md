@@ -8,7 +8,9 @@ Last full check: Dec 14 2026 (repo docs/pins, doc Pin batch queue, Pinterest sch
 
 ## Slots
 
-Times are Eastern. 8 PM is full every day through Thu Jan 7. Open from Dec 23: 11 AM and 3 PM, except Wed Dec 23 3 PM (pin 31), Sun Dec 27 11 AM (pin 33), Thu Dec 31 3 PM (pin 32), and the new batch below.
+Goal (JC, Dec 14): 2 fresh pins a day, 14 a week. Never fill the count with near repeats.
+
+Times are Eastern. 8 PM is full every day through Thu Jan 7. 11 AM and 3 PM slots already taken from Dec 23: Dec 23 11 AM (55) and 3 PM (31), Dec 25 11 AM (44), Dec 27 11 AM (33), Dec 28 11 AM (54), Dec 29 3 PM (48), Dec 31 3 PM (32), Jan 1 11 AM (53). Every other 11 AM and 3 PM slot from Dec 23 is open.
 
 ## 1. Scheduled on Pinterest (46 pins, read Dec 14)
 
@@ -26,7 +28,7 @@ Times are Eastern. 8 PM is full every day through Thu Jan 7. Open from Dec 23: 1
 | Thu Dec 17 | 11 AM | Build two towers: an easy pre K math game | Pre K at Home | tower chart |
 | Thu Dec 17 | 3 PM | Step 1 of preschool at home: set up one small space | Homeschool Preschool Schedule | outlined boxes |
 | Thu Dec 17 | 8 PM | Read Aloud Books for Toddlers and Preschoolers | Read Aloud Books for Preschoolers | bookshelf drawing |
-| Fri Dec 18 | 11 AM | 3 games with counting bears for 3 year olds | Educational Toys for 3 Year Olds | 3 tall pills. NOTE: "3 games with X" style JC banned Dec 9 |
+| Fri Dec 18 | 11 AM | 3 games with counting bears for 3 year olds | Educational Toys for 3 Year Olds | 3 tall pills. NOTE: "3 games with X" style JC banned Dec 9. JC deciding Dec 14 whether to delete it |
 | Fri Dec 18 | 3 PM | Teaching letters: what to buy and what to skip | Teach Letters to Preschoolers | price rows |
 | Fri Dec 18 | 8 PM | Preschool Workbooks: A Page or Two a Day | Preschool Workbooks | workbook page drawing |
 | Sat Dec 19 | 11 AM | 4 little jobs toddlers love to help with | Easy Toddler Activities at Home | checklist |
@@ -98,19 +100,19 @@ Still fresh after Dec 14: Animals books, Seasons and nature books, Numbers books
 | 41 | Pretend play toys | Drop. Scheduled Dec 22 |
 | 42 | Curriculum at 3? | Drop. Scheduled Dec 14 |
 | 43 | Movement picks | Drop for now. Close to balance board pin Dec 20 and tape roads |
-| 44 | Snow day and nature read alouds | KEEP. Made, waiting for JC preview yes |
+| 44 | Snow day and nature read alouds | KEEP. Scheduled, see section 6 |
 | 45 | Choose a pre K program | Drop. Same picks as "Early reading for pre K" Dec 19, and it leans on KiwiCo (open question) |
 | 46 | Little builder | Drop. Magna-Tiles pin published |
 | 47 | Letters buy or skip | Drop. Scheduled Dec 18 |
-| 48 | Animal read alouds | KEEP. Made, waiting for JC preview yes |
+| 48 | Animal read alouds | KEEP. Scheduled, see section 6 |
 | 49 | Curriculum under $50 | Drop. Pin 16 and scheduled Jan 5 |
 | 50 | One small space | Drop. Scheduled Dec 17 |
 | 51 | Workbook by age | Drop. Scheduled Dec 29 and pin 21 |
 | 52 | Toys to skip at 3 | Drop. Scheduled Dec 14 |
 
-## 6. New batch (made Dec 14, waiting for JC's yes on the previews)
+## 6. Dec 14 batch (JC approved the previews; all 5 SCHEDULED on Pinterest Dec 14)
 
-| Pin | Title | Look | Link | Board | Planned slot |
+| Pin | Title | Look | Link | Board | Scheduled |
 |---|---|---|---|---|---|
 | 55 | First math toys, no worksheets needed | staircase bars | toys.html#math | Learning Toys for Toddlers and Preschoolers | Wed Dec 23, 11 AM |
 | 44 | Snow day and nature read alouds | ticket stubs, snow | books.html#nature | Read Aloud Books for Preschoolers | Fri Dec 25, 11 AM |
