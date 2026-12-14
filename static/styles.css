@@ -260,3 +260,4 @@ main > section.related:last-child{margin-bottom:-40px}
 .contact-side li{margin-bottom:.5em}
 .contact-side p{margin:0 0 10px}
 @media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:20px}.contact-form .field-row{grid-template-columns:1fr;gap:0}}
+.pick-src{font-size:.85rem;color:#6b6b6b;margin:8px 0 0}

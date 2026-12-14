@@ -241,6 +241,8 @@ def category(slug, c):
     aligned = " aligned" if all(i.get("facts") for i in c["items"]) else " aligned simple"
     if slug == "curriculum" and aligned:
         aligned += " two"
+    if c.get("pick"):
+        body += f'<div class="choose quick pick"><h2>{e(c["pick_title"])}</h2>{c["pick"]}</div>'
     if c.get("choose"):
         body += f'<div class="choose"><h2>{e(c.get("choose_title", "How we pick"))}</h2><p>{c["choose"]}</p></div>'
     if c.get("practice"):
