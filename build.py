@@ -143,7 +143,7 @@ SHELF_GUIDES = {
     "curriculum": ["how-to-start-preschool-at-home", "preschool-curriculum-compared", "learning-activities-for-4-and-5-year-olds"],
     "toys": ["educational-toys-for-3-year-olds", "learning-activities-for-2-year-olds", "learning-activities-for-3-year-olds"],
     "books": ["how-to-teach-a-3-year-old-letters", "learning-activities-for-2-year-olds", "how-to-start-preschool-at-home"],
-    "workbooks": ["how-to-teach-a-3-year-old-letters", "learning-activities-for-4-and-5-year-olds", "how-to-start-preschool-at-home"],
+    "workbooks": ["preschool-workbooks-compared", "how-to-teach-a-3-year-old-letters", "learning-activities-for-4-and-5-year-olds"],
 }
 GUIDE_SHELVES = {
     "preschool-workbooks-compared": ["workbooks", "toys", "curriculum"],
@@ -214,7 +214,7 @@ FACT_LABELS = [("style", "Teaching style"), ("faith", "Religious or secular"), (
                ("extra", "What you buy or find extra"), ("best", "Best for")]
 
 TOY_SUMMARY = [("skills", "Skills"), ("box", "In the box"), ("material", "Made of"), ("price_short", "Price")]
-SUMMARY = [("style_short", "Style"), ("faith_short", "Faith"), ("length", "Length"), ("price_short", "Price")]
+SUMMARY = [("style_short", "Style"), ("faith_short", "Faith"), ("length", "Length"), ("daily_short", "Daily time"), ("prep_short", "Parent prep"), ("price_short", "Price")]
 
 def slugify(n):
     return "".join(ch if ch.isalnum() else "-" for ch in n.lower()).strip("-").replace("--", "-")
@@ -222,10 +222,11 @@ def slugify(n):
 def compare_table(items):
     rows = "".join(f'<tr><th scope="row"><a href="#{slugify(i["name"])}">{e(i["name"])}</a></th>'
                    f'<td data-label="Ages">{e(i["tag"].replace("Ages ", ""))}</td><td data-label="Style">{e(i["facts"]["style_short"])}</td>'
-                   f'<td data-label="Faith">{e(i["facts"]["faith_short"])}</td><td data-label="Price">{e(i["facts"]["price_short"])}</td></tr>'
+                   f'<td data-label="Faith">{e(i["facts"]["faith_short"])}</td><td data-label="Daily time">{e(i["facts"].get("daily_short", ""))}</td>'
+                   f'<td data-label="Parent prep">{e(i["facts"].get("prep_short", ""))}</td><td data-label="Price">{e(i["facts"]["price_short"])}</td></tr>'
                    for i in items if i.get("facts"))
     return ('<h2 class="compare-h">Compare at a glance</h2><div class="compare"><table><thead><tr><th>Program</th><th>Ages</th><th>Style</th>'
-            '<th>Faith</th><th>Price</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+            '<th>Faith</th><th>Daily time</th><th>Parent prep</th><th>Price</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
             '<p class="note">Tap a name to see its full details below.</p>')
 
 def category(slug, c):

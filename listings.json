@@ -18,16 +18,18 @@
      "style": "Open and go lessons with games, songs and stories",
      "faith": "Christian",
      "length": "90 lessons",
-     "daily": "Not listed by the publisher. Lessons are short.",
+     "daily": "No set time. Go as long as your child stays interested. One lesson a day is optional.",
      "format": "Printed books (PDF version also sold)",
      "included": "Course Book with 90 lessons, 9 Folder Activities with punch out games, Practice Sheets, letter sound songs and videos",
      "extra": "Basic supplies like crayons and scissors. This is a language arts course (letters, sounds, early numbers), so add your own nature, art and play if you want a fuller day.",
-     "prep": "Low. Open the book and go.",
+     "prep": "Low after setup. Prepare the folder games once before you start, then open and go.",
      "price": "$48.97 for the printed set",
      "best": "Families who want short, clear lessons with a Christian focus and a set path into their Kindergarten level.",
      "style_short": "Open and go lessons",
      "faith_short": "Christian",
-     "price_short": "$49"
+     "price_short": "$49",
+     "daily_short": "Short, at your child's pace",
+     "prep_short": "Low after a one time setup"
     },
     "parents_say": "Parents and reviewers say it feels more like play than school and is easy to teach, even for new homeschoolers. Some say it runs a bit advanced, and the folder games take some prep.",
     "parents_say_sources": [
@@ -47,16 +49,18 @@
      "style": "Nature based and Charlotte Mason inspired. Hands on, with art, music and picture books",
      "faith": "Secular",
      "length": "36 weeks",
-     "daily": "About 30 to 60 minutes, 4 to 5 days a week (lessons are around 10 minutes each)",
+     "daily": "About 30 to 60 minutes, 4 to 5 days a week. Most lessons are around 10 minutes.",
      "format": "PDF you print (160 page parent guide, plus an optional planner)",
      "included": "Weekly plans for nature study, picture study, composer study, art projects, book activities, early math and science, and kitchen activities",
      "extra": "Picture books from the book list (most are at the library), a few basic art supplies and household items",
-     "prep": "Low. About 30 minutes a week.",
+     "prep": "Low. Around 30 minutes or less a week.",
      "price": "$22",
      "best": "Families who want a gentle, arts and nature year for a young child who is not ready for letters yet.",
      "style_short": "Nature and arts",
      "faith_short": "Secular",
-     "price_short": "$22"
+     "price_short": "$22",
+     "daily_short": "30 to 60 min, 4 to 5 days a week",
+     "prep_short": "About 30 min a week"
     },
     "parents_say": "Reviewers like how flexible it is and how it mixes nature, picture books and art through play. The main downside is that it is PDF only, so you print it yourself.",
     "parents_say_sources": [
@@ -76,16 +80,18 @@
      "style": "Nature based and Charlotte Mason inspired, now with letters, letter sounds and early math",
      "faith": "Secular",
      "length": "36 weeks",
-     "daily": "About 30 to 60 minutes, 4 to 5 days a week",
+     "daily": "About 30 to 60 minutes, 4 to 5 days a week. Most lessons are around 10 minutes.",
      "format": "PDF you print (217 page parent guide, plus an optional planner)",
      "included": "Weekly plans for letters and letter sounds, early math, STEM activities, nature study, picture and music study, art, book activities and kitchen activities",
      "extra": "Picture books from the book list (most are at the library), basic art supplies and household items",
-     "prep": "Low. About 30 minutes a week.",
+     "prep": "Low. Around 30 minutes or less a week.",
      "price": "$45",
      "best": "A 4 or 5 year old who is curious about letters, in a family that wants hands on learning instead of workbooks.",
      "style_short": "Nature and arts, adds letters",
      "faith_short": "Secular",
-     "price_short": "$45"
+     "price_short": "$45",
+     "daily_short": "30 to 60 min, 4 to 5 days a week",
+     "prep_short": "About 30 min a week"
     },
     "parents_say": "Reviewers like how flexible it is and how it mixes nature, picture books and art through play. The main downside is that it is PDF only, so you print it yourself.",
     "parents_say_sources": [
@@ -105,16 +111,18 @@
      "style": "Literature based letter of the week, with crafts, baking and nature walks",
      "faith": "No faith content listed for this bundle",
      "length": "26 weeks (one letter a week)",
-     "daily": "Not listed by the publisher",
+     "daily": "Not listed by the publisher. One homeschool mom reports 30 to 60 minutes, 4 days a week.",
      "format": "PDF you print, or a printed copy that ships to you",
      "included": "234 page Parent Guide with day by day plans, and a 109 page Printable Pack (letters in print and cursive, numbers 1 to 10, craft patterns)",
      "extra": "Picture books from the book list, craft and baking supplies. Recipes are in a separate cookbook.",
-     "prep": "Low. Open and go.",
+     "prep": "Low. The publisher says you open the guide and follow the plan.",
      "price": "$49 for the digital bundle",
      "best": "Families who love reading aloud and want a calm, cozy rhythm with no screens and no worksheets.",
      "style_short": "Books and letter of the week",
      "faith_short": "None listed",
-     "price_short": "$49"
+     "price_short": "$49",
+     "daily_short": "About 30 to 60 min (parent report)",
+     "prep_short": "Low, open and go"
     },
     "parents_say": "Parents say prep is light, most supplies are already at home, and the book list is lovely. Some found a few activities too advanced, and parents of 5 year olds may want more structure.",
     "parents_say_sources": [
@@ -136,16 +144,18 @@
      "style": "Play based. Learning through hands on activities, not worksheets",
      "faith": "Secular",
      "length": "38 weeks (19 units)",
-     "daily": "About 45 to 60 minutes a day",
+     "daily": "About 45 to 60 minutes a lesson.",
      "format": "PDF you print (314 pages)",
      "included": "Daily lesson plans, a Start Up Guide, a book list and supply list for every unit, 350+ activities, and a poem or song for each unit",
      "extra": "Picture books from the lists and simple supplies most homes have, like paint, paper, sticky notes and playing cards",
-     "prep": "Low. Supplies are listed two weeks at a time.",
+     "prep": "Low. Each unit has a supply list, plus a two week list in every plan.",
      "price": "$39.90 (Year 2 is $39.90 more)",
      "best": "Families who want a playful, structured plan written by a former teacher, at a low price.",
      "style_short": "Play based",
      "faith_short": "Secular",
-     "price_short": "$39.90"
+     "price_short": "$39.90",
+     "daily_short": "45 to 60 min a lesson",
+     "prep_short": "Low, supplies listed ahead"
     },
     "parents_say": "Parents say it is easy to follow, setup is quick, and there are no worksheets to print. Some had trouble finding the suggested books at their library.",
     "parents_say_sources": [
@@ -166,16 +176,18 @@
      "style": "Hands on boxed kit: games, puzzles, books, workbooks and art supplies",
      "faith": "You choose: Classic (faith based) or Nonreligious",
      "length": "1 school year",
-     "daily": "Most parents say under 2 hours a day",
+     "daily": "Parents surveyed by Timberdoodle said under 2 hours a day.",
      "format": "Boxed kit shipped to your home",
      "included": "A handbook and an online scheduler, plus 10, 20 or 34 courses depending on the tier you pick",
      "extra": "Very little. Almost everything comes in the box.",
-     "prep": "Low. The scheduler tells you what to do each day.",
+     "prep": "Low. The online scheduler lays out every subject day by day.",
      "price": "$340.60 Basic, $598.42 Complete, $927.28 Elite",
      "best": "Families who want everything in one box and are ready to spend more for it.",
      "style_short": "Hands on boxed kit",
      "faith_short": "Your choice",
-     "price_short": "$341 to $927"
+     "price_short": "$341 to $927",
+     "daily_short": "Under 2 hours (parent survey)",
+     "prep_short": "Low, daily scheduler"
     },
     "parents_say": "Parents love the hands on pieces and that you can swap items in and out. The common complaints are the price and that it leans on workbooks more than some families want.",
     "parents_say_sources": [
@@ -196,16 +208,18 @@
      "style": "Hands on boxed kit with phonics, early math, logic games, science, art and STEM toys",
      "faith": "You choose: Classic (faith based) or Nonreligious",
      "length": "1 school year",
-     "daily": "Not listed for this kit (their preschool parents report under 2 hours a day)",
+     "daily": "Parents surveyed by Timberdoodle said up to 2 hours a day.",
      "format": "Boxed kit shipped to your home",
      "included": "A handbook and an online scheduler, plus 10, 25 or 42 courses depending on the tier. Handwriting starts at this level.",
      "extra": "Very little. Almost everything comes in the box, and you can swap items.",
-     "prep": "Low. The scheduler tells you what to do each day.",
+     "prep": "Low. The online scheduler lays out every subject day by day.",
      "price": "$459 Basic, $845 Complete, $1,215 Elite",
      "best": "A 4 year old getting ready to read next year, in a family that wants an all in one kit.",
      "style_short": "Hands on boxed kit",
      "faith_short": "Your choice",
-     "price_short": "$459 to $1,215"
+     "price_short": "$459 to $1,215",
+     "daily_short": "Up to 2 hours (parent survey)",
+     "prep_short": "Low, daily scheduler"
     },
     "parents_say": "Parents love the hands on pieces and that you can swap items in and out. The common complaints are the price and that it leans on workbooks more than some families want.",
     "parents_say_sources": [
@@ -226,16 +240,18 @@
      "style": "Traditional and teacher led. Workbooks with lots of review (spiral learning)",
      "faith": "Christian (Bible based)",
      "length": "40 weeks",
-     "daily": "Not listed by the publisher",
+     "daily": "Not listed by the publisher. One lesson a week, spread over a suggested 5 day schedule.",
      "format": "Printed books",
      "included": "Student workbook, workbook companion, teacher's guide with step by step lessons, and a Bible story reader",
      "extra": "Craft and art supplies from the teacher's guide materials lists",
-     "prep": "Medium. Read the teacher's guide and gather materials ahead.",
+     "prep": "Medium. Read the teacher's guide summaries and gather materials each week.",
      "price": "$120 for the complete set",
      "best": "Christian families who want a clear, school style plan for a 3 year old.",
      "style_short": "Traditional workbooks",
      "faith_short": "Christian",
-     "price_short": "$120"
+     "price_short": "$120",
+     "daily_short": "Not listed",
+     "prep_short": "Medium, weekly planning"
     },
     "parents_say": "Parents say kids enjoy the workbook and the short Bible stories suit wiggly 3 year olds. The main complaint is that many pages need cutting out before you start.",
     "parents_say_sources": [
@@ -256,16 +272,18 @@
      "style": "Traditional and very structured. Phonics first, with lots of review",
      "faith": "Christian (biblical worldview)",
      "length": "170 lesson days",
-     "daily": "Under an hour for the core subjects",
+     "daily": "About 40 to 45 minutes for the core lessons, more if you add the extra skill activities.",
      "format": "Printed books (digital version also sold)",
      "included": "Parent Kit: 170 days of lesson plans plus teaching aids. Essential has the lesson plans and 6 teaching aids. Complete adds all the other teaching aids. You pick print or cursive.",
      "extra": "The K4 Child Kit is required. It has your child's own books for phonics, reading, writing and numbers (24 items) and costs $106.25. Each child needs one.",
-     "prep": "Medium. Plans are detailed, but there is more to teach each day.",
+     "prep": "Medium. Detailed lesson plans for 170 lessons, with more to teach each day.",
      "price": "Essential Parent Kit $188.40 or Complete Parent Kit $321.65, plus the $106.25 Child Kit. That is $294.65 to $427.90 in total.",
      "best": "Families who want a school at home feel and early reading with strong phonics.",
      "style_short": "Traditional, phonics first",
      "faith_short": "Christian",
-     "price_short": "$295 to $428 for Parent Kit and Child Kit"
+     "price_short": "$295 to $428 for Parent Kit and Child Kit",
+     "daily_short": "About 40 to 45 min",
+     "prep_short": "Medium, detailed plans"
     },
     "parents_say": "Parents praise the strong phonics and step by step reading. Some say K4 is too much for young kids, with long lessons and lots of worksheets.",
     "parents_say_sources": [
@@ -574,23 +592,23 @@
     }
    },
    {
-    "name": "KiwiCo preschool kits (Koala line)",
+    "name": "KiwiCo Farmers Market",
     "tag": "Ages 3 to 5",
     "ages": "3 45",
-    "why": "Single hands on kits for preschoolers, like art, science and pretend play projects. Everything comes in the box.",
-    "know": "Single kits from the KiwiCo store, no subscription needed. KiwiCo labels this line for ages 3 to 6. We list it here for ages 3 to 5.",
-    "url": "https://www.kiwico.com/us/store/cp/3-6-years-old",
+    "why": "Kids stuff and bead felt fruits and veggies, then run a pretend market with baskets, chalkboard signs and play money.",
+    "know": "One kit from the KiwiCo store, no subscription needed. KiwiCo labels it ages 3 and up. Some steps need a grown up's help.",
+    "url": "https://www.kiwico.com/us/store/dp/farmers-market/3509",
     "aff": false,
     "facts": {
-     "skills": "Art, science and pretend play",
-     "box": "One project kit with all supplies",
-     "material": "Varies by kit",
-     "price_short": "Varies by kit"
+     "skills": "Pretend play, counting and sorting, fine motor",
+     "box": "Felt veggies to stuff, beads, 4 baskets, 4 chalkboard signs, chalk marker, play money",
+     "material": "Felt, beads, pipe cleaners and paper",
+     "price_short": "$35"
     },
     "section": "kits",
-    "parents_say": "Parents say preschoolers can do most of the building themselves and actually finish the projects. Some steps still need an adult to help.",
+    "parents_say": "Parents say the craft turns into a toy kids keep playing with. Some say a 3 year old needs help with the beading.",
     "parents_say_sources": [
-     "mombrite.com"
+     "kiwico.com reviews"
     ],
     "parents_say_checked": "December 2026"
    },
@@ -868,7 +886,7 @@
      "skills": "Pretend play, counting, early math, money",
      "box": "Register, play coins and bills, credit card, scale",
      "material": "Plastic",
-     "price_short": "About $35"
+     "price_short": "$35"
     },
     "parents_say": "Parents say it is a fun way to practice numbers and money. The main complaint is coins that jam now and then.",
     "parents_say_sources": [
